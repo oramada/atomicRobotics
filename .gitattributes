@@ -1,0 +1,10 @@
+* text=auto eol=lf
+# Preserve exact experimental, provenance and source bytes across Windows and Unix.
+runs/** -text
+research/** -text
+LEDGER.md -text
+protocol/** -text
+protocol.json -text
+atomlab/** -text
+tests/** -text
+requirements.txt -text

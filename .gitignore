@@ -1,0 +1,27 @@
+# Private research workstations
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.key
+*.pem
+.workbuddy/
+opencode.json
+.vscode/
+.idea/
+.DS_Store
+scratch/
+outputs/
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.pdf
+*.zip
+*.pt
+*.pth
+*.npz

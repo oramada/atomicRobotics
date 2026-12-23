@@ -1,0 +1,5 @@
+b_case,q0,U_at_q0,U_limit_left,U_limit_right,abs_diff_U_limits,slope_at_q0,slope_limit_left,slope_limit_right,abs_diff_slope_limits,finest_offset_q,max_secant_minus_limit_at_finest,limit_rows_pass
+b0_1,1.0,0.0,-0.0,-0.0,0.0,0.0,0.0,0.0,0.0,1e-07,3.125000628149653e-07,True
+b0_1,1.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1e-07,0.0,True
+b1_1,1.0,-0.00015625000000000003,-0.00015625000000000003,-0.00015625000000000003,0.0,0.0,0.0,0.0,0.0,1e-07,3.1249959217549694e-07,True
+b1_1,1.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1e-07,3.124998443786014e-08,True

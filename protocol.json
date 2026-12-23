@@ -1,0 +1,126 @@
+{
+  "version": 2,
+  "alpha": 0.05,
+  "family": 128,
+  "seeds_per_representation": 6,
+  "representations": [
+    "radial",
+    "irregular"
+  ],
+  "tiers": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "per_stratum": 4096,
+  "strata": 16,
+  "physics": {
+    "h": 0.025,
+    "rho": 8.0,
+    "K": 20000.0,
+    "Gamma": 0.25,
+    "delta": 0.2,
+    "lambda": 0.12,
+    "mu": 0.65,
+    "epsilon": 0.005
+  },
+  "analysis": {
+    "ridge": 0.01,
+    "sigma": 0.05,
+    "max_points": 2048,
+    "max_candidates": 64,
+    "levels": [
+      0.1,
+      0.25,
+      0.4,
+      0.55,
+      0.7,
+      0.85,
+      0.95
+    ],
+    "match_rms": 0.15,
+    "material_weight": 0.2,
+    "min_sites": 4,
+    "stable": 0.8,
+    "competitive_bits": 8,
+    "geometry_scale": 0.05,
+    "distance_scales": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "min_gain": 0.05,
+    "null_controls": 199,
+    "leaf": 32,
+    "per_scale_attempts": 128,
+    "scale_quota": 6,
+    "noninferiority": 0.05,
+    "code_gain": 64,
+    "code_bits": 32
+  },
+  "required_adapters": [
+    "worlds",
+    "policy_training",
+    "independent_midpoint",
+    "independent_discrete_gradient",
+    "probe_acquisition",
+    "heldout_missions",
+    "calibration",
+    "field_decoding_and_packing",
+    "sparse_observer",
+    "cross_tier_matching",
+    "numerical_audits",
+    "blind_release",
+    "substrate_force_and_state_integrators",
+    "intervention_and_process_acquisition",
+    "production_search_workers",
+    "resource_calibration"
+  ],
+  "status": "prospective_reference",
+  "arms": [
+    "E",
+    "P",
+    "H",
+    "N0"
+  ],
+  "hypotheses": [
+    "H0",
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "substrates": [
+    "dilation",
+    "affinity",
+    "anisotropic",
+    "elastic",
+    "field"
+  ],
+  "slots": {
+    "missions": 64,
+    "paired": 32,
+    "replacement": 2,
+    "adaptation": 1,
+    "predict": 8,
+    "transfer": 2,
+    "exterior": 4,
+    "triple": 1,
+    "H2": 7,
+    "H3": 7
+  },
+  "panels": {
+    "fit": 512,
+    "selection": 512,
+    "confirmation": 16384,
+    "transfer": 16384,
+    "triples": 4096,
+    "replacement": 4096
+  },
+  "replacement_cells": 8,
+  "primary": [
+    "radial",
+    1,
+    "dilation"
+  ]
+}
