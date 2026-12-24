@@ -1,0 +1,15 @@
+check,run,far_x_disp,far_v_abs,far_w_abs,far_z_abs,n_times,rms,max_abs,max_abs_t
+inert_far_particle,cand_g2,0.0,0.0,0.0,0.0,,,,
+inert_far_particle,cand_g3,0.0,0.0,0.0,0.0,,,,
+diff_cand_g3_vs_base_g3_x,cand_g3_vs_base_g3,,,,,769,3.662335894506549e-08,1.705855439682047e-07,0.06
+diff_cand_g3_vs_base_g3_v,cand_g3_vs_base_g3,,,,,769,2.7156928663702308e-06,3.101760715978896e-05,0.026796875
+diff_cand_g3_vs_base_g3_w,cand_g3_vs_base_g3,,,,,769,5.993014371293611e-05,0.0033598367745191204,0.026796875
+diff_cand_g3_vs_base_g3_z,cand_g3_vs_base_g3,,,,,769,2.5248600381526875e-08,1.4547390756900966e-07,0.02859375
+diff_base_g2_vs_base_g3_x,base_g2_vs_base_g3,,,,,385,1.788914128566151e-07,8.248336741054074e-07,0.06
+diff_base_g2_vs_base_g3_v,base_g2_vs_base_g3,,,,,385,1.285321919407628e-05,0.0001245836290728608,0.026875
+diff_base_g2_vs_base_g3_w,base_g2_vs_base_g3,,,,,385,0.0003149728434205857,0.012399499766018396,0.026875
+diff_base_g2_vs_base_g3_z,base_g2_vs_base_g3,,,,,385,1.4059908487902444e-07,4.625738738053657e-07,0.028125
+diff_cand_g2_vs_cand_g3_x,cand_g2_vs_cand_g3,,,,,385,6.138616718703595e-08,2.735817402274576e-07,0.06
+diff_cand_g2_vs_cand_g3_v,cand_g2_vs_cand_g3,,,,,385,3.986910323653594e-06,1.8316653514538483e-05,0.02671875
+diff_cand_g2_vs_cand_g3_w,cand_g2_vs_cand_g3,,,,,385,1.0899633444484766e-05,0.00030824791654937567,0.02671875
+diff_cand_g2_vs_cand_g3_z,cand_g2_vs_cand_g3,,,,,385,8.040811230903935e-08,1.6580505527059863e-07,0.03078125

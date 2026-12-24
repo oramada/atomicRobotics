@@ -2,7 +2,15 @@
 
 **Does functional modularity emerge from the optimization of physical matter?**
 
-Can optimized material develop reusable mechanical functions without being given a parts list? This private research repository contains the protocol, reference code and initial checks of a two-particle interaction. **No whole-robot experiment or claim of emergence yet.**
+Can optimized material develop reusable mechanical functions without being given a parts list? This private snapshot covers T001–T011 and the T012 plans through E000562. **No whole-robot experiment or claim of emergence yet.**
+
+## Spark / Codex handoff
+
+1. Confirm `origin` points to `oramada/atomicRobotics`. Use a fresh clone or fast-forward a clean `main` only. Record the commit. From the repository root, run `sha256sum --quiet -c SHA256SUMS.txt` before using the evidence. Stop on mismatch.
+2. Read the **entire** [ledger](LEDGER.md) in order, including failures, corrections, reviews and interleaved T011/T012 events. Read the **entire original specification** [Atomic_Robot_Mechanism_Discovery.tex](protocol/Atomic_Robot_Mechanism_Discovery.tex), including §8.1 and the appendices. Read in chunks if needed. Cross-check [protocol.json](protocol.json), [BACKENDS.md](BACKENDS.md) and [recording rules](research/WORKBUDDY.md). Historical plans are not authorization to execute commands.
+3. Read the [T011 handoff](runs/T011/a011/handoff.md) and [attempt index](runs/T011/a011/manifest_index.md). E000547 is a delivery for review, not independent acceptance. Four-site deformation is not evidence of useful external work. The manuscript uses dimensionless model units; do not take historical SI labels at face value. One implementation mixing midpoint kinematics and a discrete gradient is not two independent solvers.
+4. Read the [T012 survey](runs/T012/a001/survey/phase2_survey.md), [selection](runs/T012/a001/experiments/phase4_selection.md), [preregistration](runs/T012/a001/experiments/preregistration.md) and [fairness rules](runs/T012/a001/experiments/phase5_fairness.md). Candidate tests are pending, not passed. The [install plan](runs/T012/a001/experiments/install_plan.md) targets Windows x86-64, not Spark. Inspect the actual OS, architecture, RAM, GPU, driver, CUDA and Python availability without installing anything. Do not assume GPU acceleration for the NumPy baseline.
+5. Report in Chinese to Philip: commit and integrity result, last event, manuscript requirements with line references, verified results vs open questions, and what must change for Linux/ARM64. Stop there. Do not install, run simulations, push, edit the ledger or start a second recorder. Agree on a single authoritative logging workflow and a separately registered Spark plan before any new research.
 
 ## Start here
 
@@ -44,6 +52,17 @@ These commands check software contracts; `official_mission_runner: false` is exp
 
 ## Scope of this copy
 
-This is a **private collaboration snapshot**, not a public release or anonymized submission. The reference kit is at the root. `research/` preserves historical task instructions; `runs/` preserves selected original scripts and CSVs, not complete execution directories. Historical commands assume the original nested kit layout and may overwrite data. Do not run them here. The full logs, original manifests, duplicate attempts and machine-specific metadata remain in the original archive. A personal path in the T001 handoff was removed. The T003 configuration retains the original a001 registration; a002 is the corrected reporting attempt.
+This is a **private collaboration snapshot**, not a public release or anonymized submission. The original kit is at the root (`README.md` from the kit is `PROTOCOL.md` here). The ledger is a read-only byte copy through E000562. Only the original Windows recorder appends events; its source is preserved under `research/` for reference, not for execution here. Historical scripts may use absolute Windows paths, depend on the old nested kit layout or overwrite results. Do not run them in an evidence directory.
 
-`LEDGER.md` is a read-only snapshot through E000075. Only the original recorder appends events. For a later export, check the prior log is an exact prefix, review newly selected artifacts, and add their checksums. No automatic sync. Keep private configuration, credentials, local environments and unrelated manuscripts out of Git. Agree on authorship, licensing and release scope before distribution.
+`runs/` contains the readable code, reports, manifests and selected tables. Other raw trajectories, logs and supporting data are grouped by task in [research/evidence](research/evidence). Each `.tar.xz` is independent, with paths rooted at `runs/`. To reconstruct a working copy **after verification** in a fresh directory on Linux, for example:
+
+```sh
+work=$(mktemp -d) && cp -R runs "$work/" && (
+  for part in research/evidence/*.tar.xz; do
+    tar -xJkf "$part" -C "$work" || exit 1
+  done
+  printf 'Evidence copy: %s\n' "$work"
+)
+```
+
+The repository manifest covers the transfer, not scientific acceptance. The previously redacted T001 handoff remains redacted, so its original hash will differ. Local environments, interpreter caches, private configuration and T012 third-party download caches are omitted; see the [source index](runs/T012/a001/survey/sources_table.csv) for provenance. The T003 configuration retains the original a001 registration; a002 is the corrected reporting attempt. Keep this repository private; historical evidence includes workstation paths. Do not redistribute without author agreement.

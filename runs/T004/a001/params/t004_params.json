@@ -1,0 +1,75 @@
+{
+  "task": "T004",
+  "attempt": "a001",
+  "law": "dilation",
+  "physics": {
+    "h": 0.025,
+    "rho": 8.0,
+    "K": 20000.0,
+    "Gamma": 0.25,
+    "delta": 0.2,
+    "lambda": 0.12,
+    "mu": 0.65,
+    "epsilon": 0.005
+  },
+  "material_defaults": {
+    "b": 1.0,
+    "chi": 1.0,
+    "eta": 1.0,
+    "kappa": 1.0,
+    "gamma": 1.0
+  },
+  "geometry": {
+    "direction": [0.6, 0.8, 0.0],
+    "q_near": 1.1,
+    "q_far": 1.5
+  },
+  "time": {
+    "final_time": 2.0,
+    "dt_values": [0.04, 0.02],
+    "dt_tags": ["coarse", "fine"],
+    "integrator": "diagnostic projected RK4 for fixed positions only",
+    "quadrature": "composite Simpson on stored nodes"
+  },
+  "cases": {
+    "S0": {"kind": "single", "u": 0.0, "z0": [0.0]},
+    "Splus": {"kind": "single", "u": 1.0, "z0": [0.0]},
+    "Sminus": {"kind": "single", "u": -1.0, "z0": [0.0]},
+    "S05": {"kind": "single", "u": 0.5, "z0": [0.0]},
+    "Pnear05": {"kind": "pair", "q": 1.1, "u": 0.5, "z0": [0.0, 0.0]},
+    "Pfar05": {"kind": "pair", "q": 1.5, "u": 0.5, "z0": [0.0, 0.0]},
+    "Snearplus": {"kind": "single", "u": 1.0, "z0": [0.99], "dt_tags": ["fine"]},
+    "Snearminus": {"kind": "single", "u": -1.0, "z0": [-0.99], "dt_tags": ["fine"]},
+    "Spush": {"kind": "single", "u": 1.0, "z0": [0.99], "kappa": 0.5, "dt_tags": ["fine"]}
+  },
+  "boundary_kernel_checks": [
+    {"z": 1.0, "u": 1.0},
+    {"z": 1.0, "u": -1.0},
+    {"z": -1.0, "u": -1.0},
+    {"z": -1.0, "u": 1.0}
+  ],
+  "gates": {
+    "kernel_abs": 1e-12,
+    "zero_abs": 1e-15,
+    "single_exact_abs": 1e-5,
+    "single_exact_fine_abs": 1e-6,
+    "near_exact_abs": 1e-8,
+    "identity_abs": 1e-8,
+    "identity_convergence_ratio_min": 4.0,
+    "contact_loss_abs": 1e-15,
+    "symmetry_abs": 1e-12
+  },
+  "stop_conditions": {
+    "nonfinite": true,
+    "abs_z_gt_1": true,
+    "unexpected_clip_in_interior_cases": true,
+    "contact_loss_nonzero": true,
+    "environment_mismatch": true
+  },
+  "environment": {
+    "python": "3.13.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "interpreter": "runs/T002/a003/.venv/Scripts/python.exe"
+  }
+}

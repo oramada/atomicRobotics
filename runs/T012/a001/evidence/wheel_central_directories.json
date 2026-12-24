@@ -1,0 +1,3459 @@
+{
+  "lammps": {
+    "url": "https://files.pythonhosted.org/packages/0f/ac/582faf660faa8fb85e8dfd03d4a9c81c0ae24fbd024ae822fb953e07e02c/lammps-2025.7.22.4.0-py2.py3-none-win_amd64.whl",
+    "size_bytes": 67602887,
+    "entry_count": 462,
+    "entries": [
+      {
+        "name": "lammps/.pylintrc.toml",
+        "size": 22415
+      },
+      {
+        "name": "lammps/__init__.py",
+        "size": 550
+      },
+      {
+        "name": "lammps/binary2txt.exe",
+        "size": 17408
+      },
+      {
+        "name": "lammps/cmake/LAMMPS/LAMMPS_Targets-release.cmake",
+        "size": 1712
+      },
+      {
+        "name": "lammps/cmake/LAMMPS/LAMMPS_Targets.cmake",
+        "size": 4507
+      },
+      {
+        "name": "lammps/cmake/LAMMPS/LAMMPSConfig.cmake",
+        "size": 766
+      },
+      {
+        "name": "lammps/cmake/LAMMPS/LAMMPSConfigVersion.cmake",
+        "size": 3350
+      },
+      {
+        "name": "lammps/constants.py",
+        "size": 2123
+      },
+      {
+        "name": "lammps/core.py",
+        "size": 110054
+      },
+      {
+        "name": "lammps/data.py",
+        "size": 3030
+      },
+      {
+        "name": "lammps/etc/profile.d/lammps.csh",
+        "size": 260
+      },
+      {
+        "name": "lammps/etc/profile.d/lammps.sh",
+        "size": 262
+      },
+      {
+        "name": "lammps/executable.py",
+        "size": 1611
+      },
+      {
+        "name": "lammps/formats.py",
+        "size": 7972
+      },
+      {
+        "name": "lammps/include/lammps/angle.h",
+        "size": 3591
+      },
+      {
+        "name": "lammps/include/lammps/atom.h",
+        "size": 14609
+      },
+      {
+        "name": "lammps/include/lammps/bond.h",
+        "size": 3937
+      },
+      {
+        "name": "lammps/include/lammps/citeme.h",
+        "size": 1614
+      },
+      {
+        "name": "lammps/include/lammps/comm.h",
+        "size": 8127
+      },
+      {
+        "name": "lammps/include/lammps/command.h",
+        "size": 1132
+      },
+      {
+        "name": "lammps/include/lammps/compute.h",
+        "size": 8120
+      },
+      {
+        "name": "lammps/include/lammps/dihedral.h",
+        "size": 3455
+      },
+      {
+        "name": "lammps/include/lammps/domain.h",
+        "size": 8084
+      },
+      {
+        "name": "lammps/include/lammps/error.h",
+        "size": 4114
+      },
+      {
+        "name": "lammps/include/lammps/exceptions.h",
+        "size": 1458
+      },
+      {
+        "name": "lammps/include/lammps/fix.h",
+        "size": 14246
+      },
+      {
+        "name": "lammps/include/lammps/fmt/core.h",
+        "size": 102287
+      },
+      {
+        "name": "lammps/include/lammps/fmt/format.h",
+        "size": 169131
+      },
+      {
+        "name": "lammps/include/lammps/force.h",
+        "size": 5613
+      },
+      {
+        "name": "lammps/include/lammps/group.h",
+        "size": 3534
+      },
+      {
+        "name": "lammps/include/lammps/improper.h",
+        "size": 3684
+      },
+      {
+        "name": "lammps/include/lammps/info.h",
+        "size": 3041
+      },
+      {
+        "name": "lammps/include/lammps/input.h",
+        "size": 4912
+      },
+      {
+        "name": "lammps/include/lammps/json.h",
+        "size": 931
+      },
+      {
+        "name": "lammps/include/lammps/json_fwd.h",
+        "size": 916
+      },
+      {
+        "name": "lammps/include/lammps/kspace.h",
+        "size": 9012
+      },
+      {
+        "name": "lammps/include/lammps/lammps.h",
+        "size": 4653
+      },
+      {
+        "name": "lammps/include/lammps/lattice.h",
+        "size": 2620
+      },
+      {
+        "name": "lammps/include/lammps/library.h",
+        "size": 15063
+      },
+      {
+        "name": "lammps/include/lammps/lmppython.h",
+        "size": 2080
+      },
+      {
+        "name": "lammps/include/lammps/lmptype.h",
+        "size": 10267
+      },
+      {
+        "name": "lammps/include/lammps/memory.h",
+        "size": 32558
+      },
+      {
+        "name": "lammps/include/lammps/modify.h",
+        "size": 7875
+      },
+      {
+        "name": "lammps/include/lammps/neigh_list.h",
+        "size": 5074
+      },
+      {
+        "name": "lammps/include/lammps/neighbor.h",
+        "size": 13340
+      },
+      {
+        "name": "lammps/include/lammps/nlohmann/json.hpp",
+        "size": 981674
+      },
+      {
+        "name": "lammps/include/lammps/nlohmann/json_fwd.hpp",
+        "size": 7135
+      },
+      {
+        "name": "lammps/include/lammps/output.h",
+        "size": 5299
+      },
+      {
+        "name": "lammps/include/lammps/pair.h",
+        "size": 12631
+      },
+      {
+        "name": "lammps/include/lammps/platform.h",
+        "size": 14360
+      },
+      {
+        "name": "lammps/include/lammps/pointers.h",
+        "size": 4134
+      },
+      {
+        "name": "lammps/include/lammps/region.h",
+        "size": 4793
+      },
+      {
+        "name": "lammps/include/lammps/timer.h",
+        "size": 3567
+      },
+      {
+        "name": "lammps/include/lammps/universe.h",
+        "size": 1681
+      },
+      {
+        "name": "lammps/include/lammps/update.h",
+        "size": 2982
+      },
+      {
+        "name": "lammps/include/lammps/utils.h",
+        "size": 38863
+      },
+      {
+        "name": "lammps/include/lammps/variable.h",
+        "size": 6562
+      },
+      {
+        "name": "lammps/ipython/__init__.py",
+        "size": 1068
+      },
+      {
+        "name": "lammps/ipython/magics.py",
+        "size": 2732
+      },
+      {
+        "name": "lammps/ipython/wrapper.py",
+        "size": 4132
+      },
+      {
+        "name": "lammps/lammps.lib",
+        "size": 11740704
+      },
+      {
+        "name": "lammps/liblammps.dll",
+        "size": 27288064
+      },
+      {
+        "name": "lammps/lmp.exe",
+        "size": 15360
+      },
+      {
+        "name": "lammps/mliap/__init__.py",
+        "size": 1464
+      },
+      {
+        "name": "lammps/mliap/loader.py",
+        "size": 5200
+      },
+      {
+        "name": "lammps/mliap/mliap_unified_abc.py",
+        "size": 848
+      },
+      {
+        "name": "lammps/mliap/mliap_unified_lj.py",
+        "size": 1327
+      },
+      {
+        "name": "lammps/mliap/pytorch.py",
+        "size": 10464
+      },
+      {
+        "name": "lammps/msi2lmp.exe",
+        "size": 85504
+      },
+      {
+        "name": "lammps/numpy_wrapper.py",
+        "size": 21184
+      },
+      {
+        "name": "lammps/phana.exe",
+        "size": 635904
+      },
+      {
+        "name": "lammps/pkgconfig/liblammps.pc",
+        "size": 1165
+      },
+      {
+        "name": "lammps/pylammps.py",
+        "size": 32889
+      },
+      {
+        "name": "lammps/reformat-json.exe",
+        "size": 106496
+      },
+      {
+        "name": "lammps/share/lammps/bench/Cu_u3.eam",
+        "size": 36880
+      },
+      {
+        "name": "lammps/share/lammps/bench/data.chain",
+        "size": 3129986
+      },
+      {
+        "name": "lammps/share/lammps/bench/data.chute",
+        "size": 3330832
+      },
+      {
+        "name": "lammps/share/lammps/bench/data.rhodo",
+        "size": 6480981
+      },
+      {
+        "name": "lammps/share/lammps/bench/in.chain",
+        "size": 487
+      },
+      {
+        "name": "lammps/share/lammps/bench/in.chain.scaled",
+        "size": 624
+      },
+      {
+        "name": "lammps/share/lammps/bench/in.chute",
+        "size": 813
+      },
+      {
+        "name": "lammps/share/lammps/bench/in.chute.scaled",
+        "size": 896
+      },
+      {
+        "name": "lammps/share/lammps/bench/in.eam",
+        "size": 650
+      },
+      {
+        "name": "lammps/share/lammps/bench/in.lj",
+        "size": 638
+      },
+      {
+        "name": "lammps/share/lammps/bench/in.rhodo",
+        "size": 615
+      },
+      {
+        "name": "lammps/share/lammps/bench/in.rhodo.scaled",
+        "size": 752
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.chain.fixed.g++.1",
+        "size": 3640
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.chain.fixed.g++.4",
+        "size": 3645
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.chain.scaled.g++.4",
+        "size": 3653
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.chute.fixed.g++.1",
+        "size": 3178
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.chute.fixed.g++.4",
+        "size": 3180
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.chute.scaled.g++.4",
+        "size": 3189
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.eam.fixed.g++.1",
+        "size": 3341
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.eam.fixed.g++.4",
+        "size": 3343
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.eam.scaled.g++.4",
+        "size": 3356
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.lj.fixed.g++.1",
+        "size": 3288
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.lj.fixed.g++.4",
+        "size": 3290
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.lj.scaled.g++.4",
+        "size": 3300
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.rhodo.fixed.g++.1",
+        "size": 5461
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.rhodo.fixed.g++.4",
+        "size": 5465
+      },
+      {
+        "name": "lammps/share/lammps/bench/log.15Jul25.rhodo.scaled.g++.4",
+        "size": 5474
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/CdTe.bop.table",
+        "size": 394864
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/CH.airebo",
+        "size": 964301
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/CH.rebo",
+        "size": 964293
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/Cu_u3.eam",
+        "size": 36893
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.airebo",
+        "size": 2964
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.comb",
+        "size": 2462947
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.eff",
+        "size": 2824315
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.eim",
+        "size": 2092015
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.fene",
+        "size": 3129986
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.gb",
+        "size": 11339124
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.granular",
+        "size": 3330832
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.protein",
+        "size": 6480981
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.reax",
+        "size": 6037
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.rebo",
+        "size": 2964
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/data.spce",
+        "size": 433119
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/ffield.comb",
+        "size": 19461
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/ffield.eim",
+        "size": 11035
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/ffield.reax",
+        "size": 22417
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.adp",
+        "size": 340
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.airebo",
+        "size": 370
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.bop",
+        "size": 631
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.comb",
+        "size": 722
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.dpd",
+        "size": 390
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.eam",
+        "size": 339
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.eff",
+        "size": 381
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.eim",
+        "size": 692
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.fene",
+        "size": 379
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.gb",
+        "size": 961
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.granular",
+        "size": 581
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.lj",
+        "size": 345
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.meam",
+        "size": 371
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.peri",
+        "size": 2555
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.protein",
+        "size": 603
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.reaxc",
+        "size": 420
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.rebo",
+        "size": 354
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.spce",
+        "size": 673
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.sw",
+        "size": 380
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/in.tersoff",
+        "size": 381
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/library.meam",
+        "size": 11039
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.adp.1",
+        "size": 2550
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.adp.4",
+        "size": 2552
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.airebo.1",
+        "size": 3524
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.airebo.4",
+        "size": 3522
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.bop.1",
+        "size": 2919
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.bop.4",
+        "size": 2918
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.comb.1",
+        "size": 4303
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.comb.4",
+        "size": 4303
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.dpd.1",
+        "size": 2528
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.dpd.4",
+        "size": 2530
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.eam.1",
+        "size": 2552
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.eam.4",
+        "size": 2552
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.eff.1",
+        "size": 4080
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.eff.4",
+        "size": 4080
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.eim.1",
+        "size": 2841
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.eim.4",
+        "size": 2842
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.fene.1",
+        "size": 3110
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.fene.4",
+        "size": 3110
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.gb.1",
+        "size": 3666
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.gb.4",
+        "size": 3667
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.granular.1",
+        "size": 2779
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.granular.4",
+        "size": 2781
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.lj.1",
+        "size": 2485
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.lj.4",
+        "size": 2487
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.meam.1",
+        "size": 2937
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.meam.4",
+        "size": 2938
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.peri.1",
+        "size": 9938
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.peri.4",
+        "size": 9938
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.protein.1",
+        "size": 4793
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.protein.4",
+        "size": 4792
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.reaxc.1",
+        "size": 4035
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.reaxc.4",
+        "size": 4032
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.rebo.1",
+        "size": 3497
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.rebo.4",
+        "size": 3496
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.spce.1",
+        "size": 4905
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.spce.4",
+        "size": 4905
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.sw.1",
+        "size": 2670
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.sw.4",
+        "size": 2670
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.tersoff.1",
+        "size": 2675
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/log.9Oct20.tersoff.4",
+        "size": 2674
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/Ni.adp",
+        "size": 1090507
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/Ni.meam",
+        "size": 119
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/README",
+        "size": 1089
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/Si.sw",
+        "size": 813
+      },
+      {
+        "name": "lammps/share/lammps/bench/POTENTIALS/Si.tersoff",
+        "size": 872
+      },
+      {
+        "name": "lammps/share/lammps/bench/README",
+        "size": 4609
+      },
+      {
+        "name": "lammps/share/lammps/frc_files/cff91.frc",
+        "size": 308791
+      },
+      {
+        "name": "lammps/share/lammps/frc_files/clayff.frc",
+        "size": 6593
+      },
+      {
+        "name": "lammps/share/lammps/frc_files/compass_published.frc",
+        "size": 67768
+      },
+      {
+        "name": "lammps/share/lammps/frc_files/cvff.frc",
+        "size": 268048
+      },
+      {
+        "name": "lammps/share/lammps/frc_files/cvff_aug.frc",
+        "size": 299010
+      },
+      {
+        "name": "lammps/share/lammps/frc_files/oplsaa.frc",
+        "size": 8538
+      },
+      {
+        "name": "lammps/share/lammps/frc_files/pcff.frc",
+        "size": 343507
+      },
+      {
+        "name": "lammps/share/lammps/frc_files/pcff.rlb",
+        "size": 15
+      },
+      {
+        "name": "lammps/share/lammps/frc_files/pcff_templates.dat",
+        "size": 37377
+      },
+      {
+        "name": "lammps/share/lammps/frc_files/README",
+        "size": 427
+      },
+      {
+        "name": "lammps/share/lammps/potentials/.gitignore",
+        "size": 37
+      },
+      {
+        "name": "lammps/share/lammps/potentials/acks2_ff.water",
+        "size": 6897
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ag_u3.eam",
+        "size": 36854
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Al_Batra_2019.agni",
+        "size": 2043982
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Al_jnp.eam",
+        "size": 36060
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Al_jpc.agni",
+        "size": 843443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Al_mm.eam.fs",
+        "size": 762386
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Al_prb.agni",
+        "size": 280949
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Al_zhou.eam.alloy",
+        "size": 740433
+      },
+      {
+        "name": "lammps/share/lammps/potentials/AlCu.adp",
+        "size": 3156376
+      },
+      {
+        "name": "lammps/share/lammps/potentials/AlCu.bop.table",
+        "size": 493777
+      },
+      {
+        "name": "lammps/share/lammps/potentials/AlCu.eam.alloy",
+        "size": 302214
+      },
+      {
+        "name": "lammps/share/lammps/potentials/AlCuH.bop.table",
+        "size": 988025
+      },
+      {
+        "name": "lammps/share/lammps/potentials/AlFe_mm.eam.fs",
+        "size": 2286480
+      },
+      {
+        "name": "lammps/share/lammps/potentials/AlO.eam.alloy",
+        "size": 177706
+      },
+      {
+        "name": "lammps/share/lammps/potentials/AlO.streitz",
+        "size": 476
+      },
+      {
+        "name": "lammps/share/lammps/potentials/AlSiMgCuFe.meam",
+        "size": 2440
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Au_u3.eam",
+        "size": 36852
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Bi.meam",
+        "size": 344
+      },
+      {
+        "name": "lammps/share/lammps/potentials/BN.extep",
+        "size": 6701
+      },
+      {
+        "name": "lammps/share/lammps/potentials/BNC.tersoff",
+        "size": 5688
+      },
+      {
+        "name": "lammps/share/lammps/potentials/BNC_MBD_bulk.ILP",
+        "size": 2001
+      },
+      {
+        "name": "lammps/share/lammps/potentials/BNC_TS_bulk.ILP",
+        "size": 1995
+      },
+      {
+        "name": "lammps/share/lammps/potentials/BNCH-old.ILP",
+        "size": 2071
+      },
+      {
+        "name": "lammps/share/lammps/potentials/BNCH.ILP",
+        "size": 2462
+      },
+      {
+        "name": "lammps/share/lammps/potentials/C.drip",
+        "size": 877
+      },
+      {
+        "name": "lammps/share/lammps/potentials/C.lcbop",
+        "size": 4101
+      },
+      {
+        "name": "lammps/share/lammps/potentials/C_10_10.mesocnt",
+        "size": 86682870
+      },
+      {
+        "name": "lammps/share/lammps/potentials/C_SNAP_2021.10.15.quadratic.snapcoeff",
+        "size": 117340
+      },
+      {
+        "name": "lammps/share/lammps/potentials/C_SNAP_2021.10.15.quadratic.snapparam",
+        "size": 141
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CBNOH.aip.water.2dm",
+        "size": 4999
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CC.KC",
+        "size": 355
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CC.KC-full",
+        "size": 338
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CC.Lebedeva",
+        "size": 940
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CCu_v2.bop.table",
+        "size": 493758
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CdTe.bop.table",
+        "size": 394864
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CdTe.sw",
+        "size": 2215
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CdTeSe.bop.table",
+        "size": 859577
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CdTeZn.bop.table",
+        "size": 789991
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CdTeZnSeHgS0.sw",
+        "size": 38709
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CdZnTe_v1.bop.table",
+        "size": 862002
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CdZnTe_v2.bop.table",
+        "size": 857191
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CH.airebo",
+        "size": 964301
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CH.airebo-m",
+        "size": 964563
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CH.KC",
+        "size": 841
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CH.rebo",
+        "size": 964293
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CH_taper.KC",
+        "size": 904
+      },
+      {
+        "name": "lammps/share/lammps/potentials/charmm22.cmap",
+        "size": 35374
+      },
+      {
+        "name": "lammps/share/lammps/potentials/charmm36.cmap",
+        "size": 51540
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CHAu.ILP",
+        "size": 1900
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ci-reaxFF_ZBL.dat",
+        "size": 1381165
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CoAl.eam.alloy",
+        "size": 373559
+      },
+      {
+        "name": "lammps/share/lammps/potentials/COH.DMC.aip.water.2dm",
+        "size": 2627
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu-PBE-core-rep.ace",
+        "size": 444673
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu.meam",
+        "size": 118
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu.nn.mliap.model",
+        "size": 3052
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu.snap.mliap.descriptor",
+        "size": 322
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_Huan_2019_fp1.agni",
+        "size": 1124610
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_Huan_2019_fp2.agni",
+        "size": 981621
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_mishin1.eam.alloy",
+        "size": 736541
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_smf7.eam",
+        "size": 36943
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_u3.eam",
+        "size": 36893
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_u6.eam",
+        "size": 36872
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_zhou.eam.alloy",
+        "size": 738409
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_Zuo_JPCA2020.quadratic.snap",
+        "size": 473
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_Zuo_JPCA2020.quadratic.snapcoeff",
+        "size": 11725
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_Zuo_JPCA2020.quadratic.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_Zuo_JPCA2020.snap",
+        "size": 453
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_Zuo_JPCA2020.snapcoeff",
+        "size": 1603
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Cu_Zuo_JPCA2020.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CuH.bop.table",
+        "size": 493773
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CuNi.eam.alloy",
+        "size": 85902
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CuTa.eam.alloy",
+        "size": 341971
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CuTa_eam.poly",
+        "size": 754819
+      },
+      {
+        "name": "lammps/share/lammps/potentials/CuZr_mm.eam.fs",
+        "size": 2286417
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Fe_mm.eam.fs",
+        "size": 762475
+      },
+      {
+        "name": "lammps/share/lammps/potentials/FeCH_BOP_I.poly",
+        "size": 2756010
+      },
+      {
+        "name": "lammps/share/lammps/potentials/FeCH_BOP_II.poly",
+        "size": 2756038
+      },
+      {
+        "name": "lammps/share/lammps/potentials/FeCr.cdeam",
+        "size": 639322
+      },
+      {
+        "name": "lammps/share/lammps/potentials/FeP_mm.eam.fs",
+        "size": 2286525
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.ci-reax.CH",
+        "size": 6670
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.comb",
+        "size": 19789
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.comb3",
+        "size": 496078
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.eim",
+        "size": 11139
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.AB",
+        "size": 12609
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.AuO",
+        "size": 8807
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.budzien",
+        "size": 12895
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.cho",
+        "size": 8294
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.FC",
+        "size": 26240
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.Fe_O_C_H",
+        "size": 13329
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.lg",
+        "size": 12018
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.mattsson",
+        "size": 15329
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.rdx",
+        "size": 12913
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.V_O_C_H",
+        "size": 13788
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.reax.ZnOH",
+        "size": 8205
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.smtbq.Al",
+        "size": 1765
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.smtbq.Al2O3",
+        "size": 2955
+      },
+      {
+        "name": "lammps/share/lammps/potentials/ffield.smtbq.TiO2",
+        "size": 2910
+      },
+      {
+        "name": "lammps/share/lammps/potentials/GaAs.bop.table",
+        "size": 394881
+      },
+      {
+        "name": "lammps/share/lammps/potentials/GaN.sw",
+        "size": 1355
+      },
+      {
+        "name": "lammps/share/lammps/potentials/GaN.tersoff",
+        "size": 1750
+      },
+      {
+        "name": "lammps/share/lammps/potentials/GaN_sw.poly",
+        "size": 656894
+      },
+      {
+        "name": "lammps/share/lammps/potentials/GaN_tersoff.poly",
+        "size": 754835
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ge.tersoff",
+        "size": 933
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ge_Zuo_JPCA2020.quadratic.snap",
+        "size": 473
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ge_Zuo_JPCA2020.quadratic.snapcoeff",
+        "size": 11891
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ge_Zuo_JPCA2020.quadratic.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ge_Zuo_JPCA2020.snap",
+        "size": 453
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ge_Zuo_JPCA2020.snapcoeff",
+        "size": 1628
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ge_Zuo_JPCA2020.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/He_He_JW2013.table",
+        "size": 302836
+      },
+      {
+        "name": "lammps/share/lammps/potentials/HGa.msmeam",
+        "size": 526
+      },
+      {
+        "name": "lammps/share/lammps/potentials/InP.vashishta",
+        "size": 1529
+      },
+      {
+        "name": "lammps/share/lammps/potentials/InP_JCPA2020.mliap",
+        "size": 783
+      },
+      {
+        "name": "lammps/share/lammps/potentials/InP_JCPA2020.mliap.descriptor",
+        "size": 506
+      },
+      {
+        "name": "lammps/share/lammps/potentials/InP_JCPA2020.mliap.model",
+        "size": 26884
+      },
+      {
+        "name": "lammps/share/lammps/potentials/InP_JCPA2020.snap",
+        "size": 740
+      },
+      {
+        "name": "lammps/share/lammps/potentials/InP_JCPA2020.snapcoeff",
+        "size": 26918
+      },
+      {
+        "name": "lammps/share/lammps/potentials/InP_JCPA2020.snapparam",
+        "size": 438
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Li_Zuo_JPCA2020.quadratic.snap",
+        "size": 473
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Li_Zuo_JPCA2020.quadratic.snapcoeff",
+        "size": 12139
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Li_Zuo_JPCA2020.quadratic.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Li_Zuo_JPCA2020.snap",
+        "size": 453
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Li_Zuo_JPCA2020.snapcoeff",
+        "size": 1652
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Li_Zuo_JPCA2020.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/lib.comb3",
+        "size": 2521151
+      },
+      {
+        "name": "lammps/share/lammps/potentials/library.meam",
+        "size": 11039
+      },
+      {
+        "name": "lammps/share/lammps/potentials/library.msmeam",
+        "size": 734
+      },
+      {
+        "name": "lammps/share/lammps/potentials/library_2nn.meam",
+        "size": 1454
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mg_mm.eam.fs",
+        "size": 762479
+      },
+      {
+        "name": "lammps/share/lammps/potentials/MgAl.rann",
+        "size": 79302
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo5.2.mgpt.parmin",
+        "size": 74
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo5.2.mgpt.potin",
+        "size": 505172
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo5.2.mgpt.README",
+        "size": 2936
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo_Chen_PRM2017.snap",
+        "size": 431
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo_Chen_PRM2017.snapcoeff",
+        "size": 850
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo_Chen_PRM2017.snapparam",
+        "size": 335
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo_Zuo_JPCA2020.quadratic.snap",
+        "size": 473
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo_Zuo_JPCA2020.quadratic.snapcoeff",
+        "size": 11888
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo_Zuo_JPCA2020.quadratic.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo_Zuo_JPCA2020.snap",
+        "size": 453
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo_Zuo_JPCA2020.snapcoeff",
+        "size": 1051
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Mo_Zuo_JPCA2020.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/MoCoNiVFeAlCr_2nn.meam",
+        "size": 18509
+      },
+      {
+        "name": "lammps/share/lammps/potentials/MOH.nb3b.harmonic",
+        "size": 1850
+      },
+      {
+        "name": "lammps/share/lammps/potentials/MoS.rebomos",
+        "size": 1956
+      },
+      {
+        "name": "lammps/share/lammps/potentials/MoS2.ILP",
+        "size": 1241
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Nb.uf3",
+        "size": 25390
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni.adp",
+        "size": 1090507
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni.meam",
+        "size": 119
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni_Mo.mliap.descriptor",
+        "size": 323
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni_Mo.mliap.model",
+        "size": 985
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni_smf7.eam",
+        "size": 36915
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni_u3.eam",
+        "size": 36890
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni_Zuo_JPCA2020.quadratic.snap",
+        "size": 473
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni_Zuo_JPCA2020.quadratic.snapcoeff",
+        "size": 11585
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni_Zuo_JPCA2020.quadratic.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni_Zuo_JPCA2020.snap",
+        "size": 453
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni_Zuo_JPCA2020.snapcoeff",
+        "size": 1600
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ni_Zuo_JPCA2020.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/NiAlH_jea.eam.alloy",
+        "size": 293445
+      },
+      {
+        "name": "lammps/share/lammps/potentials/NiAlH_jea.eam.fs",
+        "size": 439811
+      },
+      {
+        "name": "lammps/share/lammps/potentials/NiO.ctip",
+        "size": 467
+      },
+      {
+        "name": "lammps/share/lammps/potentials/NiO.eam.fs",
+        "size": 2286400
+      },
+      {
+        "name": "lammps/share/lammps/potentials/oxdna2_lj.cgdna",
+        "size": 1076
+      },
+      {
+        "name": "lammps/share/lammps/potentials/oxdna2_real.cgdna",
+        "size": 1198
+      },
+      {
+        "name": "lammps/share/lammps/potentials/oxdna_lj.cgdna",
+        "size": 1036
+      },
+      {
+        "name": "lammps/share/lammps/potentials/oxdna_real.cgdna",
+        "size": 1165
+      },
+      {
+        "name": "lammps/share/lammps/potentials/oxrna2_lj.cgdna",
+        "size": 1239
+      },
+      {
+        "name": "lammps/share/lammps/potentials/oxrna2_real.cgdna",
+        "size": 1444
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Pd_u3.eam",
+        "size": 36891
+      },
+      {
+        "name": "lammps/share/lammps/potentials/PdHHe.eam.he",
+        "size": 984631
+      },
+      {
+        "name": "lammps/share/lammps/potentials/PSiO.nb3b.screened",
+        "size": 1704
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Pt_Chapman_2020.agni",
+        "size": 905000
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Pt_u3.eam",
+        "size": 36892
+      },
+      {
+        "name": "lammps/share/lammps/potentials/README",
+        "size": 6331
+      },
+      {
+        "name": "lammps/share/lammps/potentials/README.reax",
+        "size": 2505
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si.b.meam.sw.spline",
+        "size": 8986
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si.edip",
+        "size": 1085
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si.nn.mliap.descriptor",
+        "size": 174
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si.nn.mliap.model",
+        "size": 16790
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si.sw",
+        "size": 813
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si.tersoff",
+        "size": 872
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si.tersoff.mod",
+        "size": 1256
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si.tersoff.modc",
+        "size": 453
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si_1.meam.spline",
+        "size": 4367
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si_2.meam.spline",
+        "size": 2288
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si_Zuo_JPCA2020.quadratic.snap",
+        "size": 473
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si_Zuo_JPCA2020.quadratic.snapcoeff",
+        "size": 37963
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si_Zuo_JPCA2020.quadratic.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si_Zuo_JPCA2020.snap",
+        "size": 453
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si_Zuo_JPCA2020.snapcoeff",
+        "size": 1626
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Si_Zuo_JPCA2020.snapparam",
+        "size": 443
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC.edip",
+        "size": 1779
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC.gw",
+        "size": 1517
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC.gw.zbl",
+        "size": 1667
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC.meam",
+        "size": 286
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC.tersoff",
+        "size": 1742
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC.tersoff.zbl",
+        "size": 2128
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC.vashishta",
+        "size": 1631
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC_1989.tersoff",
+        "size": 1646
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC_1990.tersoff",
+        "size": 1547
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC_1994.tersoff",
+        "size": 1620
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiC_Erhart-Albe.tersoff",
+        "size": 1784
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiCGe.tersoff",
+        "size": 4078
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiGeH.sw.quip",
+        "size": 2642
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiO.1990.vashishta",
+        "size": 1671
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiO.1994.vashishta",
+        "size": 1532
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiO.1997.vashishta",
+        "size": 1508
+      },
+      {
+        "name": "lammps/share/lammps/potentials/SiO.tersoff",
+        "size": 1949
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta06A.mliap",
+        "size": 569
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta06A.mliap.descriptor",
+        "size": 364
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta06A.mliap.model",
+        "size": 536
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta06A.nn.mliap",
+        "size": 571
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta06A.nn.mliap.model",
+        "size": 784
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta06A.pytorch.mliap",
+        "size": 584
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta06A.snap",
+        "size": 530
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta06A.snapcoeff",
+        "size": 526
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta06A.snapparam",
+        "size": 318
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta4.mgpt.parmin",
+        "size": 74
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta4.mgpt.potin",
+        "size": 343554
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta4.mgpt.README",
+        "size": 2357
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta6.8x.mgpt.parmin",
+        "size": 74
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta6.8x.mgpt.potin",
+        "size": 586271
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta6.8x.mgpt.README",
+        "size": 3062
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta_coeff.pod",
+        "size": 412
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ta_param.pod",
+        "size": 1036
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ti.meam.spline",
+        "size": 4162
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ti.meam.sw.spline",
+        "size": 4516
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Ti.rann",
+        "size": 23112
+      },
+      {
+        "name": "lammps/share/lammps/potentials/TiO.meam.spline",
+        "size": 4025
+      },
+      {
+        "name": "lammps/share/lammps/potentials/TiZr_2.rann",
+        "size": 47986
+      },
+      {
+        "name": "lammps/share/lammps/potentials/TlBr_msw.poly",
+        "size": 656838
+      },
+      {
+        "name": "lammps/share/lammps/potentials/TMD.ILP",
+        "size": 2594
+      },
+      {
+        "name": "lammps/share/lammps/potentials/tmd.sw.mod",
+        "size": 11260
+      },
+      {
+        "name": "lammps/share/lammps/potentials/V6.1.mgpt.parmin",
+        "size": 74
+      },
+      {
+        "name": "lammps/share/lammps/potentials/V6.1.mgpt.potin",
+        "size": 505171
+      },
+      {
+        "name": "lammps/share/lammps/potentials/V6.1.mgpt.README",
+        "size": 2996
+      },
+      {
+        "name": "lammps/share/lammps/potentials/VFe_mm.eam.fs",
+        "size": 2286416
+      },
+      {
+        "name": "lammps/share/lammps/potentials/W.quadratic.mliap",
+        "size": 480
+      },
+      {
+        "name": "lammps/share/lammps/potentials/W.quadratic.mliap.descriptor",
+        "size": 254
+      },
+      {
+        "name": "lammps/share/lammps/potentials/W.quadratic.mliap.model",
+        "size": 8565
+      },
+      {
+        "name": "lammps/share/lammps/potentials/W_2940_2017_2.snap",
+        "size": 629
+      },
+      {
+        "name": "lammps/share/lammps/potentials/W_2940_2017_2.snapcoeff",
+        "size": 1280
+      },
+      {
+        "name": "lammps/share/lammps/potentials/W_2940_2017_2.snapparam",
+        "size": 331
+      },
+      {
+        "name": "lammps/share/lammps/potentials/W_2940_2017_2_He_JW2013.snap",
+        "size": 966
+      },
+      {
+        "name": "lammps/share/lammps/potentials/W_He_JW2013.table",
+        "size": 19116
+      },
+      {
+        "name": "lammps/share/lammps/potentials/W_zhou.eam.alloy",
+        "size": 745219
+      },
+      {
+        "name": "lammps/share/lammps/potentials/WBe_Wood_PRB2019.mliap",
+        "size": 741
+      },
+      {
+        "name": "lammps/share/lammps/potentials/WBe_Wood_PRB2019.mliap.descriptor",
+        "size": 427
+      },
+      {
+        "name": "lammps/share/lammps/potentials/WBe_Wood_PRB2019.mliap.model",
+        "size": 4305
+      },
+      {
+        "name": "lammps/share/lammps/potentials/WBe_Wood_PRB2019.snap",
+        "size": 697
+      },
+      {
+        "name": "lammps/share/lammps/potentials/WBe_Wood_PRB2019.snapcoeff",
+        "size": 4316
+      },
+      {
+        "name": "lammps/share/lammps/potentials/WBe_Wood_PRB2019.snapparam",
+        "size": 361
+      },
+      {
+        "name": "lammps/share/lammps/potentials/WL.meam",
+        "size": 331
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Zn.rann",
+        "size": 19463
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Zr.rann",
+        "size": 19482
+      },
+      {
+        "name": "lammps/share/lammps/potentials/Zr_mm.eam.fs",
+        "size": 762432
+      },
+      {
+        "name": "lammps/share/man/man1/lmp.1",
+        "size": 13821
+      },
+      {
+        "name": "lammps/share/man/man1/msi2lmp.1",
+        "size": 4287
+      },
+      {
+        "name": "lammps/stl_bin2txt.exe",
+        "size": 13312
+      },
+      {
+        "name": "lammps-2025.7.22.4.0.dist-info/METADATA",
+        "size": 23736
+      },
+      {
+        "name": "lammps-2025.7.22.4.0.dist-info/WHEEL",
+        "size": 127
+      },
+      {
+        "name": "lammps-2025.7.22.4.0.dist-info/entry_points.txt",
+        "size": 47
+      },
+      {
+        "name": "lammps-2025.7.22.4.0.dist-info/licenses/LICENSE",
+        "size": 18059
+      },
+      {
+        "name": "lammps-2025.7.22.4.0.dist-info/RECORD",
+        "size": 46928
+      }
+    ]
+  },
+  "mujoco-core": {
+    "url": "https://files.pythonhosted.org/packages/c7/17/d8df408407df282374c6e5a874430603ef717f8b2be47fe8e8ef31ccdc40/mujoco_core-4.2.0-cp314-cp314-win_amd64.whl",
+    "size_bytes": 9034411,
+    "entry_count": 211,
+    "entries": [
+      {
+        "name": "mujoco/__init__.py",
+        "size": 10995
+      },
+      {
+        "name": "mujoco/_batch.cp314-win_amd64.pyd",
+        "size": 460800
+      },
+      {
+        "name": "mujoco/_callbacks.cp314-win_amd64.pyd",
+        "size": 314880
+      },
+      {
+        "name": "mujoco/_constants.cp314-win_amd64.pyd",
+        "size": 230400
+      },
+      {
+        "name": "mujoco/_enums.cp314-win_amd64.pyd",
+        "size": 5627392
+      },
+      {
+        "name": "mujoco/_errors.cp314-win_amd64.pyd",
+        "size": 217600
+      },
+      {
+        "name": "mujoco/_functions.cp314-win_amd64.pyd",
+        "size": 1144320
+      },
+      {
+        "name": "mujoco/_render.cp314-win_amd64.pyd",
+        "size": 524800
+      },
+      {
+        "name": "mujoco/_rollout.cp314-win_amd64.pyd",
+        "size": 349184
+      },
+      {
+        "name": "mujoco/_simulate.cp314-win_amd64.pyd",
+        "size": 664576
+      },
+      {
+        "name": "mujoco/_specs.cp314-win_amd64.pyd",
+        "size": 5394432
+      },
+      {
+        "name": "mujoco/_structs.cp314-win_amd64.pyd",
+        "size": 6323712
+      },
+      {
+        "name": "mujoco/_version.py",
+        "size": 745
+      },
+      {
+        "name": "mujoco/batch.py",
+        "size": 36716
+      },
+      {
+        "name": "mujoco/batch_test.py",
+        "size": 44244
+      },
+      {
+        "name": "mujoco/bindings_test.py",
+        "size": 115798
+      },
+      {
+        "name": "mujoco/egl_test.py",
+        "size": 6781
+      },
+      {
+        "name": "mujoco/gil_test.py",
+        "size": 1181
+      },
+      {
+        "name": "mujoco/gl_context.py",
+        "size": 881
+      },
+      {
+        "name": "mujoco/memory_leak_test.py",
+        "size": 2379
+      },
+      {
+        "name": "mujoco/minimize.py",
+        "size": 21303
+      },
+      {
+        "name": "mujoco/minimize_test.py",
+        "size": 21838
+      },
+      {
+        "name": "mujoco/mjrf.py",
+        "size": 1478
+      },
+      {
+        "name": "mujoco/msh2obj.py",
+        "size": 4350
+      },
+      {
+        "name": "mujoco/msh2obj_test.py",
+        "size": 4886
+      },
+      {
+        "name": "mujoco/mujoco.dll",
+        "size": 7609856
+      },
+      {
+        "name": "mujoco/render_test.py",
+        "size": 23759
+      },
+      {
+        "name": "mujoco/renderer.py",
+        "size": 884
+      },
+      {
+        "name": "mujoco/renderer_test.py",
+        "size": 17427
+      },
+      {
+        "name": "mujoco/rollout.py",
+        "size": 15177
+      },
+      {
+        "name": "mujoco/rollout_test.py",
+        "size": 44662
+      },
+      {
+        "name": "mujoco/specs_test.py",
+        "size": 125424
+      },
+      {
+        "name": "mujoco/thread_safety_test.py",
+        "size": 6534
+      },
+      {
+        "name": "mujoco/vfs_test.py",
+        "size": 6919
+      },
+      {
+        "name": "mujoco/viewer.py",
+        "size": 18559
+      },
+      {
+        "name": "mujoco/viewer_test.py",
+        "size": 979
+      },
+      {
+        "name": "mujoco/cgl/__init__.py",
+        "size": 3319
+      },
+      {
+        "name": "mujoco/cgl/cgl.py",
+        "size": 5215
+      },
+      {
+        "name": "mujoco/doc/XMLreference.rst",
+        "size": 527547
+      },
+      {
+        "name": "mujoco/doc/XMLschema.rst",
+        "size": 179359
+      },
+      {
+        "name": "mujoco/doc/XMLunits.rst",
+        "size": 60997
+      },
+      {
+        "name": "mujoco/doc/changelog.rst",
+        "size": 339876
+      },
+      {
+        "name": "mujoco/doc/index.rst",
+        "size": 761
+      },
+      {
+        "name": "mujoco/doc/mjx.rst",
+        "size": 31148
+      },
+      {
+        "name": "mujoco/doc/mjx_api.rst",
+        "size": 729
+      },
+      {
+        "name": "mujoco/doc/modeling.rst",
+        "size": 178524
+      },
+      {
+        "name": "mujoco/doc/models.rst",
+        "size": 8511
+      },
+      {
+        "name": "mujoco/doc/overview.rst",
+        "size": 63376
+      },
+      {
+        "name": "mujoco/doc/python.rst",
+        "size": 73530
+      },
+      {
+        "name": "mujoco/doc/unity.rst",
+        "size": 19294
+      },
+      {
+        "name": "mujoco/doc/APIreference/APIfunctions.rst",
+        "size": 2939
+      },
+      {
+        "name": "mujoco/doc/APIreference/APIglobals.rst",
+        "size": 23648
+      },
+      {
+        "name": "mujoco/doc/APIreference/APItypes.rst",
+        "size": 64684
+      },
+      {
+        "name": "mujoco/doc/APIreference/functions.rst",
+        "size": 199215
+      },
+      {
+        "name": "mujoco/doc/APIreference/functions_override.rst",
+        "size": 76331
+      },
+      {
+        "name": "mujoco/doc/APIreference/index.rst",
+        "size": 865
+      },
+      {
+        "name": "mujoco/doc/OpenUSD/building.rst",
+        "size": 2104
+      },
+      {
+        "name": "mujoco/doc/OpenUSD/exporting.rst",
+        "size": 1537
+      },
+      {
+        "name": "mujoco/doc/OpenUSD/importing.rst",
+        "size": 1024
+      },
+      {
+        "name": "mujoco/doc/OpenUSD/index.rst",
+        "size": 2950
+      },
+      {
+        "name": "mujoco/doc/OpenUSD/mjcPhysics.rst",
+        "size": 5494
+      },
+      {
+        "name": "mujoco/doc/OpenUSD/mjcf_file_format_plugin.rst",
+        "size": 3026
+      },
+      {
+        "name": "mujoco/doc/computation/fluid.rst",
+        "size": 32379
+      },
+      {
+        "name": "mujoco/doc/computation/index.rst",
+        "size": 162992
+      },
+      {
+        "name": "mujoco/doc/computation/speculative.rst",
+        "size": 20785
+      },
+      {
+        "name": "mujoco/doc/includes/macros.rst",
+        "size": 930
+      },
+      {
+        "name": "mujoco/doc/includes/roles.rst",
+        "size": 555
+      },
+      {
+        "name": "mujoco/doc/mjwarp/api.rst",
+        "size": 390
+      },
+      {
+        "name": "mujoco/doc/mjwarp/index.rst",
+        "size": 74668
+      },
+      {
+        "name": "mujoco/doc/programming/extension.rst",
+        "size": 32355
+      },
+      {
+        "name": "mujoco/doc/programming/index.rst",
+        "size": 21216
+      },
+      {
+        "name": "mujoco/doc/programming/modeledit.rst",
+        "size": 21616
+      },
+      {
+        "name": "mujoco/doc/programming/rendering.rst",
+        "size": 45245
+      },
+      {
+        "name": "mujoco/doc/programming/samples.rst",
+        "size": 21714
+      },
+      {
+        "name": "mujoco/doc/programming/simulation.rst",
+        "size": 95414
+      },
+      {
+        "name": "mujoco/doc/programming/ui.rst",
+        "size": 6039
+      },
+      {
+        "name": "mujoco/doc/programming/visualization.rst",
+        "size": 18227
+      },
+      {
+        "name": "mujoco/doc/skills/README.md",
+        "size": 7835
+      },
+      {
+        "name": "mujoco/doc/skills/accelerated/SKILL.md",
+        "size": 13262
+      },
+      {
+        "name": "mujoco/doc/skills/deformables/SKILL.md",
+        "size": 45218
+      },
+      {
+        "name": "mujoco/doc/skills/deformables/references/benchmarks.md",
+        "size": 35137
+      },
+      {
+        "name": "mujoco/doc/skills/deformables/references/mjwarp.md",
+        "size": 13834
+      },
+      {
+        "name": "mujoco/doc/skills/gui/SKILL.md",
+        "size": 33311
+      },
+      {
+        "name": "mujoco/doc/skills/parity/SKILL.md",
+        "size": 28465
+      },
+      {
+        "name": "mujoco/doc/skills/python/SKILL.md",
+        "size": 23704
+      },
+      {
+        "name": "mujoco/doc/skills/rendering/SKILL.md",
+        "size": 12741
+      },
+      {
+        "name": "mujoco/doc/skills/spec_editing/SKILL.md",
+        "size": 17929
+      },
+      {
+        "name": "mujoco/doc/skills/studio/SKILL.md",
+        "size": 33107
+      },
+      {
+        "name": "mujoco/doc/studio/architecture.rst",
+        "size": 9158
+      },
+      {
+        "name": "mujoco/doc/studio/cpp.rst",
+        "size": 7287
+      },
+      {
+        "name": "mujoco/doc/studio/index.rst",
+        "size": 6723
+      },
+      {
+        "name": "mujoco/doc/studio/native_viewers.rst",
+        "size": 7963
+      },
+      {
+        "name": "mujoco/doc/studio/python_plugins.rst",
+        "size": 38747
+      },
+      {
+        "name": "mujoco/doc/studio/web_viewers.rst",
+        "size": 16314
+      },
+      {
+        "name": "mujoco/egl/__init__.py",
+        "size": 9675
+      },
+      {
+        "name": "mujoco/egl/egl_ext.py",
+        "size": 4507
+      },
+      {
+        "name": "mujoco/glfw/__init__.py",
+        "size": 1805
+      },
+      {
+        "name": "mujoco/include/mujoco/mjassert.h",
+        "size": 5109
+      },
+      {
+        "name": "mujoco/include/mujoco/mjbatch.h",
+        "size": 5998
+      },
+      {
+        "name": "mujoco/include/mujoco/mjdata.h",
+        "size": 29011
+      },
+      {
+        "name": "mujoco/include/mujoco/mjexport.h",
+        "size": 1806
+      },
+      {
+        "name": "mujoco/include/mujoco/mjmacro.h",
+        "size": 1513
+      },
+      {
+        "name": "mujoco/include/mujoco/mjmodel.h",
+        "size": 68620
+      },
+      {
+        "name": "mujoco/include/mujoco/mjplugin.h",
+        "size": 11082
+      },
+      {
+        "name": "mujoco/include/mujoco/mjrender.h",
+        "size": 10715
+      },
+      {
+        "name": "mujoco/include/mujoco/mjrfilament.h",
+        "size": 32585
+      },
+      {
+        "name": "mujoco/include/mujoco/mjsan.h",
+        "size": 2955
+      },
+      {
+        "name": "mujoco/include/mujoco/mjspec.h",
+        "size": 42601
+      },
+      {
+        "name": "mujoco/include/mujoco/mjspecmacro.h",
+        "size": 28714
+      },
+      {
+        "name": "mujoco/include/mujoco/mjtype.h",
+        "size": 32072
+      },
+      {
+        "name": "mujoco/include/mujoco/mjui.h",
+        "size": 14531
+      },
+      {
+        "name": "mujoco/include/mujoco/mjvisualize.h",
+        "size": 20586
+      },
+      {
+        "name": "mujoco/include/mujoco/mjxmacro.h",
+        "size": 89526
+      },
+      {
+        "name": "mujoco/include/mujoco/mujoco.h",
+        "size": 95660
+      },
+      {
+        "name": "mujoco/introspect/__init__.py",
+        "size": 674
+      },
+      {
+        "name": "mujoco/introspect/ast_nodes.py",
+        "size": 9085
+      },
+      {
+        "name": "mujoco/introspect/ast_nodes_test.py",
+        "size": 7828
+      },
+      {
+        "name": "mujoco/introspect/enums.py",
+        "size": 36564
+      },
+      {
+        "name": "mujoco/introspect/enums_test.py",
+        "size": 3190
+      },
+      {
+        "name": "mujoco/introspect/functions.py",
+        "size": 450444
+      },
+      {
+        "name": "mujoco/introspect/functions_test.py",
+        "size": 2975
+      },
+      {
+        "name": "mujoco/introspect/mjxmacro.py",
+        "size": 1518
+      },
+      {
+        "name": "mujoco/introspect/structs.py",
+        "size": 468467
+      },
+      {
+        "name": "mujoco/introspect/structs_test.py",
+        "size": 5603
+      },
+      {
+        "name": "mujoco/introspect/type_parsing.py",
+        "size": 6005
+      },
+      {
+        "name": "mujoco/introspect/type_parsing_test.py",
+        "size": 1999
+      },
+      {
+        "name": "mujoco/introspect/codegen/ast_processor.py",
+        "size": 13241
+      },
+      {
+        "name": "mujoco/introspect/codegen/formatter.py",
+        "size": 4756
+      },
+      {
+        "name": "mujoco/introspect/codegen/generate.py",
+        "size": 4819
+      },
+      {
+        "name": "mujoco/osmesa/__init__.py",
+        "size": 3837
+      },
+      {
+        "name": "mujoco/plugin/actuator.dll",
+        "size": 17920
+      },
+      {
+        "name": "mujoco/plugin/sdf_plugin.dll",
+        "size": 33280
+      },
+      {
+        "name": "mujoco/plugin/sensor.dll",
+        "size": 38912
+      },
+      {
+        "name": "mujoco/rendering/__init__.py",
+        "size": 777
+      },
+      {
+        "name": "mujoco/rendering/classic/__init__.py",
+        "size": 684
+      },
+      {
+        "name": "mujoco/rendering/classic/gl_context.py",
+        "size": 2547
+      },
+      {
+        "name": "mujoco/rendering/classic/renderer.py",
+        "size": 13556
+      },
+      {
+        "name": "mujoco/rendering/filament/__init__.py",
+        "size": 799
+      },
+      {
+        "name": "mujoco/rendering/filament/model_scene.py",
+        "size": 2050
+      },
+      {
+        "name": "mujoco/rendering/filament/renderer.py",
+        "size": 9051
+      },
+      {
+        "name": "mujoco/sysid/__init__.py",
+        "size": 4095
+      },
+      {
+        "name": "mujoco/sysid/py.typed",
+        "size": 0
+      },
+      {
+        "name": "mujoco/sysid/_src/__init__.py",
+        "size": 675
+      },
+      {
+        "name": "mujoco/sysid/_src/io.py",
+        "size": 3031
+      },
+      {
+        "name": "mujoco/sysid/_src/model_modifier.py",
+        "size": 17815
+      },
+      {
+        "name": "mujoco/sysid/_src/optimize.py",
+        "size": 12736
+      },
+      {
+        "name": "mujoco/sysid/_src/parameter.py",
+        "size": 23134
+      },
+      {
+        "name": "mujoco/sysid/_src/plotting.py",
+        "size": 3642
+      },
+      {
+        "name": "mujoco/sysid/_src/residual.py",
+        "size": 16638
+      },
+      {
+        "name": "mujoco/sysid/_src/signal_modifier.py",
+        "size": 10430
+      },
+      {
+        "name": "mujoco/sysid/_src/signal_transform.py",
+        "size": 11310
+      },
+      {
+        "name": "mujoco/sysid/_src/timeseries.py",
+        "size": 27836
+      },
+      {
+        "name": "mujoco/sysid/_src/trajectory.py",
+        "size": 25868
+      },
+      {
+        "name": "mujoco/sysid/report/builder.py",
+        "size": 4104
+      },
+      {
+        "name": "mujoco/sysid/report/defaults.py",
+        "size": 9346
+      },
+      {
+        "name": "mujoco/sysid/report/utils.py",
+        "size": 1955
+      },
+      {
+        "name": "mujoco/sysid/report/sections/__init__.py",
+        "size": 675
+      },
+      {
+        "name": "mujoco/sysid/report/sections/base.py",
+        "size": 1915
+      },
+      {
+        "name": "mujoco/sysid/report/sections/covariance.py",
+        "size": 5529
+      },
+      {
+        "name": "mujoco/sysid/report/sections/group.py",
+        "size": 1693
+      },
+      {
+        "name": "mujoco/sysid/report/sections/insights.py",
+        "size": 3358
+      },
+      {
+        "name": "mujoco/sysid/report/sections/optimization_trace.py",
+        "size": 14783
+      },
+      {
+        "name": "mujoco/sysid/report/sections/parameter_distribution.py",
+        "size": 12973
+      },
+      {
+        "name": "mujoco/sysid/report/sections/parameters.py",
+        "size": 7510
+      },
+      {
+        "name": "mujoco/sysid/report/sections/row.py",
+        "size": 1770
+      },
+      {
+        "name": "mujoco/sysid/report/sections/signals.py",
+        "size": 6909
+      },
+      {
+        "name": "mujoco/sysid/report/sections/video.py",
+        "size": 6842
+      },
+      {
+        "name": "mujoco/sysid/report/templates/covariance.html",
+        "size": 5907
+      },
+      {
+        "name": "mujoco/sysid/report/templates/group.html",
+        "size": 500
+      },
+      {
+        "name": "mujoco/sysid/report/templates/insights.html",
+        "size": 2261
+      },
+      {
+        "name": "mujoco/sysid/report/templates/layout.html",
+        "size": 17971
+      },
+      {
+        "name": "mujoco/sysid/report/templates/optimization_trace.html",
+        "size": 422
+      },
+      {
+        "name": "mujoco/sysid/report/templates/parameter_confidence.html",
+        "size": 40
+      },
+      {
+        "name": "mujoco/sysid/report/templates/parameters_table.html",
+        "size": 3972
+      },
+      {
+        "name": "mujoco/sysid/report/templates/plot_generic.html",
+        "size": 251
+      },
+      {
+        "name": "mujoco/sysid/report/templates/row.html",
+        "size": 528
+      },
+      {
+        "name": "mujoco/sysid/report/templates/signals.html",
+        "size": 73
+      },
+      {
+        "name": "mujoco/sysid/report/templates/video.html",
+        "size": 573
+      },
+      {
+        "name": "mujoco/sysid/tests/__init__.py",
+        "size": 675
+      },
+      {
+        "name": "mujoco/sysid/tests/conftest.py",
+        "size": 7783
+      },
+      {
+        "name": "mujoco/sysid/tests/test_integration.py",
+        "size": 19556
+      },
+      {
+        "name": "mujoco/sysid/tests/test_model_modifier.py",
+        "size": 11811
+      },
+      {
+        "name": "mujoco/sysid/tests/test_optimize.py",
+        "size": 4306
+      },
+      {
+        "name": "mujoco/sysid/tests/test_parameter.py",
+        "size": 12848
+      },
+      {
+        "name": "mujoco/sysid/tests/test_report.py",
+        "size": 2138
+      },
+      {
+        "name": "mujoco/sysid/tests/test_residual.py",
+        "size": 10462
+      },
+      {
+        "name": "mujoco/sysid/tests/test_signal.py",
+        "size": 25074
+      },
+      {
+        "name": "mujoco/sysid/tests/test_timeseries.py",
+        "size": 23436
+      },
+      {
+        "name": "mujoco/sysid/tests/test_trajectory.py",
+        "size": 19789
+      },
+      {
+        "name": "mujoco/testdata/MJCF_NoRoot.zip",
+        "size": 5161
+      },
+      {
+        "name": "mujoco/testdata/MJCF_Root.zip",
+        "size": 5626
+      },
+      {
+        "name": "mujoco/testdata/abdomen_1_body.msh",
+        "size": 157480
+      },
+      {
+        "name": "mujoco/testdata/model.urdf",
+        "size": 74
+      },
+      {
+        "name": "mujoco/testdata/model.xml",
+        "size": 7772
+      },
+      {
+        "name": "mujoco/testdata/msh.xml",
+        "size": 100
+      },
+      {
+        "name": "mujoco/testdata/simple_usd_preview_surface.usda",
+        "size": 2626
+      },
+      {
+        "name": "mujoco/testdata/usd_golden.usda",
+        "size": 2846
+      },
+      {
+        "name": "mujoco/usd/camera.py",
+        "size": 2182
+      },
+      {
+        "name": "mujoco/usd/demo.py",
+        "size": 2679
+      },
+      {
+        "name": "mujoco/usd/exporter.py",
+        "size": 17211
+      },
+      {
+        "name": "mujoco/usd/exporter_test.py",
+        "size": 5439
+      },
+      {
+        "name": "mujoco/usd/lights.py",
+        "size": 3155
+      },
+      {
+        "name": "mujoco/usd/objects.py",
+        "size": 19803
+      },
+      {
+        "name": "mujoco/usd/shapes.py",
+        "size": 13303
+      },
+      {
+        "name": "mujoco/usd/utils.py",
+        "size": 1119
+      },
+      {
+        "name": "mujoco_core-4.2.0.dist-info/licenses/LICENSE",
+        "size": 11358
+      },
+      {
+        "name": "mujoco_core-4.2.0.dist-info/licenses/LICENSES_THIRD_PARTY.md",
+        "size": 227883
+      },
+      {
+        "name": "mujoco_core-4.2.0.dist-info/METADATA",
+        "size": 238107
+      },
+      {
+        "name": "mujoco_core-4.2.0.dist-info/WHEEL",
+        "size": 101
+      },
+      {
+        "name": "mujoco_core-4.2.0.dist-info/top_level.txt",
+        "size": 7
+      },
+      {
+        "name": "mujoco_core-4.2.0.dist-info/RECORD",
+        "size": 18695
+      }
+    ]
+  },
+  "quadrants": {
+    "url": "https://files.pythonhosted.org/packages/fd/fa/5744e7853becfb5f534866b5b04b8a5999c00b860faa5dc548cd8eda8936/quadrants-1.6.0-cp314-cp314-win_amd64.whl",
+    "size_bytes": 29953663,
+    "entry_count": 186,
+    "entries": [
+      {
+        "name": "quadrants/__init__.py",
+        "size": 2112
+      },
+      {
+        "name": "quadrants/_funcs.py",
+        "size": 17939
+      },
+      {
+        "name": "quadrants/_funcs_sym_eig_general.py",
+        "size": 8702
+      },
+      {
+        "name": "quadrants/_kernels.py",
+        "size": 12908
+      },
+      {
+        "name": "quadrants/_lib/__init__.py",
+        "size": 97
+      },
+      {
+        "name": "quadrants/_lib/core/__init__.py",
+        "size": 0
+      },
+      {
+        "name": "quadrants/_lib/core/py.typed",
+        "size": 0
+      },
+      {
+        "name": "quadrants/_lib/core/quadrants_python.cp314-win_amd64.pyd",
+        "size": 69137408
+      },
+      {
+        "name": "quadrants/_lib/core/quadrants_python.pyi",
+        "size": 100108
+      },
+      {
+        "name": "quadrants/_lib/runtime/runtime_cuda.bc",
+        "size": 170976
+      },
+      {
+        "name": "quadrants/_lib/runtime/runtime_x64.bc",
+        "size": 153008
+      },
+      {
+        "name": "quadrants/_lib/runtime/slim_libdevice.10.bc",
+        "size": 171892
+      },
+      {
+        "name": "quadrants/_lib/utils.py",
+        "size": 9450
+      },
+      {
+        "name": "quadrants/_logging.py",
+        "size": 3828
+      },
+      {
+        "name": "quadrants/_snode/__init__.py",
+        "size": 108
+      },
+      {
+        "name": "quadrants/_snode/fields_builder.py",
+        "size": 6934
+      },
+      {
+        "name": "quadrants/_snode/snode_tree.py",
+        "size": 1346
+      },
+      {
+        "name": "quadrants/_tensor.py",
+        "size": 11394
+      },
+      {
+        "name": "quadrants/_tensor_wrapper.py",
+        "size": 18089
+      },
+      {
+        "name": "quadrants/_version.py",
+        "size": 23
+      },
+      {
+        "name": "quadrants/_warnings.py",
+        "size": 601
+      },
+      {
+        "name": "quadrants/ad/__init__.py",
+        "size": 50
+      },
+      {
+        "name": "quadrants/ad/_ad.py",
+        "size": 19774
+      },
+      {
+        "name": "quadrants/algorithms/__init__.py",
+        "size": 912
+      },
+      {
+        "name": "quadrants/algorithms/_algorithms.py",
+        "size": 6924
+      },
+      {
+        "name": "quadrants/algorithms/_radix_sort.py",
+        "size": 21246
+      },
+      {
+        "name": "quadrants/algorithms/_reduce.py",
+        "size": 23862
+      },
+      {
+        "name": "quadrants/algorithms/_reduce_by_key.py",
+        "size": 10280
+      },
+      {
+        "name": "quadrants/algorithms/_scan.py",
+        "size": 27860
+      },
+      {
+        "name": "quadrants/algorithms/_select.py",
+        "size": 8444
+      },
+      {
+        "name": "quadrants/assets/Go-Regular.ttf",
+        "size": 134988
+      },
+      {
+        "name": "quadrants/assets/static/imgs/ti_gallery.png",
+        "size": 263871
+      },
+      {
+        "name": "quadrants/examples/lcg_python.py",
+        "size": 525
+      },
+      {
+        "name": "quadrants/examples/lcg_taichi.py",
+        "size": 722
+      },
+      {
+        "name": "quadrants/examples/minimal.py",
+        "size": 634
+      },
+      {
+        "name": "quadrants/experimental.py",
+        "size": 342
+      },
+      {
+        "name": "quadrants/interop/__init__.py",
+        "size": 375
+      },
+      {
+        "name": "quadrants/interop/_torch_mps.py",
+        "size": 2546
+      },
+      {
+        "name": "quadrants/lang/__init__.py",
+        "size": 1503
+      },
+      {
+        "name": "quadrants/lang/_container_aliases.py",
+        "size": 6551
+      },
+      {
+        "name": "quadrants/lang/_environment_configurator.py",
+        "size": 2252
+      },
+      {
+        "name": "quadrants/lang/_exceptions.py",
+        "size": 260
+      },
+      {
+        "name": "quadrants/lang/_fast_caching/__init__.py",
+        "size": 0
+      },
+      {
+        "name": "quadrants/lang/_fast_caching/args_hasher.py",
+        "size": 23046
+      },
+      {
+        "name": "quadrants/lang/_fast_caching/config_hasher.py",
+        "size": 2944
+      },
+      {
+        "name": "quadrants/lang/_fast_caching/fast_caching_types.py",
+        "size": 661
+      },
+      {
+        "name": "quadrants/lang/_fast_caching/function_hasher.py",
+        "size": 2282
+      },
+      {
+        "name": "quadrants/lang/_fast_caching/hash_utils.py",
+        "size": 322
+      },
+      {
+        "name": "quadrants/lang/_fast_caching/python_side_cache.py",
+        "size": 2390
+      },
+      {
+        "name": "quadrants/lang/_fast_caching/src_hasher.py",
+        "size": 21706
+      },
+      {
+        "name": "quadrants/lang/_fill_initializer.py",
+        "size": 3836
+      },
+      {
+        "name": "quadrants/lang/_final/__init__.py",
+        "size": 59
+      },
+      {
+        "name": "quadrants/lang/_final/final_annotation.py",
+        "size": 9622
+      },
+      {
+        "name": "quadrants/lang/_final/final_class_identity.py",
+        "size": 12761
+      },
+      {
+        "name": "quadrants/lang/_final/final_constant_values.py",
+        "size": 4178
+      },
+      {
+        "name": "quadrants/lang/_final/final_dataclass_fields.py",
+        "size": 8845
+      },
+      {
+        "name": "quadrants/lang/_final/final_enum_validation.py",
+        "size": 14777
+      },
+      {
+        "name": "quadrants/lang/_frozen_data_oriented_attributes.py",
+        "size": 4407
+      },
+      {
+        "name": "quadrants/lang/_func_base.py",
+        "size": 40918
+      },
+      {
+        "name": "quadrants/lang/_kernel_coverage.py",
+        "size": 10792
+      },
+      {
+        "name": "quadrants/lang/_kernel_specialization_mapper.py",
+        "size": 8264
+      },
+      {
+        "name": "quadrants/lang/_kernel_specialization_mapper_hotpath.py",
+        "size": 17719
+      },
+      {
+        "name": "quadrants/lang/_kernel_types.py",
+        "size": 2620
+      },
+      {
+        "name": "quadrants/lang/_metal_interop.py",
+        "size": 2848
+      },
+      {
+        "name": "quadrants/lang/_name_utils.py",
+        "size": 1960
+      },
+      {
+        "name": "quadrants/lang/_ndarray.py",
+        "size": 23083
+      },
+      {
+        "name": "quadrants/lang/_ndarray_pickle.py",
+        "size": 3066
+      },
+      {
+        "name": "quadrants/lang/_ndrange.py",
+        "size": 10706
+      },
+      {
+        "name": "quadrants/lang/_optional_annotation.py",
+        "size": 1491
+      },
+      {
+        "name": "quadrants/lang/_perf_dispatch.py",
+        "size": 22677
+      },
+      {
+        "name": "quadrants/lang/_pruning.py",
+        "size": 14140
+      },
+      {
+        "name": "quadrants/lang/_quadrants_callable.py",
+        "size": 9321
+      },
+      {
+        "name": "quadrants/lang/_runtime_typing/__init__.py",
+        "size": 76
+      },
+      {
+        "name": "quadrants/lang/_runtime_typing/argument_types.py",
+        "size": 1860
+      },
+      {
+        "name": "quadrants/lang/_runtime_typing/dataclass_in_data_oriented.py",
+        "size": 6226
+      },
+      {
+        "name": "quadrants/lang/_runtime_typing/dataclass_schemas.py",
+        "size": 11430
+      },
+      {
+        "name": "quadrants/lang/_runtime_typing/deferred_errors.py",
+        "size": 1648
+      },
+      {
+        "name": "quadrants/lang/_runtime_typing/specialization_signatures.py",
+        "size": 3552
+      },
+      {
+        "name": "quadrants/lang/_runtime_typing/types.py",
+        "size": 7406
+      },
+      {
+        "name": "quadrants/lang/_signature.py",
+        "size": 2441
+      },
+      {
+        "name": "quadrants/lang/_unpacked.py",
+        "size": 6991
+      },
+      {
+        "name": "quadrants/lang/_weak_identity_cache.py",
+        "size": 1430
+      },
+      {
+        "name": "quadrants/lang/_wrap_inspect.py",
+        "size": 8806
+      },
+      {
+        "name": "quadrants/lang/any_array.py",
+        "size": 4437
+      },
+      {
+        "name": "quadrants/lang/ast/__init__.py",
+        "size": 308
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformer.py",
+        "size": 92124
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformer_utils.py",
+        "size": 24058
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformers/__init__.py",
+        "size": 0
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformers/argument_binder.py",
+        "size": 20426
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformers/call_transformer.py",
+        "size": 13900
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformers/checkpoint_transformer.py",
+        "size": 22982
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformers/data_oriented_dataclass_collector.py",
+        "size": 2715
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformers/function_def_transformer.py",
+        "size": 19792
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformers/graph_api.py",
+        "size": 3105
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformers/graph_parallel_transformer.py",
+        "size": 15426
+      },
+      {
+        "name": "quadrants/lang/ast/ast_transformers/ndarray_arg_resolver.py",
+        "size": 3891
+      },
+      {
+        "name": "quadrants/lang/ast/checkers.py",
+        "size": 3912
+      },
+      {
+        "name": "quadrants/lang/ast/symbol_resolver.py",
+        "size": 2308
+      },
+      {
+        "name": "quadrants/lang/ast/transform.py",
+        "size": 279
+      },
+      {
+        "name": "quadrants/lang/checkpoint.py",
+        "size": 3566
+      },
+      {
+        "name": "quadrants/lang/common_ops.py",
+        "size": 8634
+      },
+      {
+        "name": "quadrants/lang/exception.py",
+        "size": 2401
+      },
+      {
+        "name": "quadrants/lang/expr.py",
+        "size": 7002
+      },
+      {
+        "name": "quadrants/lang/field.py",
+        "size": 34398
+      },
+      {
+        "name": "quadrants/lang/func.py",
+        "size": 9311
+      },
+      {
+        "name": "quadrants/lang/graph.py",
+        "size": 852
+      },
+      {
+        "name": "quadrants/lang/graph_parallel.py",
+        "size": 3462
+      },
+      {
+        "name": "quadrants/lang/graph_status.py",
+        "size": 2932
+      },
+      {
+        "name": "quadrants/lang/impl.py",
+        "size": 54200
+      },
+      {
+        "name": "quadrants/lang/intrinsics.py",
+        "size": 2478
+      },
+      {
+        "name": "quadrants/lang/kernel.py",
+        "size": 69010
+      },
+      {
+        "name": "quadrants/lang/kernel_arguments.py",
+        "size": 6294
+      },
+      {
+        "name": "quadrants/lang/kernel_checkpoint.py",
+        "size": 4604
+      },
+      {
+        "name": "quadrants/lang/kernel_impl.py",
+        "size": 16687
+      },
+      {
+        "name": "quadrants/lang/matrix.py",
+        "size": 82237
+      },
+      {
+        "name": "quadrants/lang/matrix_ops.py",
+        "size": 13147
+      },
+      {
+        "name": "quadrants/lang/matrix_ops_utils.py",
+        "size": 5440
+      },
+      {
+        "name": "quadrants/lang/mesh.py",
+        "size": 28108
+      },
+      {
+        "name": "quadrants/lang/misc.py",
+        "size": 32455
+      },
+      {
+        "name": "quadrants/lang/ops.py",
+        "size": 52803
+      },
+      {
+        "name": "quadrants/lang/runtime_ops.py",
+        "size": 412
+      },
+      {
+        "name": "quadrants/lang/shell.py",
+        "size": 1095
+      },
+      {
+        "name": "quadrants/lang/simt/__init__.py",
+        "size": 778
+      },
+      {
+        "name": "quadrants/lang/simt/_tile.py",
+        "size": 23896
+      },
+      {
+        "name": "quadrants/lang/simt/block.py",
+        "size": 39566
+      },
+      {
+        "name": "quadrants/lang/simt/grid.py",
+        "size": 1164
+      },
+      {
+        "name": "quadrants/lang/simt/reductions.py",
+        "size": 35594
+      },
+      {
+        "name": "quadrants/lang/simt/sorting.py",
+        "size": 9753
+      },
+      {
+        "name": "quadrants/lang/simt/subgroup.py",
+        "size": 26919
+      },
+      {
+        "name": "quadrants/lang/simt/tile_slicing.py",
+        "size": 2952
+      },
+      {
+        "name": "quadrants/lang/simt/warp.py",
+        "size": 3184
+      },
+      {
+        "name": "quadrants/lang/snode.py",
+        "size": 18349
+      },
+      {
+        "name": "quadrants/lang/stream.py",
+        "size": 6371
+      },
+      {
+        "name": "quadrants/lang/struct.py",
+        "size": 36143
+      },
+      {
+        "name": "quadrants/lang/util.py",
+        "size": 10897
+      },
+      {
+        "name": "quadrants/linalg/__init__.py",
+        "size": 322
+      },
+      {
+        "name": "quadrants/linalg/matrixfree_cg.py",
+        "size": 10732
+      },
+      {
+        "name": "quadrants/linalg/sparse_cg.py",
+        "size": 2628
+      },
+      {
+        "name": "quadrants/linalg/sparse_matrix.py",
+        "size": 11298
+      },
+      {
+        "name": "quadrants/linalg/sparse_solver.py",
+        "size": 5076
+      },
+      {
+        "name": "quadrants/math/__init__.py",
+        "size": 215
+      },
+      {
+        "name": "quadrants/math/_complex.py",
+        "size": 5205
+      },
+      {
+        "name": "quadrants/math/mathimpl.py",
+        "size": 25456
+      },
+      {
+        "name": "quadrants/profiler/__init__.py",
+        "size": 217
+      },
+      {
+        "name": "quadrants/profiler/kernel_metrics.py",
+        "size": 7903
+      },
+      {
+        "name": "quadrants/profiler/kernel_profiler.py",
+        "size": 22870
+      },
+      {
+        "name": "quadrants/profiler/memory_profiler.py",
+        "size": 359
+      },
+      {
+        "name": "quadrants/profiler/scoped_profiler.py",
+        "size": 1009
+      },
+      {
+        "name": "quadrants/sparse/__init__.py",
+        "size": 47
+      },
+      {
+        "name": "quadrants/sparse/_sparse_grid.py",
+        "size": 2569
+      },
+      {
+        "name": "quadrants/tools/__init__.py",
+        "size": 333
+      },
+      {
+        "name": "quadrants/tools/diagnose.py",
+        "size": 3574
+      },
+      {
+        "name": "quadrants/tools/np2ply.py",
+        "size": 15635
+      },
+      {
+        "name": "quadrants/tools/vtk.py",
+        "size": 1070
+      },
+      {
+        "name": "quadrants/types/__init__.py",
+        "size": 673
+      },
+      {
+        "name": "quadrants/types/annotations.py",
+        "size": 1903
+      },
+      {
+        "name": "quadrants/types/compound_types.py",
+        "size": 2482
+      },
+      {
+        "name": "quadrants/types/enums.py",
+        "size": 2112
+      },
+      {
+        "name": "quadrants/types/ndarray_type.py",
+        "size": 8340
+      },
+      {
+        "name": "quadrants/types/primitive_types.py",
+        "size": 4834
+      },
+      {
+        "name": "quadrants/types/quant.py",
+        "size": 3051
+      },
+      {
+        "name": "quadrants/types/utils.py",
+        "size": 277
+      },
+      {
+        "name": "quadrants_pytest/__init__.py",
+        "size": 1074
+      },
+      {
+        "name": "SPIRV-Tools/cmake/SPIRV-ToolsConfig.cmake",
+        "size": 230
+      },
+      {
+        "name": "SPIRV-Tools/cmake/SPIRV-ToolsTarget-release.cmake",
+        "size": 1477
+      },
+      {
+        "name": "SPIRV-Tools/cmake/SPIRV-ToolsTarget.cmake",
+        "size": 4468
+      },
+      {
+        "name": "SPIRV-Tools-diff/cmake/SPIRV-Tools-diffConfig.cmake",
+        "size": 280
+      },
+      {
+        "name": "SPIRV-Tools-diff/cmake/SPIRV-Tools-diffTargets-release.cmake",
+        "size": 890
+      },
+      {
+        "name": "SPIRV-Tools-diff/cmake/SPIRV-Tools-diffTargets.cmake",
+        "size": 5068
+      },
+      {
+        "name": "SPIRV-Tools-link/cmake/SPIRV-Tools-linkConfig.cmake",
+        "size": 280
+      },
+      {
+        "name": "SPIRV-Tools-link/cmake/SPIRV-Tools-linkTargets-release.cmake",
+        "size": 890
+      },
+      {
+        "name": "SPIRV-Tools-link/cmake/SPIRV-Tools-linkTargets.cmake",
+        "size": 5028
+      },
+      {
+        "name": "SPIRV-Tools-lint/cmake/SPIRV-Tools-lintConfig.cmake",
+        "size": 280
+      },
+      {
+        "name": "SPIRV-Tools-lint/cmake/SPIRV-Tools-lintTargets-release.cmake",
+        "size": 890
+      },
+      {
+        "name": "SPIRV-Tools-lint/cmake/SPIRV-Tools-lintTargets.cmake",
+        "size": 5068
+      },
+      {
+        "name": "SPIRV-Tools-opt/cmake/SPIRV-Tools-optConfig.cmake",
+        "size": 275
+      },
+      {
+        "name": "SPIRV-Tools-opt/cmake/SPIRV-Tools-optTargets-release.cmake",
+        "size": 883
+      },
+      {
+        "name": "SPIRV-Tools-opt/cmake/SPIRV-Tools-optTargets.cmake",
+        "size": 5029
+      },
+      {
+        "name": "SPIRV-Tools-reduce/cmake/SPIRV-Tools-reduceConfig.cmake",
+        "size": 290
+      },
+      {
+        "name": "SPIRV-Tools-reduce/cmake/SPIRV-Tools-reduceTarget-release.cmake",
+        "size": 904
+      },
+      {
+        "name": "SPIRV-Tools-reduce/cmake/SPIRV-Tools-reduceTarget.cmake",
+        "size": 5077
+      },
+      {
+        "name": "quadrants-1.6.0.dist-info/METADATA",
+        "size": 6590
+      },
+      {
+        "name": "quadrants-1.6.0.dist-info/WHEEL",
+        "size": 105
+      },
+      {
+        "name": "quadrants-1.6.0.dist-info/entry_points.txt",
+        "size": 41
+      },
+      {
+        "name": "quadrants-1.6.0.dist-info/licenses/LICENSE",
+        "size": 11558
+      },
+      {
+        "name": "quadrants-1.6.0.dist-info/RECORD",
+        "size": 17172
+      }
+    ]
+  }
+}

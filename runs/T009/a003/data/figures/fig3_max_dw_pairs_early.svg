@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+<rect x="0" y="0" width="920" height="520" fill="#ffffff"/>
+<text x="460" y="24" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" fill="#111111">Maximum absolute spin difference vs time (adjacent pairs, dense times)</text>
+<line x1="78.00" y1="54" x2="78.00" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="78.00" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0</text>
+<line x1="78" y1="462.00" x2="896" y2="462.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="466.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">4.86e-06</text>
+<line x1="241.60" y1="54" x2="241.60" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="241.60" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">1.00e-04</text>
+<line x1="78" y1="380.40" x2="896" y2="380.40" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="384.40" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">6.56e-05</text>
+<line x1="405.20" y1="54" x2="405.20" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="405.20" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">2.00e-04</text>
+<line x1="78" y1="298.80" x2="896" y2="298.80" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="302.80" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">8.85e-04</text>
+<line x1="568.80" y1="54" x2="568.80" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="568.80" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">3.00e-04</text>
+<line x1="78" y1="217.20" x2="896" y2="217.20" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="221.20" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.01195</text>
+<line x1="732.40" y1="54" x2="732.40" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="732.40" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">4.00e-04</text>
+<line x1="78" y1="135.60" x2="896" y2="135.60" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="139.60" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.1613</text>
+<line x1="896.00" y1="54" x2="896.00" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="896.00" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">5.00e-04</text>
+<line x1="78" y1="54.00" x2="896" y2="54.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="58.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">2.178</text>
+<rect x="78" y="54" width="818" height="408" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="487" y="506" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222">time t (s)</text>
+<text x="18" y="258" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222" transform="rotate(-90 18 258)">max abs spin diff (rad/s)</text>
+<polyline points="205.81,75.86 333.62,85.24 461.44,93.18 589.25,100.21 717.06,106.66 844.88,112.73" fill="none" stroke="#1f77b4" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="141.91,102.60 205.81,124.08 269.72,146.94 333.62,158.74 397.53,169.30 461.44,179.11 525.34,188.48 589.25,197.63 653.16,206.66 717.06,215.62 780.97,224.53 844.88,233.40" fill="none" stroke="#d62728" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="109.95,206.97 141.91,141.62 173.86,167.50 205.81,184.39 237.77,204.98 269.72,222.70 301.67,240.09 333.62,257.42 365.58,274.78 397.53,292.27 429.48,310.02 461.44,327.01 493.39,340.19 525.34,351.51 557.30,360.57 589.25,367.26 621.20,371.81 653.16,374.66 685.11,376.32 717.06,377.20 749.02,377.62 780.97,377.75 812.92,377.72 844.88,377.61 876.83,377.45" fill="none" stroke="#2ca02c" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="93.98,282.46 109.95,248.90 125.93,180.92 141.91,220.08 157.88,271.29 173.86,283.70 189.84,213.59 205.81,264.44 221.79,321.71 237.77,367.96 253.74,409.59 269.72,437.06 285.70,438.14 301.67,437.48 317.65,437.27 333.62,437.23 349.60,437.26 365.58,437.31 381.55,437.37 397.53,437.43 413.51,437.49 429.48,437.56 445.46,437.63 461.44,437.70 477.41,437.77 493.39,437.84 509.37,437.91 525.34,437.99 541.32,438.07 557.30,438.14 573.27,438.22 589.25,438.31 605.23,438.39 621.20,438.47 637.18,438.56 653.16,438.65 669.13,438.73 685.11,438.82 701.09,438.92 717.06,439.01 733.04,439.10 749.02,439.20 764.99,439.30 780.97,439.40 796.95,439.50 812.92,439.60 828.90,439.71 844.88,439.81 860.85,439.92 876.83,440.03 892.80,440.14" fill="none" stroke="#ff7f0e" stroke-width="1.60" stroke-linejoin="round"/>
+<line x1="88" y1="62" x2="114" y2="62" stroke="#1f77b4" stroke-width="2"/>
+<text x="120" y="66" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">pair 34 max|dw|</text>
+<line x1="88" y1="77" x2="114" y2="77" stroke="#d62728" stroke-width="2"/>
+<text x="120" y="81" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">pair 45 max|dw|</text>
+<line x1="88" y1="92" x2="114" y2="92" stroke="#2ca02c" stroke-width="2"/>
+<text x="120" y="96" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">pair 56 max|dw|</text>
+<line x1="88" y1="107" x2="114" y2="107" stroke="#ff7f0e" stroke-width="2"/>
+<text x="120" y="111" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">pair 67 max|dw|</text>
+</svg>

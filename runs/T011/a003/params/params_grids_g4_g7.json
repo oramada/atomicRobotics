@@ -1,0 +1,47 @@
+{
+  "task": "T011",
+  "part": "Q2_Q5_refinement",
+  "attempt": "a003",
+  "grids": [
+    {
+      "grid": 4,
+      "k_max": 3.90625e-05,
+      "lim_omega": 0.025,
+      "lim_lambda": 0.025,
+      "lim_rel_motion": 0.0003125,
+      "n_nominal_cells": 256
+    },
+    {
+      "grid": 5,
+      "k_max": 1.953125e-05,
+      "lim_omega": 0.0125,
+      "lim_lambda": 0.0125,
+      "lim_rel_motion": 0.00015625,
+      "n_nominal_cells": 512
+    },
+    {
+      "grid": 6,
+      "k_max": 9.765625e-06,
+      "lim_omega": 0.00625,
+      "lim_lambda": 0.00625,
+      "lim_rel_motion": 7.8125e-05,
+      "n_nominal_cells": 1024
+    },
+    {
+      "grid": 7,
+      "k_max": 4.8828125e-06,
+      "lim_omega": 0.003125,
+      "lim_lambda": 0.003125,
+      "lim_rel_motion": 3.90625e-05,
+      "n_nominal_cells": 2048
+    }
+  ],
+  "tolerances": {
+    "x": 1e-05,
+    "v": 0.001,
+    "w": 0.01,
+    "z": 1e-05
+  },
+  "early_end": 0.0003125,
+  "T_full": 0.005
+}

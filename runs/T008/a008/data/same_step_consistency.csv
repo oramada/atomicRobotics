@@ -1,0 +1,3 @@
+case_id,k,accepted_two,accepted_three,pass_,diff_x_max,diff_v_max,diff_w_max,diff_z_max,newton_two,newton_three,dg_solver_sha256
+enter,1e-05,True,True,True,0.0,0.0,0.0,0.0,0.0,0.0,f0da37883fb7089908ff7533a138d7247751d9bc24adaf88307d1e4e46afd34f
+drive_near,1e-05,True,True,True,0.0,0.0,0.0,0.0,1.864844820772281e-14,1.864844820772281e-14,f0da37883fb7089908ff7533a138d7247751d9bc24adaf88307d1e4e46afd34f

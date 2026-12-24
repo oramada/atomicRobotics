@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="560" viewBox="0 0 1020 560">
+<rect x="0" y="0" width="1020" height="560" fill="#ffffff"/>
+<text x="510" y="24" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" fill="#111111">Class 8: Q2/Q5 early-spin RMS convergence (window [0, 3.125e-4] s, tol w=0.01)</text>
+<line x1="78.00" y1="54" x2="78.00" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="78.00" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.6</text>
+<line x1="78" y1="502.00" x2="996" y2="502.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="506.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">7.45e-05</text>
+<line x1="261.60" y1="54" x2="261.60" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="261.60" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">1.16</text>
+<line x1="78" y1="412.40" x2="996" y2="412.40" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="416.40" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">2.27e-04</text>
+<line x1="445.20" y1="54" x2="445.20" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="445.20" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">1.72</text>
+<line x1="78" y1="322.80" x2="996" y2="322.80" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="326.80" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">6.94e-04</text>
+<line x1="628.80" y1="54" x2="628.80" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="628.80" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">2.28</text>
+<line x1="78" y1="233.20" x2="996" y2="233.20" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="237.20" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.002119</text>
+<line x1="812.40" y1="54" x2="812.40" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="812.40" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">2.84</text>
+<line x1="78" y1="143.60" x2="996" y2="143.60" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="147.60" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.006468</text>
+<line x1="996.00" y1="54" x2="996.00" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="996.00" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">3.4</text>
+<line x1="78" y1="54.00" x2="996" y2="54.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="58.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.01974</text>
+<rect x="78" y="54" width="918" height="448" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="537" y="546" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222">adjacent pair index (1=G4-G5, 2=G5-G6, 3=G6-G7)</text>
+<text x="18" y="278" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222" transform="rotate(-90 18 278)">RMS spin difference w (1/s, log scale)</text>
+<line x1="78" y1="108.62" x2="996" y2="108.62" stroke="#d62728" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="993" y="103.62" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="10.5" font-weight="bold" fill="#d62728">legacy tol w = 0.01</text>
+<polyline points="209.14,82.73 537.00,384.23 864.86,478.00" fill="none" stroke="#1f77b4" stroke-width="1.60" stroke-linejoin="round"/>
+<circle cx="209.14" cy="82.73" r="4.0" fill="#1f77b4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="537.00" cy="384.23" r="4.0" fill="#1f77b4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="864.86" cy="478.00" r="4.0" fill="#1f77b4" stroke="#ffffff" stroke-width="1"/>
+<polyline points="209.14,78.00 537.00,381.80 864.86,476.76" fill="none" stroke="#6ab0de" stroke-width="1.60" stroke-linejoin="round" stroke-dasharray="5,4"/>
+<circle cx="209.14" cy="78.00" r="4.0" fill="#6ab0de" stroke="#ffffff" stroke-width="1"/>
+<circle cx="537.00" cy="381.80" r="4.0" fill="#6ab0de" stroke="#ffffff" stroke-width="1"/>
+<circle cx="864.86" cy="476.76" r="4.0" fill="#6ab0de" stroke="#ffffff" stroke-width="1"/>
+<polyline points="209.14,141.91 537.00,322.56 864.86,423.98" fill="none" stroke="#d62728" stroke-width="1.60" stroke-linejoin="round"/>
+<circle cx="209.14" cy="141.91" r="4.0" fill="#d62728" stroke="#ffffff" stroke-width="1"/>
+<circle cx="537.00" cy="322.56" r="4.0" fill="#d62728" stroke="#ffffff" stroke-width="1"/>
+<circle cx="864.86" cy="423.98" r="4.0" fill="#d62728" stroke="#ffffff" stroke-width="1"/>
+<polyline points="209.14,137.19 537.00,320.12 864.86,422.75" fill="none" stroke="#f08c8c" stroke-width="1.60" stroke-linejoin="round" stroke-dasharray="5,4"/>
+<circle cx="209.14" cy="137.19" r="4.0" fill="#f08c8c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="537.00" cy="320.12" r="4.0" fill="#f08c8c" stroke="#ffffff" stroke-width="1"/>
+<circle cx="864.86" cy="422.75" r="4.0" fill="#f08c8c" stroke="#ffffff" stroke-width="1"/>
+<line x1="88" y1="62" x2="114" y2="62" stroke="#1f77b4" stroke-width="2"/>
+<text x="120" y="66" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q2 early w plain RMS</text>
+<line x1="88" y1="77" x2="114" y2="77" stroke="#6ab0de" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="120" y="81" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q2 early w TW RMS</text>
+<line x1="88" y1="92" x2="114" y2="92" stroke="#d62728" stroke-width="2"/>
+<text x="120" y="96" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q5 early w plain RMS</text>
+<line x1="88" y1="107" x2="114" y2="107" stroke="#f08c8c" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="120" y="111" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q5 early w TW RMS</text>
+</svg>

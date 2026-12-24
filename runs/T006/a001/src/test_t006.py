@@ -1,0 +1,152 @@
+"""Read-only unittest checks over frozen inputs and produced T006 tables.
+
+Run from attempt root:  python -B -m unittest discover -s src -p "test_t006.py" -v
+Writes nothing to disk.
+"""
+import csv
+import hashlib
+import json
+import math
+import sys
+import unittest
+
+sys.dont_write_bytecode = True
+
+from common_paths import attempt_root, kit_root, load_json
+
+
+def read_csv(path):
+    with open(path, "r", encoding="ascii", newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def sha256_file(p):
+    h = hashlib.sha256()
+    with open(p, "rb") as fh:
+        for chunk in iter(lambda: fh.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+class T006Tests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.root = attempt_root()
+        cls.pr = load_json("params/t006_params.json")
+
+    def test_01_frozen_inputs_and_code_snapshot_unchanged(self):
+        with open(self.root / "data" / "code_hashes.json", "r", encoding="ascii") as fh:
+            ch = json.load(fh)
+        self.assertGreater(len(ch["files"]), 10)
+        for rel, exp in ch["files"].items():
+            self.assertEqual(sha256_file(self.root / rel), exp, rel)
+            if rel.startswith("src/") and rel.endswith(".py"):
+                self.assertEqual(sha256_file(self.root / "code_snapshot" / rel), exp, "snapshot " + rel)
+        self.assertFalse((self.root / "src" / "__pycache__").exists())
+
+    def test_02_expected_case_ids_and_run_order_present(self):
+        rs = load_json("data/run_summaries.json")
+        expected = {f"trajectory_{cid}_dt_{k}" for cid in
+                    ("free", "cons_ctrl", "norm_app", "tan_spin", "enter", "exit", "drive_far", "drive_near")
+                    for k in (1, 2, 3)}
+        self.assertEqual(set(rs.keys()), expected)
+        self.assertEqual(len(rs), 24)
+
+    def test_03_layer1_pass_and_limit_gate(self):
+        l1 = load_json("data/layer1_summary.json")
+        self.assertTrue(l1["all_pass"])
+        self.assertEqual(l1["n_gates_passed"], l1["n_gates"])
+        self.assertLessEqual(l1["limit_ratio_last_over_first"],
+                             self.pr["gates"]["layer1"]["limit_error_ratio_max_last_over_first"])
+        grows = read_csv(self.root / "data" / "layer1_gates.csv")
+        self.assertTrue(all(r["passed"] == "True" for r in grows))
+
+    def test_04_raw_substep_telescoping_and_time_continuity(self):
+        rs = load_json("data/run_summaries.json")
+        for rk, core in rs.items():
+            cid = core["case_id"]
+            idx = int(rk.rsplit("_", 1)[1])
+            prefix = self.root / "data" / "trajectories" / f"{cid}_dt{idx}"
+            subs = read_csv(str(prefix) + "_substeps.csv")
+            tr = read_csv(str(prefix) + "_trajectory.csv")
+            self.assertEqual(len(tr), len(subs) + 1, rk)
+            if subs:
+                de_sum = math.fsum(float(r["delta_E"]) for r in subs)
+                e_span = float(tr[-1]["E_tot"]) - float(tr[0]["E_tot"])
+                self.assertLess(abs(de_sum - e_span), 1e-13, rk)
+                for j in range(len(subs) - 1):
+                    dt_gap = abs(float(subs[j]["t_end"]) - float(subs[j + 1]["t_start"]))
+                    self.assertLess(dt_gap, 1e-14, rk)
+                self.assertAlmostEqual(float(subs[-1]["t_end"]), core["t_reached"], delta=1e-14)
+            for row in tr:
+                self.assertLess(abs(float(row["z0"])), 1.0, rk)
+                self.assertLess(abs(float(row["z1"])), 1.0, rk)
+                self.assertGreaterEqual(float(row["d"]), 1.4 * self.pr["physics"]["h"] - 1e-15, rk)
+
+    def test_05_q1_normal_damping_switch_and_cons_ctrl_zero_contact_loss(self):
+        rs = load_json("data/run_summaries.json")
+        for rk, core in rs.items():
+            cid = core["case_id"]
+            idx = int(rk.rsplit("_", 1)[1])
+            subs = read_csv(str(self.root / "data" / "trajectories" / f"{cid}_dt{idx}_substeps.csv"))
+            for r in subs:
+                dcn = float(r["D_contact_n"])
+                dct = float(r["D_contact_t"])
+                self.assertGreaterEqual(dcn, 0.0)
+                self.assertGreaterEqual(dct, 0.0)
+                self.assertEqual(float(r["P_proj"]), 0.0)
+                if float(r["q_stage"]) >= 1.0 or float(r["wn_stage"]) >= 0.0:
+                    self.assertEqual(dcn, 0.0, rk)
+                if cid == "cons_ctrl":
+                    self.assertEqual(dcn + dct, 0.0, rk)
+
+    def test_06_event_brackets_valid(self):
+        evs = read_csv(self.root / "data" / "contact_events.csv")
+        for e in evs:
+            tl, tr, te = float(e["t_left"]), float(e["t_right"]), float(e["t_est"])
+            bw = float(e["bracket_width"])
+            self.assertGreater(bw, 0.0)
+            self.assertLess(abs((tr - tl) - bw), 1e-14)
+            self.assertGreaterEqual(te, tl - 1e-15)
+            self.assertLessEqual(te, tr + 1e-15)
+            self.assertEqual(e["termination_reason"], "bracketed_to_min_substep_accepted")
+
+    def test_07_gate_flags_and_summary_all_pass_consistent(self):
+        rows = read_csv(self.root / "data" / "run_summaries_gates.csv")
+        self.assertGreater(len(rows), 400)
+        for r in rows:
+            comp = r["comparator"]
+            val = float(r["value"])
+            if comp == "custom":
+                continue
+            lim = float(r["limit"])
+            if comp == "<=":
+                actual = val <= lim
+            elif comp == "<":
+                actual = val < lim
+            elif comp == ">=":
+                actual = val >= lim
+            elif comp == ">":
+                actual = val > lim
+            elif comp == "==":
+                actual = val == lim
+            else:
+                self.fail("unknown comparator " + comp)
+            self.assertEqual(actual, r["passed"] == "True", r["gate_name"] + " " + r["run_key"])
+
+        summary = load_json("data/summary.json")
+        conv_rows = read_csv(self.root / "data" / "convergence_table.csv")
+        conv_ok = all(r["case_convergence_pass"] == "True" for r in conv_rows)
+        run_ok = all(r["passed"] == "True" for r in rows)
+        expected_all = bool(summary["layer1_pass"] and run_ok and conv_ok and summary["all_runs_completed"])
+        self.assertEqual(summary["all_pass"], expected_all)
+        self.assertEqual(summary["all_run_gates_pass"], run_ok)
+        self.assertEqual(summary["all_convergence_pass"], conv_ok)
+
+    def test_08_author_material_hash_unchanged(self):
+        mat = kit_root() / "atomlab" / "material.py"
+        self.assertEqual(sha256_file(mat), "7b70013d04a01797bc8cceb9f9b493320d849b05320d165d128247630674e42c")
+
+
+if __name__ == "__main__":
+    unittest.main()

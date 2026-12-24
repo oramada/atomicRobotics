@@ -1,0 +1,109 @@
+{
+  "task": "T007",
+  "attempt": "a003",
+  "label": "Specialized verification of manuscript Time grids controls and Newton-failure bisection on two-particle law D; NOT full production solver acceptance",
+  "frozen_inputs": {
+    "t006_dg_solver_sha256": "f0da37883fb7089908ff7533a138d7247751d9bc24adaf88307d1e4e46afd34f",
+    "t006_cases_json_sha256": "2172fb2ba0671d87f3c8b80b6a8ded0844bb7f7f588882822eef3b9a9f4fbddc",
+    "t006_params_sha256": "cfb36c17a61c574ab5e4b331a5f0bd614ce758896f836fa27aa568c748300935",
+    "author_material_sha256": "7b70013d04a01797bc8cceb9f9b493320d849b05320d165d128247630674e42c",
+    "author_tex_sha256": "7ecdd8958768189d01b9d7f141e7d6e51910b27ee20eca6d818636aee7c5ca14"
+  },
+  "common_solver": {
+    "newton_tol": 1e-12,
+    "newton_max_iter": 25,
+    "newton_max_linesearch": 12,
+    "manuscript_newton_scaled_resid_limit": 1e-8,
+    "newton_tol_note": "T007 keeps T006 1e-12 max abs scaled residual (stricter than manuscript line 1196 scaled residual below 1e-8). Both 1e-12 and 1e-8 thresholds are checked on accepted substeps.",
+    "event_max_depth": 10,
+    "newton_extra_bisect_max": 16,
+    "screen_min_step_denom_power": 20,
+    "non_newton_fault_policy": "core_separation_fault (<1.4h=0.035 m), nonfinite_state, z_saturation_or_out_of_bounds (|z|>=1) abort run immediately as FAILED without bisection and without clipping z."
+  },
+  "case_ids": ["drive_near", "enter", "norm_app", "tan_spin"],
+  "ab_grids": {
+    "drive_near": [0.001, 0.0005, 0.00025],
+    "enter": [0.000125, 0.0000625, 0.00003125],
+    "norm_app": [0.000125, 0.0000625, 0.00003125],
+    "tan_spin": [0.000125, 0.0000625, 0.00003125]
+  },
+  "c_grids": [
+    {"grid": 1, "k_max": 0.0003125, "lim_omega": 0.2, "lim_lambda": 0.2, "lim_rel_motion": 0.0025},
+    {"grid": 2, "k_max": 0.00015625, "lim_omega": 0.1, "lim_lambda": 0.1, "lim_rel_motion": 0.00125},
+    {"grid": 3, "k_max": 0.000078125, "lim_omega": 0.05, "lim_lambda": 0.05, "lim_rel_motion": 0.000625}
+  ],
+  "scheme_c_fixed_clock": {
+    "controller_period": 0.01,
+    "clock_cell_length_equals_k_max": true,
+    "cell_bisection": "equal halves on fixed clock intervals [t0 + n*k_cell, t0 + (n+1)*k_cell]; controller period 0.01 is exact integer multiple (32, 64, 128) of every k_max grid cell so controller boundaries never fall inside a cell."
+  },
+  "priority_order": [
+    "1_pre_screen_local_bounds_C_only",
+    "2_attempt_substep_unmodified_T006_Newton",
+    "3_exact_command_kink_split_if_interior",
+    "4_contact_cutoff_switch_equal_bisect_if_ev_depth_lt_10_else_event_min_bracket_candidate",
+    "5_post_accept_local_screen_recheck_C_only_reject_and_rollback_if_fail",
+    "6_commit_leaf_and_ledger"
+  ],
+  "local_screens": {
+    "method": "Closed-form analytic derivatives only (no finite-difference Hessian). Mechanical omega_loc^2 bound = 2*max(|U_dd|, |U_d|/d)/m from radial Hessian eigenvalues and block row-sum/triangle inequality. Response lambda_loc bound = max_i (|Hzz_ii| + sum_{j!=i}|Hzz_ij|)/(v_h*eta_i) via Gershgorin on D_z^-1 H_zz.",
+    "bound_scope": "Proven upper bound AT each evaluation state (pre-step at step-start node (d_minus, z0m, z1m); post-check at stage midpoint (d_stage, zb0, zb1) and at endpoint (d_post, z0p, z1p), taking max of stage and endpoint values for post-check). Not claimed as a global interval supremum over all intermediate states.",
+    "pre_rel_motion_formula": "k * ||v1m - v0m||",
+    "post_rel_motion_formula": "max(k * ||vb1 - vb0||, ||dx1 - dx0||) (with vb = 0.5*(v_minus + v_plus)); zb = 0.5*(z_minus + z_plus)",
+    "post_t006_row_screen_also_checked": "Also require candidate res['row']['k_omega'] <= lim_omega and res['row']['k_lambda'] <= lim_lambda (conservative screen-only strengthening so T006 reference screen gates hold on all committed C leaves by construction, even if T006 FD Hessian straddles a q=1 or q=1.2 kink).",
+    "comparison_operators": "k*omega <= lim_omega, k*lambda <= lim_lambda, rel_motion < lim_rel_motion (pre-step k*||v1m-v0m|| >= lim_rel_motion rejects)"
+  },
+  "preflight_gates": {
+    "hq_vs_solver_grad_rel_or_abs_tol": 1e-13,
+    "hessian_vs_fd_rel_tol": 1e-5,
+    "hessian_fd_err_formula": "U_dd: abs(ours-central_FD)/max(abs(central_FD), 0.05*rms(central_FD)) with rms over sampled FD values; Hzz: per state abs(ours-central_FD)/max(abs(central_FD), 0.05*frob_fd) where frob_fd = sqrt(hz00_fd^2 + hz11_fd^2 + 2*hz01_fd^2). Both gated strictly < 1e-5. Raw entrywise max(abs-FD)/max(abs(FD),1e-30) also reported informationally and NOT gated.",
+    "eigenvalue_dominance_rel_tol": 1e-12,
+    "n_random_states": 2000,
+    "u_d_over_d_bound_margin_rel": 1e-12
+  },
+  "convergence": {
+    "common_time_rule": "For within-scheme convergence of A and B use exact grid-cell end times at multiples of dt_nom_grid1 (all three A/B grids share these exact multiples). For C use exact grid-cell end times at multiples of k_max_grid1 (all three C grids share these). Match cell-end rows from _cells.csv with abs(t_cell_end - t_common) <= 1e-13 s (exact set count N_base+1 including t=0 and T verified for completed runs).",
+    "pos_floor": 1e-13,
+    "vel_floor": 1e-12,
+    "z_floor": 1e-12,
+    "w_floor": 1e-10,
+    "rule": "Position RMS diff and z RMS diff: pass if D12 <= floor or D23 < D12 (T006 frozen convergence rule). Velocity RMS and spin RMS diffs and observed orders reported as supporting metrics with floors above."
+  },
+  "cross_scheme_comparison": {
+    "common_exact_times_spacing_s": 0.005,
+    "common_exact_time_match_tol_s": 1e-13,
+    "common_exact_time_note": "0.005 s is an exact integer multiple of all three A/B dt_nom grids AND all three C k_max grids AND controller period multiples relation (0.01 is 2*0.005). Compare cell-end position, velocity, spin, z, and exact cumulative D_resp, D_contact_n, D_contact_t and W_drive at these times with NO interpolation. Only computed when both schemes completed to cover that time.",
+    "aux_dense_spacing_s": 0.00025,
+    "aux_dense_note": "Auxiliary linear interpolation between accepted node states on 0.00025 s uniform grid; explicitly auxiliary, never used in integration or ledger.",
+    "cross_fine_ratio_note": "Report ratio D_cross(B3,C3)_pos / max(max(D_self_pos23_B, D_self_pos23_C), 1e-12) as descriptive convergence-to-common-solution diagnostic (values near or below 1-10 indicate differences comparable to remaining grid discretization differences)."
+  },
+  "gates": {
+    "t006_trajectory_gates_from": "runs/T006/a005/params/t006_params.json gates.trajectory and gates.case_specific (read-only, sha256 frozen)",
+    "enter_bracket_adaptation_for_C": "For Scheme C, bracket width limit uses k_max_grid/1024*(1+1e-6) instead of T006 dt_nom/1024*(1+1e-6), and nominal transition bracket coverage is evaluated on grid-cell endpoints. Justification: C base clock cell is k_max_grid, not T006 dt_nom; nested contact bisection guarantees every endpoint q=1 crossing lies on a leaf with ev_depth>=10.",
+    "aggregate_flags": {
+      "completed_and_physics_pass": "run_completed + Newton residual (both 1e-12 and 1e-8 manuscript check) + energy identity (1e-10 strict and 1e-3 manuscript) + pairing residuals + momentum/angular drift + z/min_d/core guards + dissipation nonneg & P_proj==0 + CSV ledger/boundary consistency + independent Dc formula + author loss/node energy crosschecks + case-specific physical behavior gates. Excludes local k_omega/k_lambda/rel_motion screen reference gates for A and B (A and B do not run local screen controllers).",
+      "all_t006_style_gates_pass": "completed_and_physics_pass AND all four T006 local screen reference gates (k_omega<=0.2, k_lambda<=0.2, pred_rel_motion<=0.0025, actual_rel_motion<=0.0025). Primary flag for Scheme C; also reported for A and B for reference.",
+      "scheme_overall_pass": "all runs of that scheme have completed_and_physics_pass (and all_t006_style_gates_pass for C) AND all case convergence gates pass (evaluated on completed cases; a case with any non-completed run has convergence_pass=False)."
+    }
+  },
+  "cost_statistics": {
+    "wall_time_definition": "time.perf_counter() measured around run_trajectory_scheme integration and per-run CSV writing in one sequential single process (no parallel runs, no other heavy jobs launched by T007 during timing). Also record process_time_s via time.process_time().",
+    "metrics": [
+      "wall_time_s", "process_time_s", "n_solve_calls", "n_newton_iters_all_calls", "n_newton_iters_accepted",
+      "n_accepted_substeps", "n_newton_fail_candidates", "n_newton_bisect_splits",
+      "n_cells_with_newton_failure", "n_cells_recovered_from_newton_failure",
+      "n_switch_split_candidates", "n_kink_split_candidates", "n_pre_screen_rejects", "n_post_screen_rejects",
+      "max_nf_depth_attempted", "max_nf_depth_accepted", "max_ev_depth_used", "max_scr_depth_attempted",
+      "min_accepted_k", "min_attempted_k"
+    ],
+    "cost_comparison_note": "Scheme A aborts early on drive_near, so total A cost is cost up to abort, NOT full-trajectory cost. Report A partial cost separately and compare full-run costs of B and C against each other and against B/A overhead on completed regression cases."
+  },
+  "stop_and_preservation_rules": {
+    "run_fault": "Abort that single trajectory run immediately on terminal numerical fault (Newton after 16 bisections, screen at min step floor, non-Newton domain/core/z fault), preserve partial CSVs, mark status FAILED and continue remaining pre-registered runs unchanged.",
+    "script_bug": "If a script crashes or fails preflight/unit tests, preserve directory unchanged after writing summary/manifest, record FAIL in ledger, and create a new attempt directory with fixes. Never edit frozen code in place after runs begin.",
+    "no_retroactive_success": "Original T006 verdicts and Scheme A failure verdicts remain FAILED regardless of Scheme B/C success. T006 drive_far -1e-8 gate remains FAILED."
+  },
+  "unit_tests": {
+    "expected_min_tests": 6
+  }
+}

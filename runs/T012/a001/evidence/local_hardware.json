@@ -1,0 +1,21 @@
+{
+  "cpu": "Intel(R) Core(TM) Ultra 5 225H",
+  "physical_cores": 14,
+  "logical_processors": 14,
+  "gpu": [
+    "Intel(R) Arc(TM) 130T GPU (16GB) (integrated; no NVIDIA CUDA GPU present)"
+  ],
+  "ram_total_gib": 31.494,
+  "os": "Microsoft Windows 11 Home China (10.0.26200)",
+  "python_envs_readonly": {
+    "C:/Python314/python.exe": {
+      "numpy": "2.4.4",
+      "scipy": "1.18.1",
+      "torch": "2.15.0+cpu"
+    },
+    "runs/T002/a003/.venv (locked, NOT to be modified by T012)": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  }
+}

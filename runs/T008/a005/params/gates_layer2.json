@@ -1,0 +1,81 @@
+{
+  "task": "T008",
+  "attempt": "a005",
+  "note": "Pre-registered Layer 2 acceptance thresholds, frozen before any formal trajectory run.",
+  "run_numeric": {
+    "newton_resid_max": 1e-12,
+    "manuscript_newton_resid_max": 1e-8,
+    "per_step_norm_energy_max": 1e-10,
+    "cumulative_norm_energy_max": 1e-10,
+    "momentum_rel_max": 1e-6,
+    "angular_rel_max": 1e-6,
+    "momentum_floor_v_char": 0.01,
+    "angular_floor_scale_m_h_v": true,
+    "local_screen_rel_tol": 1e-12,
+    "pairing_resid_max_abs": 1e-12,
+    "max_net_force_abs": 1e-8,
+    "max_net_torque_abs": 1e-8,
+    "z_abs_max_less_than": 1.0,
+    "core_min_d": 0.035,
+    "min_dissipation": 0.0
+  },
+  "convergence": {
+    "floors": {"x": 1e-13, "v": 1e-12, "w": 1e-10, "z": 1e-12},
+    "finest_tol": {"x": 1e-5, "v": 1e-3, "w": 1e-2, "z": 1e-5},
+    "rule": "for each field pass if D23 < D12 or D12 <= floor, AND D23 <= finest_tol"
+  },
+  "symmetry": {
+    "event_time_match_abs": 1e-6,
+    "exp2_xB_pos_abs": 1e-10,
+    "exp2_xB_vel_abs": 1e-9,
+    "exp2_mirror_x": 1e-9,
+    "exp2_mirror_v": 1e-8,
+    "exp2_mirror_w": 1e-7,
+    "exp2_mirror_z": 1e-9,
+    "exp4_side_equal_abs": 1e-9,
+    "exp4_z_equal_abs": 1e-9,
+    "exp4_com_pos_abs": 1e-10,
+    "exp4_com_vel_abs": 1e-9,
+    "exp7_mirror_x": 1e-8,
+    "exp7_mirror_v": 1e-7,
+    "exp7_mirror_w": 1e-6,
+    "exp7_mirror_z": 1e-8,
+    "exp7_min_asym_vel": 1e-9
+  },
+  "coverage": {
+    "exp1_far_min_clearance_ratio": 1.2,
+    "exp6_min_z_spread": 1e-3,
+    "exp5_min_simultaneous_pairs": 2,
+    "exp5_min_friction_pairs": 2,
+    "exp5_min_spin_norm": 1e-6,
+    "exp4_min_all3_contact_steps": 1
+  },
+  "invariance": {
+    "x_abs": 1e-9,
+    "v_abs": 1e-7,
+    "w_abs": 1e-5,
+    "z_abs": 1e-9,
+    "ledger_rel": 1e-6,
+    "ledger_abs": 1e-14,
+    "event_time_abs": 1e-5,
+    "energy_terms": ["W_drive", "D_resp", "D_contact_n", "D_contact_t", "delta_E_sum"]
+  },
+  "same_step": {
+    "k_step": 1e-5,
+    "cases": ["enter", "drive_near"],
+    "x_abs": 1e-8,
+    "v_abs": 1e-7,
+    "w_abs": 1e-6,
+    "z_abs": 1e-8
+  },
+  "reference_two_particle": {
+    "cases": ["enter", "drive_near"],
+    "x_abs": 1e-5,
+    "v_abs": 1e-3,
+    "w_abs": 1e-2,
+    "z_abs": 1e-5
+  },
+  "cost": {
+    "note": "Compare three-particle exp1 runs against T007 a004 scheme C two-particle runs at same grid/case using stored wall_time_s, n_solve_calls, n_substeps, sum_newton_iters."
+  }
+}

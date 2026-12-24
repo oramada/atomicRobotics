@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580">
+<rect x="0" y="0" width="1000" height="580" fill="#ffffff"/>
+<text x="500" y="24" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" fill="#111111">Grid refinement: max(full, early) plain RMS divided by legacy tolerance</text>
+<line x1="78.00" y1="54" x2="78.00" y2="522" stroke="#dddddd" stroke-width="1"/>
+<text x="78.00" y="540" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">-0.06</text>
+<line x1="78" y1="522.00" x2="976" y2="522.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="526.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">9.96e-12</text>
+<line x1="257.60" y1="54" x2="257.60" y2="522" stroke="#dddddd" stroke-width="1"/>
+<text x="257.60" y="540" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.364</text>
+<line x1="78" y1="428.40" x2="976" y2="428.40" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="432.40" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">4.30e-09</text>
+<line x1="437.20" y1="54" x2="437.20" y2="522" stroke="#dddddd" stroke-width="1"/>
+<text x="437.20" y="540" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.788</text>
+<line x1="78" y1="334.80" x2="976" y2="334.80" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="338.80" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">1.86e-06</text>
+<line x1="616.80" y1="54" x2="616.80" y2="522" stroke="#dddddd" stroke-width="1"/>
+<text x="616.80" y="540" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">1.212</text>
+<line x1="78" y1="241.20" x2="976" y2="241.20" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="245.20" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">8.04e-04</text>
+<line x1="796.40" y1="54" x2="796.40" y2="522" stroke="#dddddd" stroke-width="1"/>
+<text x="796.40" y="540" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">1.636</text>
+<line x1="78" y1="147.60" x2="976" y2="147.60" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="151.60" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.3474</text>
+<line x1="976.00" y1="54" x2="976.00" y2="522" stroke="#dddddd" stroke-width="1"/>
+<text x="976.00" y="540" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">2.06</text>
+<line x1="78" y1="54.00" x2="976" y2="54.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="58.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">150.1</text>
+<rect x="78" y="54" width="898" height="468" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="527" y="566" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222">grid pair (1=G1-G2, 2=G2-G3, 3=G3-G4)</text>
+<text x="18" y="288" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222" transform="rotate(-90 18 288)">RMS / tolerance (log)</text>
+<line x1="78" y1="131.29" x2="976" y2="131.29" stroke="#555555" stroke-width="1" stroke-dasharray="5,4"/>
+<text x="973" y="127.29" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="10" fill="#555555">tolerance = 1</text>
+<polyline points="103.42,79.07 527.00,103.42 950.58,118.49" fill="none" stroke="#1f77b4" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="103.42,108.10 527.00,132.24 950.58,147.52" fill="none" stroke="#d62728" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="103.42,84.99 527.00,97.25 950.58,117.24" fill="none" stroke="#2ca02c" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="103.42,121.19 527.00,131.82 950.58,152.41" fill="none" stroke="#ff7f0e" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="103.42,130.37 527.00,151.91 950.58,172.08" fill="none" stroke="#9467bd" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="103.42,130.42 527.00,151.96 950.58,172.13" fill="none" stroke="#8c564b" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="103.42,496.93 527.00,482.38 950.58,486.44" fill="none" stroke="#e377c2" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="103.42,175.54 527.00,195.02 950.58,208.21" fill="none" stroke="#17becf" stroke-width="1.60" stroke-linejoin="round"/>
+<line x1="88" y1="62" x2="114" y2="62" stroke="#1f77b4" stroke-width="2"/>
+<text x="120" y="66" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q2 w max(full,early)/tol</text>
+<line x1="88" y1="77" x2="114" y2="77" stroke="#d62728" stroke-width="2"/>
+<text x="120" y="81" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q2 v max(full,early)/tol</text>
+<line x1="88" y1="92" x2="114" y2="92" stroke="#2ca02c" stroke-width="2"/>
+<text x="120" y="96" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q5 w max(full,early)/tol</text>
+<line x1="88" y1="107" x2="114" y2="107" stroke="#ff7f0e" stroke-width="2"/>
+<text x="120" y="111" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q5 v max(full,early)/tol</text>
+<line x1="88" y1="122" x2="114" y2="122" stroke="#9467bd" stroke-width="2"/>
+<text x="120" y="126" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q4_D0 z max(full,early)/tol</text>
+<line x1="88" y1="137" x2="114" y2="137" stroke="#8c564b" stroke-width="2"/>
+<text x="120" y="141" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q4_D1 z max(full,early)/tol</text>
+<line x1="88" y1="152" x2="114" y2="152" stroke="#e377c2" stroke-width="2"/>
+<text x="120" y="156" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q1 w max(full,early)/tol</text>
+<line x1="88" y1="167" x2="114" y2="167" stroke="#17becf" stroke-width="2"/>
+<text x="120" y="171" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">Q1 x max(full,early)/tol</text>
+</svg>

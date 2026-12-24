@@ -1,0 +1,855 @@
+{
+  "task": "T006",
+  "law": "dilation",
+  "n_cases": 8,
+  "cases": [
+    {
+      "id": "free",
+      "category": "1_no_contact_no_interaction",
+      "purpose": "Free translation, spin and independent z relaxation; exact analytic solution check",
+      "law": "dilation",
+      "axis": [
+        0.6,
+        0.8,
+        0.0
+      ],
+      "q0": 8.0,
+      "c": [
+        [
+          0.7,
+          0.8,
+          1.5,
+          1.2
+        ],
+        [
+          0.6,
+          0.7,
+          2.0,
+          1.5
+        ]
+      ],
+      "gamma": [
+        1.0,
+        1.0
+      ],
+      "t0": 0.0,
+      "T": 1.0,
+      "dt_nom_list": [
+        0.01,
+        0.005,
+        0.0025
+      ],
+      "dt_factors": [
+        1,
+        2,
+        4
+      ],
+      "u_spec": {
+        "type": "const",
+        "value": 0.0
+      },
+      "u_kinks": [],
+      "u_max_abs_bound": 0.0,
+      "udot_max_abs_bound": 0.0,
+      "dissipation_enabled": true,
+      "diss_off_note": "",
+      "initial_state": {
+        "x": [
+          [
+            -0.11037408135510345,
+            -0.18049877514013793,
+            0.015
+          ],
+          [
+            0.13037408135510345,
+            0.14049877514013795,
+            0.015
+          ]
+        ],
+        "v": [
+          [
+            0.031,
+            -0.052000000000000005,
+            0.01
+          ],
+          [
+            0.028999999999999998,
+            0.012,
+            0.01
+          ]
+        ],
+        "w": [
+          [
+            0.4,
+            -0.3,
+            0.2
+          ],
+          [
+            -0.2,
+            0.5,
+            0.3
+          ]
+        ],
+        "z": [
+          0.15,
+          -0.1
+        ]
+      },
+      "initial_d": 0.4012469378503448,
+      "initial_q": 8.0,
+      "static_enclosure": {
+        "assumption": "exact free motion: u=0 and pair q stays near 8 so U_pair=0; z(t)=z0*exp(-(kappa/eta)*t)",
+        "abs_z_max_exact": 0.15,
+        "initial_d_exact": 0.4012469378503448
+      }
+    },
+    {
+      "id": "cons_ctrl",
+      "category": "2_interaction_on_contact_dissipation_off_control",
+      "purpose": "Conservative pair force and internal state energy accounting with contact dissipation disabled",
+      "law": "dilation",
+      "axis": [
+        1.0,
+        0.4,
+        0.2
+      ],
+      "q0": 1.03,
+      "c": [
+        [
+          0.6,
+          0.5,
+          2.0,
+          2.0
+        ],
+        [
+          0.6,
+          0.5,
+          2.0,
+          2.0
+        ]
+      ],
+      "gamma": [
+        1.0,
+        1.0
+      ],
+      "t0": 0.0,
+      "T": 0.08,
+      "dt_nom_list": [
+        0.000125,
+        6.25e-05,
+        3.125e-05
+      ],
+      "dt_factors": [
+        1,
+        2,
+        4
+      ],
+      "u_spec": {
+        "type": "const",
+        "value": 0.0
+      },
+      "u_kinks": [],
+      "u_max_abs_bound": 0.0,
+      "udot_max_abs_bound": 0.0,
+      "dissipation_enabled": false,
+      "diss_off_note": "NUMERICAL DIAGNOSTIC ONLY: solver flag dissipation_enabled=False sets contact f_d=0 and D_c=0 in step equations; protocol.json and material.py unchanged, internal mu=.65 untouched, and internal response damping v_h*eta*dz^2 REMAINS ACTIVE and ledgered (Delta E = -D_resp). Never mixed into protocol physical results.",
+      "initial_state": {
+        "x": [
+          [
+            -0.013506426426263382,
+            -0.029402570570505354,
+            0.010298714714747323
+          ],
+          [
+            0.033506426426263385,
+            -0.010597429429494647,
+            0.019701285285252675
+          ]
+        ],
+        "v": [
+          [
+            0.1352714292634446,
+            0.01302725324830181,
+            0.010083160441856092
+          ],
+          [
+            -0.0952714292634446,
+            0.00697274675169819,
+            -0.03008316044185609
+          ]
+        ],
+        "w": [
+          [
+            -0.5085476277156078,
+            -0.20341905108624314,
+            2.9495762407505253
+          ],
+          [
+            0.33903175181040524,
+            0.1356127007241621,
+            -1.9663841605003503
+          ]
+        ],
+        "z": [
+          0.0,
+          0.0
+        ]
+      },
+      "initial_d": 0.05150000000000001,
+      "initial_q": 1.03,
+      "static_enclosure": {
+        "assumption": "symmetric z and undriven u=0; energy sublevel set E <= E0 (KE>=0)",
+        "E0": -4.5408916061097044e-05,
+        "d_min_grid_bound": 0.04826375000000001,
+        "d_max_grid_bound": 0.053653750000000014,
+        "q_min_grid_enclosure": 0.9917962019250107,
+        "q_max_grid_enclosure": 1.0636649315696514,
+        "abs_z_grid_bound": 0.2833333333333333,
+        "min_d_over_core_fault": 1.378964285714286
+      }
+    },
+    {
+      "id": "norm_app",
+      "category": "3_initial_contact_normal_approach",
+      "purpose": "Normal compression damping and post-contact energy loss",
+      "law": "dilation",
+      "axis": [
+        1.0,
+        0.3,
+        -0.2
+      ],
+      "q0": 0.99,
+      "c": [
+        [
+          1.0,
+          0.5,
+          2.0,
+          2.0
+        ],
+        [
+          1.0,
+          0.5,
+          2.0,
+          2.0
+        ]
+      ],
+      "gamma": [
+        1.0,
+        1.0
+      ],
+      "t0": 0.0,
+      "T": 0.06,
+      "dt_nom_list": [
+        0.000125,
+        6.25e-05,
+        3.125e-05
+      ],
+      "dt_factors": [
+        1,
+        2,
+        4
+      ],
+      "u_spec": {
+        "type": "const",
+        "value": 0.0
+      },
+      "u_kinks": [],
+      "u_max_abs_bound": 0.0,
+      "udot_max_abs_bound": 0.0,
+      "dissipation_enabled": true,
+      "diss_off_note": "",
+      "initial_state": {
+        "x": [
+          [
+            -0.013282841492494037,
+            -0.02698485244774821,
+            0.01965656829849881
+          ],
+          [
+            0.03328284149249404,
+            -0.01301514755225179,
+            0.010343431701501192
+          ]
+        ],
+        "v": [
+          [
+            0.12759010854794967,
+            0.0352770325643849,
+            -0.018518021709589935
+          ],
+          [
+            -0.10759010854794968,
+            -0.0352770325643849,
+            0.028518021709589936
+          ]
+        ],
+        "w": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "z": [
+          0.0,
+          0.0
+        ]
+      },
+      "initial_d": 0.04950000000000001,
+      "initial_q": 0.99,
+      "static_enclosure": {
+        "assumption": "symmetric z and undriven u=0; energy sublevel set E <= E0 (KE>=0)",
+        "E0": -0.00013206106849359168,
+        "d_min_grid_bound": 0.047436875,
+        "d_max_grid_bound": 0.053898749999999995,
+        "q_min_grid_enclosure": 0.9877579171240578,
+        "q_max_grid_enclosure": 1.0567487013955827,
+        "abs_z_grid_bound": 0.425,
+        "min_d_over_core_fault": 1.3553392857142859
+      }
+    },
+    {
+      "id": "tan_spin",
+      "category": "4_initial_contact_tangential_and_spin",
+      "purpose": "Tangential regularized friction, spin torque, surface slip from spin and angular momentum",
+      "law": "dilation",
+      "axis": [
+        1.0,
+        -0.3,
+        0.25
+      ],
+      "q0": 0.99,
+      "c": [
+        [
+          0.4,
+          0.5,
+          2.0,
+          2.0
+        ],
+        [
+          0.4,
+          0.5,
+          2.0,
+          2.0
+        ]
+      ],
+      "gamma": [
+        1.0,
+        1.0
+      ],
+      "t0": 0.0,
+      "T": 0.05,
+      "dt_nom_list": [
+        0.000125,
+        6.25e-05,
+        3.125e-05
+      ],
+      "dt_factors": [
+        1,
+        2,
+        4
+      ],
+      "u_spec": {
+        "type": "const",
+        "value": 0.0
+      },
+      "u_kinks": [],
+      "u_max_abs_bound": 0.0,
+      "udot_max_abs_bound": 0.0,
+      "dissipation_enabled": true,
+      "diss_off_note": "",
+      "initial_state": {
+        "x": [
+          [
+            -0.013054448425214802,
+            -0.013083665472435559,
+            0.0092363878936963
+          ],
+          [
+            0.0330544484252148,
+            -0.026916334527564444,
+            0.0207636121063037
+          ]
+        ],
+        "v": [
+          [
+            0.025656157587469045,
+            -0.1437006786376226,
+            0.021643660820815556
+          ],
+          [
+            0.004343842412530954,
+            0.12370067863762259,
+            -0.001643660820815556
+          ]
+        ],
+        "w": [
+          [
+            -0.7350702934897533,
+            0.22052108804692572,
+            20.381634922482434
+          ],
+          [
+            1.4827955857825594,
+            -0.44483867573476765,
+            -15.053352975445513
+          ]
+        ],
+        "z": [
+          0.0,
+          0.0
+        ]
+      },
+      "initial_d": 0.049499999999999995,
+      "initial_q": 0.99,
+      "static_enclosure": {
+        "assumption": "symmetric z and undriven u=0; energy sublevel set E <= E0 (KE>=0)",
+        "E0": 4.2870159360697145e-05,
+        "d_min_grid_bound": 0.0457525,
+        "d_max_grid_bound": 0.15000000000000002,
+        "q_min_grid_enclosure": 0.9796250694148556,
+        "q_max_grid_enclosure": 3.2110959254363234,
+        "abs_z_grid_bound": 0.7196666666666667,
+        "min_d_over_core_fault": 1.3072142857142859
+      }
+    },
+    {
+      "id": "enter",
+      "category": "5_cross_q_gt_1_to_q_lt_1",
+      "purpose": "From outside cohesive cutoff q=1.25 into q<1: cutoff crossing and contact onset localization",
+      "law": "dilation",
+      "axis": [
+        1.0,
+        0.5,
+        0.3
+      ],
+      "q0": 1.25,
+      "c": [
+        [
+          0.4,
+          0.5,
+          2.0,
+          2.0
+        ],
+        [
+          0.4,
+          0.5,
+          2.0,
+          2.0
+        ]
+      ],
+      "gamma": [
+        1.0,
+        1.0
+      ],
+      "t0": 0.0,
+      "T": 0.06,
+      "dt_nom_list": [
+        0.000125,
+        6.25e-05,
+        3.125e-05
+      ],
+      "dt_factors": [
+        1,
+        2,
+        4
+      ],
+      "u_spec": {
+        "type": "const",
+        "value": 0.0
+      },
+      "u_kinks": [],
+      "u_max_abs_bound": 0.0,
+      "udot_max_abs_bound": 0.0,
+      "dissipation_enabled": true,
+      "diss_off_note": "",
+      "initial_state": {
+        "x": [
+          [
+            -0.0169958882994175,
+            -0.03349794414970875,
+            0.006901233510174749
+          ],
+          [
+            0.0369958882994175,
+            -0.00650205585029125,
+            0.02309876648982525
+          ]
+        ],
+        "v": [
+          [
+            0.18395402500377095,
+            0.0740261627831381,
+            0.0518321055348816
+          ],
+          [
+            -0.18395402500377095,
+            -0.054026162783138106,
+            -0.0518321055348816
+          ]
+        ],
+        "w": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "z": [
+          0.0,
+          0.0
+        ]
+      },
+      "initial_d": 0.062499999999999986,
+      "initial_q": 1.25,
+      "static_enclosure": {
+        "assumption": "symmetric z and undriven u=0; energy sublevel set E <= E0 (KE>=0)",
+        "E0": 2.1323560136240717e-05,
+        "d_min_grid_bound": 0.04648750000000001,
+        "d_max_grid_bound": 0.15000000000000002,
+        "q_min_grid_enclosure": 0.9830932761881531,
+        "q_max_grid_enclosure": 3.14839339271787,
+        "abs_z_grid_bound": 0.5893333333333334,
+        "min_d_over_core_fault": 1.328214285714286
+      }
+    },
+    {
+      "id": "exit",
+      "category": "6_exit_from_contact",
+      "purpose": "From initial compression q=0.99 outward across q=1 into cohesive zone 1<q<1.2 (dissipation switch off, cohesion follows)",
+      "law": "dilation",
+      "axis": [
+        1.0,
+        -0.4,
+        0.2
+      ],
+      "q0": 0.99,
+      "c": [
+        [
+          0.4,
+          0.5,
+          2.0,
+          2.0
+        ],
+        [
+          0.4,
+          0.5,
+          2.0,
+          2.0
+        ]
+      ],
+      "gamma": [
+        1.0,
+        1.0
+      ],
+      "t0": 0.0,
+      "T": 0.05,
+      "dt_nom_list": [
+        0.000125,
+        6.25e-05,
+        3.125e-05
+      ],
+      "dt_factors": [
+        1,
+        2,
+        4
+      ],
+      "u_spec": {
+        "type": "const",
+        "value": 0.0
+      },
+      "u_kinks": [],
+      "u_max_abs_bound": 0.0,
+      "udot_max_abs_bound": 0.0,
+      "dissipation_enabled": true,
+      "diss_off_note": "",
+      "initial_state": {
+        "x": [
+          [
+            -0.012593555497088104,
+            -0.010962577801164759,
+            0.010481288900582378
+          ],
+          [
+            0.0325935554970881,
+            -0.02903742219883524,
+            0.01951871109941762
+          ]
+        ],
+        "v": [
+          [
+            -0.17903717951452605,
+            0.040689047770137904,
+            -0.02195048252113469
+          ],
+          [
+            0.15903717951452603,
+            -0.040689047770137904,
+            0.041950482521134695
+          ]
+        ],
+        "w": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "z": [
+          0.0,
+          0.0
+        ]
+      },
+      "initial_d": 0.0495,
+      "initial_q": 0.99,
+      "static_enclosure": {
+        "assumption": "symmetric z and undriven u=0; energy sublevel set E <= E0 (KE>=0)",
+        "E0": 7.4094322833023375e-06,
+        "d_min_grid_bound": 0.04703875000000001,
+        "d_max_grid_bound": 0.15000000000000002,
+        "q_min_grid_enclosure": 0.9858647975308747,
+        "q_max_grid_enclosure": 3.084816853030342,
+        "abs_z_grid_bound": 0.493,
+        "min_d_over_core_fault": 1.3439642857142862
+      }
+    },
+    {
+      "id": "drive_far",
+      "category": "7a_legal_broadcast_far_pair",
+      "purpose": "Sinusoidal legal broadcast on initially far pair (q0=1.5 outside cutoff); positive and negative signed drive work, W exchange and internal damping with kappa=2 stiff envelope",
+      "law": "dilation",
+      "axis": [
+        0.5,
+        0.8,
+        0.3
+      ],
+      "q0": 1.5,
+      "c": [
+        [
+          0.4,
+          0.8,
+          2.0,
+          2.0
+        ],
+        [
+          0.3,
+          0.6,
+          2.5,
+          2.0
+        ]
+      ],
+      "gamma": [
+        1.0,
+        1.0
+      ],
+      "t0": 0.0,
+      "T": 0.8,
+      "dt_nom_list": [
+        0.004,
+        0.002,
+        0.001
+      ],
+      "dt_factors": [
+        1,
+        2,
+        4
+      ],
+      "u_spec": {
+        "type": "sin",
+        "amp": 0.2,
+        "period": 0.8
+      },
+      "u_kinks": [],
+      "u_max_abs_bound": 0.2,
+      "udot_max_abs_bound": 1.5707963267948966,
+      "dissipation_enabled": true,
+      "diss_off_note": "",
+      "initial_state": {
+        "x": [
+          [
+            -0.008963320740479943,
+            -0.050341313184767915,
+            0.0036220075557120337
+          ],
+          [
+            0.028963320740479942,
+            0.010341313184767914,
+            0.026377992444287963
+          ]
+        ],
+        "v": [
+          [
+            0.015853076233148248,
+            -0.015503040291076015,
+            -0.00757614408414158
+          ],
+          [
+            0.024146923766851753,
+            0.03550304029107602,
+            0.00757614408414158
+          ]
+        ],
+        "w": [
+          [
+            0.3,
+            0.2,
+            0.1
+          ],
+          [
+            -0.1,
+            0.4,
+            0.2
+          ]
+        ],
+        "z": [
+          0.05,
+          -0.03
+        ]
+      },
+      "initial_d": 0.07509091906068968,
+      "initial_q": 1.5,
+      "static_enclosure": {
+        "method": "Cauchy-Schwarz drive-work bound + 3D potential sublevel grid scan (no time integration)",
+        "C_bound": 4.858996637552216e-07,
+        "E_tot0": 8.639379797371932e-07,
+        "E_drop_max": 1.96139379797372e-05,
+        "W_drive_total_bound": 3.339630391780333e-06,
+        "E_pot_allow": 4.2035683715175266e-06,
+        "grid_d_step": 0.0002,
+        "grid_z_step": 0.02,
+        "abs_z_grid_bound": 0.58,
+        "d_min_grid_bound": 0.0476,
+        "d_max_grid_bound": 0.09000000000000001,
+        "min_d_over_core_fault": 1.3600000000000003
+      }
+    },
+    {
+      "id": "drive_near",
+      "category": "7b_legal_broadcast_near_pair",
+      "purpose": "Legal ramp-and-hold broadcast (|u|<=0.2, |u_dot|<=4<=8, kink at t=0.05 on control clock) on near cohesive pair exchanging drive work, W, U_pair and mechanical energy",
+      "law": "dilation",
+      "axis": [
+        1.0,
+        0.25,
+        -0.15
+      ],
+      "q0": 1.06,
+      "c": [
+        [
+          0.5,
+          0.8,
+          1.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.8,
+          1.5,
+          2.0
+        ]
+      ],
+      "gamma": [
+        1.0,
+        1.0
+      ],
+      "t0": 0.0,
+      "T": 0.4,
+      "dt_nom_list": [
+        0.001,
+        0.0005,
+        0.00025
+      ],
+      "dt_factors": [
+        1,
+        2,
+        4
+      ],
+      "u_spec": {
+        "type": "ramp_hold",
+        "u_max": 0.2,
+        "slew": 4.0,
+        "t_kink": 0.05
+      },
+      "u_kinks": [
+        0.05
+      ],
+      "u_max_abs_bound": 0.2,
+      "udot_max_abs_bound": 4.0,
+      "dissipation_enabled": true,
+      "diss_off_note": "",
+      "initial_state": {
+        "x": [
+          [
+            -0.015440814119077927,
+            -0.026360203529769484,
+            0.018816122117861687
+          ],
+          [
+            0.03544081411907793,
+            -0.013639796470230519,
+            0.01118387788213831
+          ]
+        ],
+        "v": [
+          [
+            0.04122627789460249,
+            -0.00250119459039353,
+            0.0006798617533641266
+          ],
+          [
+            -0.02122627789460249,
+            0.00250119459039353,
+            0.009320138246635874
+          ]
+        ],
+        "w": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "z": [
+          0.0,
+          0.0
+        ]
+      },
+      "initial_d": 0.053000000000000005,
+      "initial_q": 1.06,
+      "static_enclosure": {
+        "method": "Cauchy-Schwarz drive-work bound + 3D potential sublevel grid scan (no time integration)",
+        "C_bound": 8.191411956026724e-07,
+        "E_tot0": -3.175860762745191e-05,
+        "E_drop_max": 7.303892372548097e-06,
+        "W_drive_total_bound": 2.889624469229461e-06,
+        "E_pot_allow": -2.886898315822245e-05,
+        "grid_d_step": 0.0002,
+        "grid_z_step": 0.02,
+        "abs_z_grid_bound": 0.38,
+        "d_min_grid_bound": 0.048400000000000006,
+        "d_max_grid_bound": 0.054,
+        "min_d_over_core_fault": 1.3828571428571432
+      }
+    }
+  ]
+}

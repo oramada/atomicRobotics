@@ -1,0 +1,396 @@
+{
+  "mujoco-core": {
+    "version": "4.2.0",
+    "requires_python": ">=3.11",
+    "requires_dist": [
+      "numpy",
+      "glfw; extra == \"rendering\"",
+      "pyopengl; extra == \"rendering\"",
+      "absl-py; extra == \"sysid\"",
+      "colorama; extra == \"sysid\"",
+      "imageio[ffmpeg]; extra == \"sysid\"",
+      "jinja2; extra == \"sysid\"",
+      "matplotlib; extra == \"sysid\"",
+      "plotly; extra == \"sysid\"",
+      "pyyaml; extra == \"sysid\"",
+      "scipy; extra == \"sysid\"",
+      "tabulate; extra == \"sysid\"",
+      "typing_extensions; extra == \"sysid\"",
+      "mujoco-usd==4.2.0; python_version <= \"3.13\" and extra == \"usd\"",
+      "pillow; extra == \"usd\"",
+      "usd-core; extra == \"usd\""
+    ],
+    "wheels": [
+      {
+        "filename": "mujoco_core-4.2.0-cp311-cp311-win_amd64.whl",
+        "size_mb": 8.43,
+        "url": "https://files.pythonhosted.org/packages/ec/3d/a3fa0145e491d9ba16e26d35c58a28796da048936ba7346f1b139ac502b7/mujoco_core-4.2.0-cp311-cp311-win_amd64.whl"
+      },
+      {
+        "filename": "mujoco_core-4.2.0-cp312-cp312-win_amd64.whl",
+        "size_mb": 8.54,
+        "url": "https://files.pythonhosted.org/packages/3d/12/4af5cd5ce6cf14218d096616ededde08f309a3082d3324c172cfbe964da8/mujoco_core-4.2.0-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "filename": "mujoco_core-4.2.0-cp313-cp313-win_amd64.whl",
+        "size_mb": 8.54,
+        "url": "https://files.pythonhosted.org/packages/e4/97/9aef02144f321960e35bb687afc33dfb1451c331b3be8c03399aab8858c3/mujoco_core-4.2.0-cp313-cp313-win_amd64.whl"
+      },
+      {
+        "filename": "mujoco_core-4.2.0-cp314-cp314t-win_amd64.whl",
+        "size_mb": 9.21,
+        "url": "https://files.pythonhosted.org/packages/14/38/400049cf068a85e64607c10a21a72ba3173811dcdc7dba656923a72d0062/mujoco_core-4.2.0-cp314-cp314t-win_amd64.whl"
+      },
+      {
+        "filename": "mujoco_core-4.2.0-cp314-cp314-win_amd64.whl",
+        "size_mb": 9.03,
+        "url": "https://files.pythonhosted.org/packages/c7/17/d8df408407df282374c6e5a874430603ef717f8b2be47fe8e8ef31ccdc40/mujoco_core-4.2.0-cp314-cp314-win_amd64.whl"
+      },
+      {
+        "filename": "mujoco_core-4.2.0-cp315-cp315t-win_amd64.whl",
+        "size_mb": 9.21,
+        "url": "https://files.pythonhosted.org/packages/a5/86/354ef1bc6424b974b106c3fe124b6e7a63c2ddfda39cc50ab7b460373d18/mujoco_core-4.2.0-cp315-cp315t-win_amd64.whl"
+      },
+      {
+        "filename": "mujoco_core-4.2.0-cp315-cp315-win_amd64.whl",
+        "size_mb": 9.03,
+        "url": "https://files.pythonhosted.org/packages/d9/cd/7bea176c61e9ada6265058c1a7e38fe5fc8a8832b43b3c6d406f2e8ad85f/mujoco_core-4.2.0-cp315-cp315-win_amd64.whl"
+      }
+    ]
+  },
+  "mujoco": {
+    "version": "4.2.0",
+    "requires_python": ">=3.11",
+    "requires_dist": [
+      "glfw",
+      "mujoco-core==4.2.0",
+      "mujoco-studio==4.2.0",
+      "numpy",
+      "pyopengl",
+      "absl-py; extra == \"sysid\"",
+      "colorama; extra == \"sysid\"",
+      "imageio[ffmpeg]; extra == \"sysid\"",
+      "jinja2; extra == \"sysid\"",
+      "matplotlib; extra == \"sysid\"",
+      "plotly; extra == \"sysid\"",
+      "pyyaml; extra == \"sysid\"",
+      "scipy; extra == \"sysid\"",
+      "tabulate; extra == \"sysid\"",
+      "typing_extensions; extra == \"sysid\"",
+      "mujoco-usd==4.2.0; python_version <= \"3.13\" and extra == \"usd\"",
+      "pillow; extra == \"usd\"",
+      "usd-core; extra == \"usd\""
+    ],
+    "wheels": [
+      {
+        "filename": "mujoco-4.2.0-py3-none-any.whl",
+        "size_mb": 0.11,
+        "url": "https://files.pythonhosted.org/packages/54/32/94457ea658ae61ec293d1e00adbdeac565d59718d757542c68319173561e/mujoco-4.2.0-py3-none-any.whl"
+      }
+    ]
+  },
+  "jaxlib": {
+    "version": "0.12.2",
+    "requires_python": ">=3.12",
+    "requires_dist": [
+      "numpy>=2.0",
+      "ml_dtypes>=0.7.0"
+    ],
+    "wheels": [
+      {
+        "filename": "jaxlib-0.12.2-cp312-cp312-win_amd64.whl",
+        "size_mb": 69.83,
+        "url": "https://files.pythonhosted.org/packages/82/0d/2e974db2f2a567e4bff68afb129cdbb70864a5abc0a97e2526509cbe7914/jaxlib-0.12.2-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "filename": "jaxlib-0.12.2-cp313-cp313-win_amd64.whl",
+        "size_mb": 69.83,
+        "url": "https://files.pythonhosted.org/packages/b3/8d/5f4dd62f8b7bfc436e6a4a1a0b894fdb620dd7fe66b833b9b50fd9d63ed0/jaxlib-0.12.2-cp313-cp313-win_amd64.whl"
+      },
+      {
+        "filename": "jaxlib-0.12.2-cp314-cp314-win_amd64.whl",
+        "size_mb": 72.27,
+        "url": "https://files.pythonhosted.org/packages/cf/ad/8eb3922769395877914a2a69b187f38a86f16d9abe28067f0060cdc5f55d/jaxlib-0.12.2-cp314-cp314-win_amd64.whl"
+      },
+      {
+        "filename": "jaxlib-0.12.2-cp315-cp315-win_amd64.whl",
+        "size_mb": 72.27,
+        "url": "https://files.pythonhosted.org/packages/52/70/27d982c832ec3cfdcab290ead4351530923743a547e310d1890753427aa0/jaxlib-0.12.2-cp315-cp315-win_amd64.whl"
+      }
+    ]
+  },
+  "jax": {
+    "version": "0.12.2",
+    "requires_python": ">=3.12",
+    "requires_dist": [
+      "jaxlib<=0.12.2,>=0.12.2",
+      "ml_dtypes>=0.7.0",
+      "numpy>=2.2",
+      "opt_einsum",
+      "jaxlib==0.12.2; extra == \"minimum-jaxlib\"",
+      "jaxlib==0.12.1; extra == \"ci\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"tpu\"",
+      "libtpu==0.0.55.*; extra == \"tpu\"",
+      "requests; extra == \"tpu\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"cuda\"",
+      "jax-cuda12-plugin[with-cuda]<=0.12.2,>=0.12.2; extra == \"cuda\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"cuda12\"",
+      "jax-cuda12-plugin[with-cuda]<=0.12.2,>=0.12.2; extra == \"cuda12\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"cuda13\"",
+      "jax-cuda13-plugin[with-cuda]<=0.12.2,>=0.12.2; extra == \"cuda13\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"cuda12-local\"",
+      "jax-cuda12-plugin<=0.12.2,>=0.12.2; extra == \"cuda12-local\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"cuda13-local\"",
+      "jax-cuda13-plugin<=0.12.2,>=0.12.2; extra == \"cuda13-local\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm\"",
+      "jax-rocm7-plugin[device-all,with-rocm]==0.12.2.*; extra == \"rocm\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7\"",
+      "jax-rocm7-plugin[device-all,with-rocm]==0.12.2.*; extra == \"rocm7\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10\"",
+      "jax-rocm10-plugin[device-all,with-rocm]==0.12.2.*; extra == \"rocm10\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx908\"",
+      "jax-rocm7-plugin[device-gfx908,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx908\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx90a\"",
+      "jax-rocm7-plugin[device-gfx90a,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx90a\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx942\"",
+      "jax-rocm7-plugin[device-gfx942,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx942\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx950\"",
+      "jax-rocm7-plugin[device-gfx950,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx950\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1010\"",
+      "jax-rocm7-plugin[device-gfx1010,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1010\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1011\"",
+      "jax-rocm7-plugin[device-gfx1011,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1011\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1012\"",
+      "jax-rocm7-plugin[device-gfx1012,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1012\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1030\"",
+      "jax-rocm7-plugin[device-gfx1030,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1030\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1031\"",
+      "jax-rocm7-plugin[device-gfx1031,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1031\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1032\"",
+      "jax-rocm7-plugin[device-gfx1032,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1032\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1033\"",
+      "jax-rocm7-plugin[device-gfx1033,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1033\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1034\"",
+      "jax-rocm7-plugin[device-gfx1034,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1034\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1035\"",
+      "jax-rocm7-plugin[device-gfx1035,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1035\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1036\"",
+      "jax-rocm7-plugin[device-gfx1036,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1036\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1100\"",
+      "jax-rocm7-plugin[device-gfx1100,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1100\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1101\"",
+      "jax-rocm7-plugin[device-gfx1101,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1101\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1102\"",
+      "jax-rocm7-plugin[device-gfx1102,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1102\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1103\"",
+      "jax-rocm7-plugin[device-gfx1103,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1103\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1150\"",
+      "jax-rocm7-plugin[device-gfx1150,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1150\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1151\"",
+      "jax-rocm7-plugin[device-gfx1151,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1151\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1152\"",
+      "jax-rocm7-plugin[device-gfx1152,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1152\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1153\"",
+      "jax-rocm7-plugin[device-gfx1153,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1153\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1200\"",
+      "jax-rocm7-plugin[device-gfx1200,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1200\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1201\"",
+      "jax-rocm7-plugin[device-gfx1201,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1201\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-device-gfx1250\"",
+      "jax-rocm7-plugin[device-gfx1250,with-rocm]==0.12.2.*; extra == \"rocm7-device-gfx1250\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx908\"",
+      "jax-rocm10-plugin[device-gfx908,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx908\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx90a\"",
+      "jax-rocm10-plugin[device-gfx90a,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx90a\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx942\"",
+      "jax-rocm10-plugin[device-gfx942,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx942\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx950\"",
+      "jax-rocm10-plugin[device-gfx950,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx950\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1010\"",
+      "jax-rocm10-plugin[device-gfx1010,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1010\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1011\"",
+      "jax-rocm10-plugin[device-gfx1011,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1011\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1012\"",
+      "jax-rocm10-plugin[device-gfx1012,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1012\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1030\"",
+      "jax-rocm10-plugin[device-gfx1030,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1030\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1031\"",
+      "jax-rocm10-plugin[device-gfx1031,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1031\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1032\"",
+      "jax-rocm10-plugin[device-gfx1032,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1032\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1033\"",
+      "jax-rocm10-plugin[device-gfx1033,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1033\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1034\"",
+      "jax-rocm10-plugin[device-gfx1034,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1034\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1035\"",
+      "jax-rocm10-plugin[device-gfx1035,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1035\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1036\"",
+      "jax-rocm10-plugin[device-gfx1036,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1036\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1100\"",
+      "jax-rocm10-plugin[device-gfx1100,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1100\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1101\"",
+      "jax-rocm10-plugin[device-gfx1101,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1101\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1102\"",
+      "jax-rocm10-plugin[device-gfx1102,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1102\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1103\"",
+      "jax-rocm10-plugin[device-gfx1103,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1103\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1150\"",
+      "jax-rocm10-plugin[device-gfx1150,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1150\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1151\"",
+      "jax-rocm10-plugin[device-gfx1151,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1151\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1152\"",
+      "jax-rocm10-plugin[device-gfx1152,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1152\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1153\"",
+      "jax-rocm10-plugin[device-gfx1153,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1153\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1200\"",
+      "jax-rocm10-plugin[device-gfx1200,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1200\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1201\"",
+      "jax-rocm10-plugin[device-gfx1201,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1201\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm10-device-gfx1250\"",
+      "jax-rocm10-plugin[device-gfx1250,with-rocm]==0.12.2.*; extra == \"rocm10-device-gfx1250\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"rocm7-local\"",
+      "jax-rocm7-plugin==0.12.2.*; extra == \"rocm7-local\"",
+      "jaxlib<=0.12.2,>=0.12.2; extra == \"oneapi\"",
+      "jax-oneapi-plugin[with-oneapi]<=0.12.2,>=0.12.2; extra == \"oneapi\"",
+      "kubernetes; extra == \"k8s\"",
+      "xprof; extra == \"xprof\""
+    ],
+    "wheels": [
+      {
+        "filename": "jax-0.12.2-py3-none-any.whl",
+        "size_mb": 3.74,
+        "url": "https://files.pythonhosted.org/packages/fa/51/26b9546c25a222febbb00288c3fcb5919ec12ac237cdeb8bd160404c145f/jax-0.12.2-py3-none-any.whl"
+      }
+    ]
+  },
+  "jax-md": {
+    "version": "0.2.29",
+    "requires_python": ">=3.10",
+    "requires_dist": [
+      "absl-py",
+      "e3nn-jax",
+      "einops",
+      "flax",
+      "frozendict",
+      "jax>=0.5.0",
+      "jaxlib>=0.5.0",
+      "jraph",
+      "ml-collections",
+      "numpy",
+      "optax",
+      "pymatgen>=2021.3.4",
+      "openmm<=8.5.0; extra == \"amber\"",
+      "openmmforcefields; extra == \"amber\"",
+      "parmed; extra == \"amber\""
+    ],
+    "wheels": [
+      {
+        "filename": "jax_md-0.2.29-py3-none-any.whl",
+        "size_mb": 0.37,
+        "url": "https://files.pythonhosted.org/packages/d6/2f/e4763555e3b8c66805090147956f57f0d134a67fb8aaccadcebec7362425/jax_md-0.2.29-py3-none-any.whl"
+      }
+    ]
+  },
+  "quadrants": {
+    "version": "1.6.0",
+    "requires_python": "<3.15,>=3.12",
+    "requires_dist": [
+      "numpy>=1.26.0; python_version < \"3.14\"",
+      "numpy>=2.3.4; python_version >= \"3.14\"",
+      "colorama",
+      "dill",
+      "pydantic>=2.0.0; python_version < \"3.14\"",
+      "pydantic>=2.12.0; python_version >= \"3.14\"",
+      "rich>=1.0.0",
+      "setuptools>=77.0.0",
+      "cffi>=1.16.0; python_version < \"3.14\"",
+      "cffi>=2.0.0; python_version >= \"3.14\""
+    ],
+    "wheels": [
+      {
+        "filename": "quadrants-1.6.0-cp312-cp312-win_amd64.whl",
+        "size_mb": 28.95,
+        "url": "https://files.pythonhosted.org/packages/b5/54/4a9c378c9320ed0c18c327bda170bf4cb85542391e4848e04b5ea3745e85/quadrants-1.6.0-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "filename": "quadrants-1.6.0-cp313-cp313-win_amd64.whl",
+        "size_mb": 28.96,
+        "url": "https://files.pythonhosted.org/packages/a0/2c/d8ea1e78e01f93c905ce1fc0613ce8e2739aafd8c850848545d5f5a92621/quadrants-1.6.0-cp313-cp313-win_amd64.whl"
+      },
+      {
+        "filename": "quadrants-1.6.0-cp314-cp314-win_amd64.whl",
+        "size_mb": 29.95,
+        "url": "https://files.pythonhosted.org/packages/fd/fa/5744e7853becfb5f534866b5b04b8a5999c00b860faa5dc548cd8eda8936/quadrants-1.6.0-cp314-cp314-win_amd64.whl"
+      }
+    ]
+  },
+  "lammps": {
+    "version": "2025.7.22.4.0",
+    "requires_python": ">=3.7",
+    "requires_dist": [
+      "importlib_metadata>=1.4; python_version < \"3.8\"",
+      "mpich; extra == \"mpi\""
+    ],
+    "wheels": [
+      {
+        "filename": "lammps-2025.7.22.4.0-py2.py3-none-win_amd64.whl",
+        "size_mb": 67.6,
+        "url": "https://files.pythonhosted.org/packages/0f/ac/582faf660faa8fb85e8dfd03d4a9c81c0ae24fbd024ae822fb953e07e02c/lammps-2025.7.22.4.0-py2.py3-none-win_amd64.whl"
+      }
+    ]
+  },
+  "glfw": {
+    "version": "2.11.1",
+    "requires_python": null,
+    "requires_dist": [
+      "glfw_preview; extra == \"preview\""
+    ],
+    "wheels": [
+      {
+        "filename": "glfw-2.11.1-py2.py3-none-win_amd64.whl",
+        "size_mb": 0.56,
+        "url": "https://files.pythonhosted.org/packages/8a/f7/ae7ede9fdeb304a5f41451657eb4352da8e2d18d5755a8f387a7b3176aa6/glfw-2.11.1-py2.py3-none-win_amd64.whl"
+      }
+    ]
+  },
+  "sofa_release": {
+    "tag": "v26.06.00",
+    "assets": [
+      {
+        "name": "SOFA_v26.06.00_Linux_Python3.10.run",
+        "size_mb": 195.02,
+        "url": "https://github.com/sofa-framework/sofa/releases/download/v26.06.00/SOFA_v26.06.00_Linux_Python3.10.run"
+      },
+      {
+        "name": "SOFA_v26.06.00_Linux_Python3.10.zip",
+        "size_mb": 231.33,
+        "url": "https://github.com/sofa-framework/sofa/releases/download/v26.06.00/SOFA_v26.06.00_Linux_Python3.10.zip"
+      },
+      {
+        "name": "SOFA_v26.06.00_Linux_Python3.12.run",
+        "size_mb": 195.08,
+        "url": "https://github.com/sofa-framework/sofa/releases/download/v26.06.00/SOFA_v26.06.00_Linux_Python3.12.run"
+      },
+      {
+        "name": "SOFA_v26.06.00_Linux_Python3.12.zip",
+        "size_mb": 231.35,
+        "url": "https://github.com/sofa-framework/sofa/releases/download/v26.06.00/SOFA_v26.06.00_Linux_Python3.12.zip"
+      },
+      {
+        "name": "SOFA_v26.06.00_MacOS.zip",
+        "size_mb": 184.67,
+        "url": "https://github.com/sofa-framework/sofa/releases/download/v26.06.00/SOFA_v26.06.00_MacOS.zip"
+      },
+      {
+        "name": "SOFA_v26.06.00_Win64.exe",
+        "size_mb": 142.58,
+        "url": "https://github.com/sofa-framework/sofa/releases/download/v26.06.00/SOFA_v26.06.00_Win64.exe"
+      },
+      {
+        "name": "SOFA_v26.06.00_Win64.zip",
+        "size_mb": 219.43,
+        "url": "https://github.com/sofa-framework/sofa/releases/download/v26.06.00/SOFA_v26.06.00_Win64.zip"
+      }
+    ]
+  }
+}

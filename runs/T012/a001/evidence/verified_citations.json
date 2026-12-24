@@ -1,0 +1,702 @@
+[
+  {
+    "id": "LMP_VERSION",
+    "url": "https://github.com/lammps/lammps/blob/stable_22Jul2025_update4/src/version.h",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_lammps_lammps_stable_22Jul2025_update4_src_version.h",
+    "sha256": "bc7aa3d8e023d4aa307e7705efdc3ec6fd82ecc38ea0414231935bf9d0e9131b",
+    "hits": [
+      {
+        "line": 1,
+        "text": "#define LAMMPS_VERSION \"22 Jul 2025\""
+      }
+    ],
+    "note": "Matches PyPI lammps 2025.7.22.4.0"
+  },
+  {
+    "id": "LMP_PLUGIN_DOC_VER",
+    "url": "https://docs.lammps.org/Developer_plugins.html",
+    "local_file": "evidence/upstream/src/pin3_lammps_lammps_stable_22Jul2025_update4_doc_src_Developer_plugins.rst",
+    "sha256": "f8ae1a5ac88b9fe98794489e659ed0d766cf210e2ab08ff66638c4a20907c872",
+    "hits": [
+      {
+        "line": 61,
+        "text": "- LAMMPS Version string the plugin was compiled for"
+      }
+    ],
+    "note": "version field of lammpsplugin_t"
+  },
+  {
+    "id": "LMP_PLUGIN_DOC_SAME_COMPILER",
+    "url": "https://docs.lammps.org/Developer_plugins.html",
+    "local_file": "evidence/upstream/src/pin3_lammps_lammps_stable_22Jul2025_update4_doc_src_Developer_plugins.rst",
+    "sha256": "f8ae1a5ac88b9fe98794489e659ed0d766cf210e2ab08ff66638c4a20907c872",
+    "hits": [
+      {
+        "line": 285,
+        "text": "Plugins need to be compiled with the same compilers and libraries"
+      }
+    ],
+    "note": "C++ ABI/compiler requirement"
+  },
+  {
+    "id": "LMP_PLUGIN_CPP_VER_CHECK",
+    "url": "https://github.com/lammps/lammps/blob/stable_22Jul2025_update4/src/PLUGIN/plugin.cpp",
+    "local_file": "evidence/upstream/src/pin2_lammps_lammps_stable_22Jul2025_update4_src_PLUGIN_plugin.cpp",
+    "sha256": "cd1d3cc949b60c567b35a6db0537463c7300bbea278eb57287f803c75e968fe9",
+    "hits": [
+      {
+        "line": 161,
+        "text": "// print version info only if the versions of host and plugin don't match"
+      },
+      {
+        "line": 162,
+        "text": "if ((plugin->version) && (strcmp(plugin->version, lmp->version) != 0))"
+      },
+      {
+        "line": 163,
+        "text": "utils::logmesg(lmp, \"  compiled for LAMMPS version {}, loaded into LAMMPS version {}\\n\","
+      },
+      {
+        "line": 164,
+        "text": "plugin->version, lmp->version);"
+      }
+    ],
+    "note": "plugin loader"
+  },
+  {
+    "id": "LMP_FIX_NVE_SPHERE_R2",
+    "url": "https://github.com/lammps/lammps/blob/stable_22Jul2025_update4/src/fix_nve_sphere.cpp",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_lammps_lammps_develop_src_fix_nve_sphere.cpp",
+    "sha256": "d6a75f0576539a228af782802d09b9560e765185408ced7f138f6a5305271ba5",
+    "hits": [
+      {
+        "line": 132,
+        "text": "dtirotate = dtfrotate / (radius[i]*radius[i]*rmass[i]);"
+      },
+      {
+        "line": 304,
+        "text": "dtirotate = dtfrotate / (radius[i]*radius[i]*rmass[i]);"
+      }
+    ],
+    "note": "spin uses current radius^2"
+  },
+  {
+    "id": "LMP_FIX_NVE_SPHERE_INERTIA",
+    "url": "https://github.com/lammps/lammps/blob/stable_22Jul2025_update4/src/fix_nve_sphere.cpp",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_lammps_lammps_develop_src_fix_nve_sphere.cpp",
+    "sha256": "d6a75f0576539a228af782802d09b9560e765185408ced7f138f6a5305271ba5",
+    "hits": [
+      {
+        "line": 43,
+        "text": "// inertia = moment of inertia prefactor for sphere or disc"
+      },
+      {
+        "line": 47,
+        "text": "inertia = 0.4;"
+      },
+      {
+        "line": 61,
+        "text": "inertia = 0.5;"
+      },
+      {
+        "line": 117,
+        "text": "double dtfrotate = dtf / inertia;"
+      },
+      {
+        "line": 120,
+        "text": "// d_omega/dt = torque / inertia"
+      }
+    ],
+    "note": "inertia context"
+  },
+  {
+    "id": "LMP_PAIR_PYTHON_CALL",
+    "url": "https://github.com/lammps/lammps/blob/stable_22Jul2025_update4/src/PYTHON/pair_python.cpp",
+    "local_file": "evidence/upstream/src/pin2_lammps_lammps_stable_22Jul2025_update4_src_PYTHON_pair_python.cpp",
+    "sha256": "a1be5a921959a13afd527a00243ee71e47099aa0b4da51c5f9ce928c380320ea",
+    "hits": [
+      {
+        "line": 170,
+        "text": "py_rsq = PyFloat_FromDouble(rsq);"
+      },
+      {
+        "line": 172,
+        "text": "py_value = PyObject_CallObject(py_compute_force,py_compute_args);"
+      },
+      {
+        "line": 190,
+        "text": "py_value = PyObject_CallObject(py_compute_energy,py_compute_args);"
+      },
+      {
+        "line": 288,
+        "text": "PyObject * py_pair_instance = PyObject_CallObject(py_pair_type, nullptr);"
+      },
+      {
+        "line": 352,
+        "text": "PyObject *py_compute_args = Py_BuildValue(\"(dii)\", rsq, itype, jtype);"
+      }
+    ],
+    "note": "per-pair Python call"
+  },
+  {
+    "id": "LMP_FIX_ADAPT_MASSNO",
+    "url": "https://github.com/lammps/lammps/blob/stable_22Jul2025_update4/src/fix_adapt.cpp",
+    "local_file": "evidence/upstream/src/pin2_lammps_lammps_stable_22Jul2025_update4_src_fix_adapt.cpp",
+    "sha256": "a8287e7cc3e78d49d77f5cd2e821597d55c7a426e402e6a6ef68c95352f32ec8",
+    "hits": [
+      {
+        "line": 223,
+        "text": "massflag = 1;"
+      },
+      {
+        "line": 236,
+        "text": "massflag = utils::logical(FLERR,arg[iarg+1],false,lmp);"
+      },
+      {
+        "line": 830,
+        "text": "if (massflag) {"
+      },
+      {
+        "line": 945,
+        "text": "if (massflag) {"
+      }
+    ],
+    "note": "mass keyword option"
+  },
+  {
+    "id": "LMP_FIX_ADAPT_MASS_UPD",
+    "url": "https://github.com/lammps/lammps/blob/stable_22Jul2025_update4/src/fix_adapt.cpp",
+    "local_file": "evidence/upstream/src/pin2_lammps_lammps_stable_22Jul2025_update4_src_fix_adapt.cpp",
+    "sha256": "a8287e7cc3e78d49d77f5cd2e821597d55c7a426e402e6a6ef68c95352f32ec8",
+    "hits": [],
+    "note": "where rmass updated"
+  },
+  {
+    "id": "LMP_PROP_ATOM_GHOST",
+    "url": "https://docs.lammps.org/fix_property_atom.html",
+    "local_file": "evidence/upstream/txt/docs.lammps.org_fix_property_atom.html.txt",
+    "sha256": "1581075dd2304dc546ca3678ada963fa73b828b5c6f0cb0b8adb99b09819130b",
+    "hits": [
+      {
+        "line": 454,
+        "text": "The specified properties for ghost atoms are not updated every"
+      }
+    ],
+    "note": "ghost values not updated every step"
+  },
+  {
+    "id": "LMP_NVE_PLUGIN_EXAMPLE",
+    "url": "https://github.com/lammps/lammps/blob/stable_22Jul2025_update4/examples/plugins/nve2plugin.cpp",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_lammps_lammps_develop_examples_plugins_nve2plugin.cpp",
+    "sha256": "1db13c866441a7b9546fc735b68587e5367edf9359e9a1b1d995801a28516155",
+    "hits": [
+      {
+        "line": 17,
+        "text": "extern \"C\" void lammpsplugin_init(void *lmp, void *handle, void *regfunc)"
+      },
+      {
+        "line": 23,
+        "text": "plugin.style = \"fix\";"
+      }
+    ],
+    "note": "custom integrator fix plugin registration"
+  },
+  {
+    "id": "LMP_PLUGIN_README",
+    "url": "https://github.com/lammps/lammps/blob/stable_22Jul2025_update4/src/PLUGIN/README",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_lammps_lammps_develop_src_PLUGIN_README",
+    "sha256": "e15809617ef09dc687200530bc424a058c52bd6f861ec102c7119477018d0ea9",
+    "hits": [
+      {
+        "line": 3,
+        "text": "at run time without having to recompile and relink LAMMPS."
+      }
+    ],
+    "note": "runtime plugin load without rebuilding LAMMPS"
+  },
+  {
+    "id": "MJ_PLUGIN_PASSIVE_CALL",
+    "url": "https://github.com/google-deepmind/mujoco/blob/4.2.0/src/engine/engine_passive.c",
+    "local_file": "evidence/upstream/src/pin_google-deepmind_mujoco_4.2.0_src_engine_engine_passive.c",
+    "sha256": "12fc972d01ae52896a059793346a3dc0e98e4d8f3063115e16d8945634279f4b",
+    "hits": [
+      {
+        "line": 1176,
+        "text": "plugin->compute(m, d, i, mjPLUGIN_PASSIVE);"
+      }
+    ],
+    "note": "passive plugin compute hook invoked in mj_passive"
+  },
+  {
+    "id": "MJ_ADVANCE",
+    "url": "https://mujoco.readthedocs.io/en/latest/programming/extension.html",
+    "local_file": "evidence/upstream/src/pin_google-deepmind_mujoco_4.2.0_doc_programming_extension.rst",
+    "sha256": "3c810749797c3bffeb25de355229ad26c1f968497b5aac5898e6c054be187d83",
+    "hits": [
+      {
+        "line": 219,
+        "text": "``mjpPlugin.advance`` callback will be called after ``act_dot`` is integrated, and actuator plugins may overwrite"
+      }
+    ],
+    "note": "advance hook can overwrite state if built-in integrator not appropriate"
+  },
+  {
+    "id": "MJ_INTEGRATORS",
+    "url": "https://github.com/google-deepmind/mujoco/blob/4.2.0/include/mujoco/mjtype.h",
+    "local_file": "evidence/upstream/src/pin_MJ_4.2.0_google-deepmind_mujoco_4.2.0_include_mujoco_mjtype.h",
+    "sha256": "88aba63b546b862825389901b1d71ab5a94ed79b048799e294ace80e5c1b901e",
+    "hits": [
+      {
+        "line": 190,
+        "text": "mjINT_EULER         = 0,        // semi-implicit Euler"
+      },
+      {
+        "line": 191,
+        "text": "mjINT_RK4,                      // 4th-order Runge Kutta"
+      },
+      {
+        "line": 192,
+        "text": "mjINT_IMPLICIT,                 // implicit in velocity"
+      },
+      {
+        "line": 193,
+        "text": "mjINT_IMPLICITFAST,             // implicit in velocity, no rne derivative"
+      },
+      {
+        "line": 194,
+        "text": "mjINT_DISCRETE                  // discrete step map: constraint solve in the effective metric"
+      }
+    ],
+    "note": "built-in integrator enum"
+  },
+  {
+    "id": "MJ_CB_PASSIVE_42",
+    "url": "https://github.com/google-deepmind/mujoco/blob/4.2.0/include/mujoco/mujoco.h",
+    "local_file": "evidence/upstream/src/pin_google-deepmind_mujoco_4.2.0_include_mujoco_mujoco.h",
+    "sha256": "cc48d90ef71796028fa1b14184a2dfe0a8718c3e9c0ecd723225eedce7dc6a08",
+    "hits": [
+      {
+        "line": 54,
+        "text": "MJAPI extern mjfGeneric  mjcb_passive;"
+      },
+      {
+        "line": 55,
+        "text": "MJAPI extern mjfGeneric  mjcb_control;"
+      },
+      {
+        "line": 203,
+        "text": "MJAPI void mj_step(const mjModel* m, mjData* d);"
+      },
+      {
+        "line": 212,
+        "text": "MJAPI void mj_forward(const mjModel* m, mjData* d);"
+      },
+      {
+        "line": 522,
+        "text": "MJAPI void mj_getState(const mjModel* m, const mjData* d, mjtNum* state, int sig);"
+      },
+      {
+        "line": 524,
+        "text": "// Extract a subset of components from a state previously obtained via mj_getState."
+      },
+      {
+        "line": 529,
+        "text": "MJAPI void mj_setState(const mjModel* m, mjData* d, const mjtNum* state, int sig);"
+      }
+    ],
+    "note": "callbacks and external stepping APIs in 4.2.0"
+  },
+  {
+    "id": "MJ_BATCH",
+    "url": "https://github.com/google-deepmind/mujoco/blob/4.2.0/include/mujoco/mjbatch.h",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_google-deepmind_mujoco_main_include_mujoco_mjbatch.h",
+    "sha256": "72a0120aaacefcf14500dea5c07b7a5914e89a7250bf438d7937de4bb4a0dd1a",
+    "hits": [
+      {
+        "line": 29,
+        "text": "// many simulations of one model on a thread pool"
+      },
+      {
+        "line": 36,
+        "text": "int nthread;                   // threads including the caller's; <= 0: one per logical CPU"
+      },
+      {
+        "line": 130,
+        "text": "MJAPI int mjb_nthread(const mjBatch* b);"
+      }
+    ],
+    "note": "native batch thread pool API"
+  },
+  {
+    "id": "CHRONO_SMC_CLASS",
+    "url": "https://github.com/projectchrono/chrono/blob/main/src/chrono/physics/ChSystemSMC.h",
+    "local_file": "evidence/upstream/src/pin3_projectchrono_chrono_main_src_chrono_physics_ChSystemSMC.h",
+    "sha256": "fdbacf10ccb21c52e457feb74adf61e781f07d48d43b6cb5160b157a480775ac",
+    "hits": [
+      {
+        "line": 124,
+        "text": "/// SetContactForceTorqueAlgorithm."
+      },
+      {
+        "line": 125,
+        "text": "class ChApi ChContactForceTorqueSMC {"
+      },
+      {
+        "line": 131,
+        "text": "/// Note that this function is always called with delta > 0."
+      },
+      {
+        "line": 132,
+        "text": "virtual ChWrenchd CalculateForceTorque("
+      },
+      {
+        "line": 150,
+        "text": "virtual void SetContactForceTorqueAlgorithm(std::unique_ptr<ChContactForceTorqueSMC>&& algorithm);"
+      }
+    ],
+    "note": "custom SMC force+torque hook and overlap-only condition"
+  },
+  {
+    "id": "CHRONO_BODY_SETMASS",
+    "url": "https://github.com/projectchrono/chrono/blob/main/src/chrono/physics/ChBody.h",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_projectchrono_chrono_main_src_chrono_physics_ChBody.h",
+    "sha256": "621394ec72e2d4b89afdd695da95b3dd1cc7d8a7dc1109ceed18e43d8b130bcb",
+    "hits": [
+      {
+        "line": 204,
+        "text": "void SetMass(double newmass) { variables.SetBodyMass(newmass); }"
+      },
+      {
+        "line": 217,
+        "text": "void SetInertia(const ChMatrix33<>& newXInertia);"
+      }
+    ],
+    "note": "explicit mass/inertia independent of collision sphere"
+  },
+  {
+    "id": "CHRONO_SET_TIMESTEPPER",
+    "url": "https://github.com/projectchrono/chrono/blob/main/src/chrono/physics/ChSystem.h",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_projectchrono_chrono_main_src_chrono_physics_ChSystem.h",
+    "sha256": "6c9bf9ec319a6e823ce8ee75806ce859ddc5185b430a6550d1206832b6ffd00a",
+    "hits": [
+      {
+        "line": 100,
+        "text": "void SetTimestepper(std::shared_ptr<ChTimestepper> stepper) { timestepper = stepper; }"
+      }
+    ],
+    "note": "custom timestepper hook"
+  },
+  {
+    "id": "CHRONO_TS_ADVANCE",
+    "url": "https://github.com/projectchrono/chrono/blob/main/src/chrono/timestepper/ChTimestepper.h",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_projectchrono_chrono_main_src_chrono_timestepper_ChTimestepper.h",
+    "sha256": "ec1178fd7121fe5841f47d91b6ea56eb0fe66d7c6f2748855a3c3f0e73fe9c8c",
+    "hits": [
+      {
+        "line": 64,
+        "text": "virtual void Advance(double dt) = 0;"
+      }
+    ],
+    "note": "timestepper Advance virtual method"
+  },
+  {
+    "id": "PHYSX_SETGEOM_WARN",
+    "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.6.0/docs/Geometry.html",
+    "local_file": "evidence/upstream/src/https_raw.githubusercontent.com_NVIDIA-Omniverse_PhysX_main_physx_include_PxShape.h",
+    "sha256": "996b65fd164bbea8d83ccdb6a6aca8a64c7d78265bcebe35b62a20ffe8854cfd",
+    "hits": [
+      {
+        "line": 127,
+        "text": "\\note This function does not guarantee correct/continuous behavior when objects are resting on top of old or new geometry."
+      }
+    ],
+    "note": "setGeometry warning"
+  },
+  {
+    "id": "PHYSX_SETMASS_INERTIA",
+    "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.6.0/docs/RigidBodyDynamics.html",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_NVIDIA-Omniverse_PhysX_main_physx_include_PxRigidBody.h",
+    "sha256": "53cee6b61c39d36e437e70038b0d5b11bb8854f4c9f6f8cb6a3df317964745d7",
+    "hits": [
+      {
+        "line": 238,
+        "text": "setMass() does not update the inertial properties of the body, to change the inertia tensor"
+      },
+      {
+        "line": 239,
+        "text": "use setMassSpaceInertiaTensor() or the PhysX extensions method #PxRigidBodyExt::updateMassAndInertia()."
+      },
+      {
+        "line": 250,
+        "text": "\\see getMass() setMassSpaceInertiaTensor()"
+      }
+    ],
+    "note": "mass vs inertia decoupled"
+  },
+  {
+    "id": "PHYSX_CONTACT_MOD",
+    "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.6.0/docs/RigidBodyCollision.html",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_NVIDIA-Omniverse_PhysX_main_physx_include_PxContactModifyCallback.h",
+    "sha256": "1f70241d1186d38c732671640495fcbf5a459644ab38a0b8ab4ed068013e5570",
+    "hits": [
+      {
+        "line": 377,
+        "text": "\\brief An array of instances of this class is passed to PxContactModifyCallback::onContactModify()."
+      },
+      {
+        "line": 433,
+        "text": "class PxContactModifyCallback"
+      },
+      {
+        "line": 450,
+        "text": "virtual void onContactModify(PxContactModifyPair* const pairs, PxU32 count) = 0;"
+      }
+    ],
+    "note": "contact modification callback exists"
+  },
+  {
+    "id": "WARP_CPU_SERIAL",
+    "url": "https://nvidia.github.io/warp/user_guide/runtime.html",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_NVIDIA_warp_main_docs_user_guide_runtime.rst",
+    "sha256": "dbc82d6f3f785ee18c8e68ecd413624687df32048c442039721044b3c21b47d1",
+    "hits": [
+      {
+        "line": 48,
+        "text": "Currently, kernels launched on CPU devices will be executed in serial."
+      }
+    ],
+    "note": "CPU kernels serial"
+  },
+  {
+    "id": "NEWTON_GPU_REQ",
+    "url": "https://github.com/newton-physics/newton",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_newton-physics_newton_main_README.md",
+    "sha256": "6ff8a7f489237b1570b6680a99a4aa9cd23f95796cd70a6c7a4d45cb19493df5",
+    "hits": [
+      {
+        "line": 16,
+        "text": "Newton is an umbrella project that brings many physics solvers together: [MuJoCo Warp](https://github.com/google-deepmind/mujoco_warp), Disney Research's Kamino, Skild AI's Steel, VBD, implicit MPM, Style3D's solver for "
+      },
+      {
+        "line": 28,
+        "text": "| **MuJoCo** | Rigid bodies and articulated robots in generalized coordinates, with MJCF workflows. Runs on the GPU through [MuJoCo Warp](https://github.com/google-deepmind/mujoco_warp) or on the CPU through the [MuJoCo]"
+      },
+      {
+        "line": 38,
+        "text": "**Coupled solvers.** Newton can split one simulation step across several solvers. Each solver owns part of the scene, and the solvers exchange forces, poses, and constraints through a shared `Model`. This lets each mater"
+      },
+      {
+        "line": 48,
+        "text": "- **GPU:** NVIDIA GPU (Turing or newer), driver R580 or newer (CUDA 13). No local CUDA Toolkit installation required. macOS runs on CPU."
+      }
+    ],
+    "note": "Newton hardware/solver requirements"
+  },
+  {
+    "id": "GENESIS_BACKEND_LIST",
+    "url": "https://github.com/Genesis-Embodied-AI/genesis-world/blob/main/genesis/__init__.py",
+    "local_file": "evidence/upstream/src/https_raw.githubusercontent.com_Genesis-Embodied-AI_genesis-world_main_genesis___init__.py",
+    "sha256": "13ab7a4a823184866459a4a7169772b0cd580b0c934d91eb37d894f4b057ef6c",
+    "hits": [
+      {
+        "line": 142,
+        "text": "backend_candidates = [_gs_backend.cuda, _gs_backend.amdgpu, _gs_backend.metal, _gs_backend.cpu]"
+      },
+      {
+        "line": 171,
+        "text": "_gs_backend.amdgpu: (\"AMD GPU\", (2, 11)),"
+      },
+      {
+        "line": 193,
+        "text": "backend in (_gs_backend.cuda, _gs_backend.amdgpu) and device.type != \"cuda\""
+      },
+      {
+        "line": 202,
+        "text": "or (backend in (_gs_backend.cuda, _gs_backend.amdgpu) and device.type == \"cuda\")"
+      },
+      {
+        "line": 328,
+        "text": "if backend in (_gs_backend.cuda, _gs_backend.amdgpu) and \"QD_SATURATING_GRID_DIM\" not in os.environ:"
+      }
+    ],
+    "note": "backend candidate list"
+  },
+  {
+    "id": "JAXMD_OVERFLOW",
+    "url": "https://github.com/jax-md/jax-md/blob/main/jax_md/partition.py",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_google_jax-md_main_jax_md_partition.py",
+    "sha256": "fcb659466cfe020540e4a2419130a83d2fb847652ef7cad33bb3ca553756d7bc",
+    "hits": [
+      {
+        "line": 102,
+        "text": "did_buffer_overflow: A boolean specifying whether or not the cell list"
+      },
+      {
+        "line": 114,
+        "text": "did_buffer_overflow: Array"
+      },
+      {
+        "line": 124,
+        "text": "cl_data = (self.cell_capacity, self.did_buffer_overflow, self.update_fn)"
+      }
+    ],
+    "note": "neighbor list overflow flag"
+  },
+  {
+    "id": "JAXMD_FORCE_GRAD",
+    "url": "https://github.com/jax-md/jax-md/blob/main/jax_md/quantity.py",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_google_jax-md_main_jax_md_quantity.py",
+    "sha256": "0768f8b8c67c194fbcbae5575d0205001d70b4282539ef15dd161b2f46b07ac8",
+    "hits": [
+      {
+        "line": 60,
+        "text": "def force(energy_fn: EnergyFn) -> ForceFn:"
+      }
+    ],
+    "note": "force = -grad(energy)"
+  },
+  {
+    "id": "HOOMD_CUSTOM_SETFORCES",
+    "url": "https://hoomd-blue.readthedocs.io/en/latest/hoomd/md/force/custom.html",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_glotzerlab_hoomd-blue_trunk_hoomd_md_force.py",
+    "sha256": "dd1225262e14a4d901141bffc413ea98aa41d7ae4d9b639133e350e3b19fa98e",
+    "hits": [
+      {
+        "line": 309,
+        "text": "Derive a custom force class from `Custom`, and override the `set_forces`"
+      },
+      {
+        "line": 329,
+        "text": "super().__init__(aniso=True)"
+      },
+      {
+        "line": 331,
+        "text": "def set_forces(self, timestep):"
+      },
+      {
+        "line": 344,
+        "text": "Pass ``aniso=True`` to the `md.force.Custom` constructor if your custom"
+      }
+    ],
+    "note": "Custom force arrays & torques"
+  },
+  {
+    "id": "HOOMD_RS_HOWTO",
+    "url": "https://hoomd-blue.readthedocs.io/en/latest/howto/custom-md-potential.html",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_glotzerlab_hoomd-blue_trunk_sphinx-doc_howto_custom-md-potential.rst",
+    "sha256": "52c3a9b1c86a51d6af4256c71b06975a8ec54fb9a9e729179b4cd82946d2bda4",
+    "hits": [
+      {
+        "line": 9,
+        "text": "1. Switch to `hoomd-rs <https://hoomd-rs.readthedocs.io/>`_ where you can implement custom forces"
+      }
+    ],
+    "note": "official recommendation to use hoomd-rs for custom pair potentials"
+  },
+  {
+    "id": "YADE_STATE",
+    "url": "https://gitlab.com/yade-dev/trunk/-/raw/master/core/State.hpp",
+    "local_file": "evidence/upstream/src/gitlab.com_yade-dev_trunk_-_raw_master_core_State.hpp",
+    "sha256": "b3fc167cdfeca0919de6732bdf050b9dbc69c09c17b9dbfc362c3e7df005bacd",
+    "hits": [
+      {
+        "line": 57,
+        "text": "((Real,mass,0,,\"Mass of this body\"))"
+      },
+      {
+        "line": 58,
+        "text": "((Vector3r,angVel,Vector3r::Zero(),,\"Current angular velocity\"))"
+      },
+      {
+        "line": 60,
+        "text": "((Vector3r,inertia,Vector3r::Zero(),,\"Inertia of associated body, in local coordinate system.\"))"
+      }
+    ],
+    "note": "State mass/inertia/angVel"
+  },
+  {
+    "id": "YADE_FORCE",
+    "url": "https://gitlab.com/yade-dev/trunk/-/raw/master/core/ForceContainer.hpp",
+    "local_file": "evidence/upstream/src/gitlab.com_yade-dev_trunk_-_raw_master_core_ForceContainer.hpp",
+    "sha256": "4d3b840a650806e783f2a86cbbfd7cad4d558c64ae27a02ccf9f9f8b1a32a1a2",
+    "hits": [
+      {
+        "line": 101,
+        "text": "void            addForce(Body::id_t id, const Vector3r& f);"
+      },
+      {
+        "line": 103,
+        "text": "void            addTorque(Body::id_t id, const Vector3r& t);"
+      }
+    ],
+    "note": "explicit force/torque containers"
+  },
+  {
+    "id": "SOFA_SPHERE_R",
+    "url": "https://github.com/sofa-framework/sofa/blob/master/Sofa/Component/Collision/Geometry/src/sofa/component/collision/geometry/SphereCollisionModel.h",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_sofa-framework_sofa_master_Sofa_Component_Collision_Geometry_src_sofa_component_collision_geometry_SphereCollisionModel.h",
+    "sha256": "41bdbb2a75f7f7b2b79396fb1840d290144f9b634edb4f0684966d2268060d56",
+    "hits": [
+      {
+        "line": 119,
+        "text": "const VecReal& getR() const { return this->d_radius.getValue(); }"
+      },
+      {
+        "line": 165,
+        "text": "Data< VecReal > d_radius; ///< Radius of each sphere"
+      }
+    ],
+    "note": "per-sphere radius data vector independent of mass"
+  },
+  {
+    "id": "SOFA_FF_ADDFORCE",
+    "url": "https://github.com/sofa-framework/sofa/blob/master/Sofa/framework/Core/src/sofa/core/behavior/ForceField.h",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_sofa-framework_sofa_master_Sofa_framework_Core_src_sofa_core_behavior_ForceField.h",
+    "sha256": "1f148c684a81ff0eb3c38c8058f5939ef906e629d38271c6ec78d09372c1e6d1",
+    "hits": [
+      {
+        "line": 77,
+        "text": "void addForce(const MechanicalParams* mparams, MultiVecDerivId fId, ConstMultiVecCoordId xId, ConstMultiVecDerivId vId ) override;"
+      },
+      {
+        "line": 88,
+        "text": "virtual void addForce(const MechanicalParams* /*mparams*/, DataVecDeriv& f, const DataVecCoord& x, const DataVecDeriv& v) = 0;"
+      }
+    ],
+    "note": "custom ForceField hook"
+  },
+  {
+    "id": "SOFA_PAIR_FF",
+    "url": "https://github.com/sofa-framework/sofa/blob/master/Sofa/framework/Core/src/sofa/core/behavior/PairInteractionForceField.h",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_sofa-framework_sofa_master_Sofa_framework_Core_src_sofa_core_behavior_PairInteractionForceField.h",
+    "sha256": "1fa545919500ed9d96939019fdb9e5d545c6bd6dee2292f6caf44cb71078f055",
+    "hits": [
+      {
+        "line": 40,
+        "text": "class PairInteractionForceField : public BaseInteractionForceField, public PairStateAccessor<TDataTypes>"
+      },
+      {
+        "line": 43,
+        "text": "SOFA_ABSTRACT_CLASS2(SOFA_TEMPLATE(PairInteractionForceField, TDataTypes), BaseInteractionForceField, SOFA_TEMPLATE2(PairStateAccessor, TDataTypes, TDataTypes));"
+      },
+      {
+        "line": 55,
+        "text": "explicit PairInteractionForceField(MechanicalState<DataTypes> *mm1 = nullptr, MechanicalState<DataTypes> *mm2 = nullptr);"
+      }
+    ],
+    "note": "pair forcefield base class"
+  },
+  {
+    "id": "SOFA_INTEG_SCHEME",
+    "url": "https://github.com/sofa-framework/sofa/blob/master/Sofa/framework/Core/src/sofa/core/behavior/BaseIntegrationScheme.h",
+    "local_file": "evidence/upstream/src/raw.githubusercontent.com_sofa-framework_sofa_master_Sofa_framework_Core_src_sofa_core_behavior_BaseIntegrationScheme.h",
+    "sha256": "444ace9da63280ae695a384bc6139125ccbd153f20f44dcbc64404d3a2907428",
+    "hits": [
+      {
+        "line": 60,
+        "text": "virtual void integrate(const core::ExecParams* params, SReal dt, sofa::core::MultiVecCoordId xResult, sofa::core::MultiVecDerivId vResult) = 0;"
+      }
+    ],
+    "note": "custom integration scheme hook"
+  }
+]

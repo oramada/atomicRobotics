@@ -1,0 +1,1695 @@
+{
+  "tex_and_md_root": [
+    "LEDGER.md",
+    "T001.md",
+    "T002.md",
+    "T003.md",
+    "WORKBUDDY.md"
+  ],
+  "atomicRobotics_files": [
+    "atomicRobotics/.gitattributes",
+    "atomicRobotics/.gitignore",
+    "atomicRobotics/BACKENDS.md",
+    "atomicRobotics/LEDGER.md",
+    "atomicRobotics/protocol.json",
+    "atomicRobotics/PROTOCOL.md",
+    "atomicRobotics/README.md",
+    "atomicRobotics/requirements.txt",
+    "atomicRobotics/SHA256SUMS.txt",
+    "atomicRobotics/.github/pull_request_template.md",
+    "atomicRobotics/atomlab/adapters.py",
+    "atomicRobotics/atomlab/blind.py",
+    "atomicRobotics/atomlab/boundary.py",
+    "atomicRobotics/atomlab/checks.py",
+    "atomicRobotics/atomlab/design.py",
+    "atomicRobotics/atomlab/inference.py",
+    "atomicRobotics/atomlab/io.py",
+    "atomicRobotics/atomlab/laws.py",
+    "atomicRobotics/atomlab/material.py",
+    "atomicRobotics/atomlab/observer.py",
+    "atomicRobotics/atomlab/probes.py",
+    "atomicRobotics/atomlab/scales.py",
+    "atomicRobotics/atomlab/search.py",
+    "atomicRobotics/atomlab/substrates.py",
+    "atomicRobotics/atomlab/__init__.py",
+    "atomicRobotics/atomlab/__main__.py",
+    "atomicRobotics/protocol/Atomic_Robot_Mechanism_Discovery.tex",
+    "atomicRobotics/research/WORKBUDDY.md",
+    "atomicRobotics/scripts/review.py",
+    "atomicRobotics/tests/test_contracts.py",
+    "atomicRobotics/tests/test_pair_physics.py",
+    "atomicRobotics/tests/test_v2.py",
+    "atomicRobotics/runs/T003/a002/errata.md",
+    "atomicRobotics/runs/T003/a002/handoff.md",
+    "atomicRobotics/runs/T003/a002/pre_registration.md",
+    "atomicRobotics/runs/T003/a002/data/accounting_N12640.csv",
+    "atomicRobotics/runs/T003/a002/data/accounting_N12800.csv",
+    "atomicRobotics/runs/T003/a002/data/accounting_N12960.csv",
+    "atomicRobotics/runs/T003/a002/data/accounting_N25600.csv",
+    "atomicRobotics/runs/T003/a002/data/accounting_N6400.csv",
+    "atomicRobotics/runs/T003/a002/data/derived_accounting_splits.csv",
+    "atomicRobotics/runs/T003/a002/data/derived_tables.md",
+    "atomicRobotics/runs/T003/a002/data/energy_accounting_groups.csv",
+    "atomicRobotics/runs/T003/a002/data/long_A_N12640.csv",
+    "atomicRobotics/runs/T003/a002/data/long_A_N12800.csv",
+    "atomicRobotics/runs/T003/a002/data/long_A_N12960.csv",
+    "atomicRobotics/runs/T003/a002/data/long_A_N25600.csv",
+    "atomicRobotics/runs/T003/a002/data/long_A_N6400.csv",
+    "atomicRobotics/runs/T003/a002/data/long_window_metrics.csv",
+    "atomicRobotics/runs/T003/a002/data/repro_A_k.csv",
+    "atomicRobotics/runs/T003/a002/data/repro_A_k2.csv",
+    "atomicRobotics/runs/T003/a002/data/repro_A_k4.csv",
+    "atomicRobotics/runs/T003/a002/data/stage1_k2_first7.csv",
+    "atomicRobotics/runs/T003/a002/data/stage1_reproduction_fields.csv",
+    "atomicRobotics/runs/T003/a002/data/turning_all.csv",
+    "atomicRobotics/runs/T003/a002/data/turning_pivot.csv",
+    "atomicRobotics/runs/T003/a002/data/turning_sequence_summary.csv",
+    "atomicRobotics/runs/T003/a002/logs/energy_identity_derivation.md",
+    "atomicRobotics/runs/T003/a002/params/t003_params.json",
+    "atomicRobotics/runs/T003/a002/src/build_handoff.py",
+    "atomicRobotics/runs/T003/a002/src/common.py",
+    "atomicRobotics/runs/T003/a002/src/energy_accounting.py",
+    "atomicRobotics/runs/T003/a002/src/long_window.py",
+    "atomicRobotics/runs/T003/a002/src/reproduce_stage1.py",
+    "atomicRobotics/runs/T003/a002/src/summarize_t003.py",
+    "atomicRobotics/runs/T003/a002/src/turning.py",
+    "atomicRobotics/runs/T003/a002/src/verify_inputs.py",
+    "atomicRobotics/runs/T003/a001/src/summarize_t003.py",
+    "atomicRobotics/runs/T002/a002/stage1_scalar_compare.csv",
+    "atomicRobotics/runs/T002/a003/errata.md",
+    "atomicRobotics/runs/T002/a003/handoff.md",
+    "atomicRobotics/runs/T002/a003/pre_registration.md",
+    "atomicRobotics/runs/T002/a003/data/derived_handoff_tables.md",
+    "atomicRobotics/runs/T002/a003/data/release_A_k.csv",
+    "atomicRobotics/runs/T002/a003/data/release_A_k2.csv",
+    "atomicRobotics/runs/T002/a003/data/release_A_k4.csv",
+    "atomicRobotics/runs/T002/a003/data/release_B_k.csv",
+    "atomicRobotics/runs/T002/a003/data/release_B_k2.csv",
+    "atomicRobotics/runs/T002/a003/data/release_B_k4.csv",
+    "atomicRobotics/runs/T002/a003/data/release_C_k.csv",
+    "atomicRobotics/runs/T002/a003/data/release_C_k2.csv",
+    "atomicRobotics/runs/T002/a003/data/release_C_k4.csv",
+    "atomicRobotics/runs/T002/a003/data/release_metrics.csv",
+    "atomicRobotics/runs/T002/a003/data/stage1_boundary_author.csv",
+    "atomicRobotics/runs/T002/a003/data/stage1_cases_raw.csv",
+    "atomicRobotics/runs/T002/a003/data/stage1_fd_compare.csv",
+    "atomicRobotics/runs/T002/a003/data/stage1_norm_checks.csv",
+    "atomicRobotics/runs/T002/a003/data/stage1_scalar_compare.csv",
+    "atomicRobotics/runs/T002/a003/params/t002_params.json",
+    "atomicRobotics/runs/T002/a003/src/stage1_compare.py",
+    "atomicRobotics/runs/T002/a003/src/stage2_release.py",
+    "atomicRobotics/runs/T002/a003/src/summarize_t002.py",
+    "atomicRobotics/runs/T002/a002/src/stage1_compare.py",
+    "atomicRobotics/runs/T002/a001/src/stage1_compare.py",
+    "atomicRobotics/runs/T002/a001/src/verify_t001_evidence.py",
+    "atomicRobotics/runs/T001/a001/handoff.md",
+    "atomicRobotics/runs/T001/a001/pre_registration.md",
+    "atomicRobotics/runs/T001/a001/data/analytic_cases.csv",
+    "atomicRobotics/runs/T001/a001/data/boundary_limits.csv",
+    "atomicRobotics/runs/T001/a001/data/boundary_samples.csv",
+    "atomicRobotics/runs/T001/a001/data/derived_boundary_summary.csv",
+    "atomicRobotics/runs/T001/a001/data/derived_case_summary.csv",
+    "atomicRobotics/runs/T001/a001/data/fd_case_errors.csv",
+    "atomicRobotics/runs/T001/a001/data/fd_raw_evaluations.csv",
+    "atomicRobotics/runs/T001/a001/data/third_law.csv",
+    "atomicRobotics/runs/T001/a001/params/t001_params.json",
+    "atomicRobotics/runs/T001/a001/src/independent_pair.py",
+    "atomicRobotics/runs/T001/a001/src/run_t001.py",
+    "atomicRobotics/runs/T001/a001/src/summarize_t001.py",
+    "atomicRobotics/research/tasks/T001.md",
+    "atomicRobotics/research/tasks/T002.md",
+    "atomicRobotics/research/tasks/T003.md",
+    "atomicRobotics/.github/workflows/review.yml"
+  ],
+  "kit_files": [
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/BACKENDS.md",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/protocol.json",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/README.md",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/requirements.txt",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/adapters.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/blind.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/boundary.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/checks.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/design.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/inference.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/io.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/laws.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/material.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/observer.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/probes.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/scales.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/search.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/substrates.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/__init__.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/atomlab/__main__.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/protocol/Atomic_Robot_Mechanism_Discovery.tex",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/tests/test_contracts.py",
+    "Atomic_Robot_Execution_Kit/Atomic_Robot_Execution_Kit/tests/test_v2.py"
+  ],
+  "runs_T004_T011_selected": [
+    {
+      "path": "runs/T004/a001/handoff.md",
+      "size": 11472
+    },
+    {
+      "path": "runs/T004/a001/pre_registration.md",
+      "size": 8968
+    },
+    {
+      "path": "runs/T004/a001/SHA256SUMS.txt",
+      "size": 5302
+    },
+    {
+      "path": "runs/T004/a002/SHA256SUMS.txt",
+      "size": 539
+    },
+    {
+      "path": "runs/T005/a001/pre_registration.md",
+      "size": 20684
+    },
+    {
+      "path": "runs/T005/a001/SHA256SUMS.txt",
+      "size": 2565
+    },
+    {
+      "path": "runs/T005/a002/pre_registration.md",
+      "size": 20684
+    },
+    {
+      "path": "runs/T005/a002/SHA256SUMS.txt",
+      "size": 2485
+    },
+    {
+      "path": "runs/T005/a003/handoff.md",
+      "size": 14781
+    },
+    {
+      "path": "runs/T005/a003/pre_registration.md",
+      "size": 20684
+    },
+    {
+      "path": "runs/T005/a003/SHA256SUMS.txt",
+      "size": 6401
+    },
+    {
+      "path": "runs/T005/review_gpt_a001/pre_registration.md",
+      "size": 20684
+    },
+    {
+      "path": "runs/T006/a001/pre_registration.md",
+      "size": 48582
+    },
+    {
+      "path": "runs/T006/a002/pre_registration.md",
+      "size": 48582
+    },
+    {
+      "path": "runs/T006/a003/pre_registration.md",
+      "size": 48582
+    },
+    {
+      "path": "runs/T006/a004/pre_registration.md",
+      "size": 48582
+    },
+    {
+      "path": "runs/T006/a005/handoff.md",
+      "size": 27787
+    },
+    {
+      "path": "runs/T006/a005/pre_registration.md",
+      "size": 48582
+    },
+    {
+      "path": "runs/T006/a005/SHA256SUMS.txt",
+      "size": 22095
+    },
+    {
+      "path": "runs/T006/review_gpt_a001/pre_registration.md",
+      "size": 48582
+    },
+    {
+      "path": "runs/T007/a001/pre_registration.md",
+      "size": 19174
+    },
+    {
+      "path": "runs/T007/a001/SHA256SUMS.txt",
+      "size": 2414
+    },
+    {
+      "path": "runs/T007/a002/pre_registration.md",
+      "size": 3468
+    },
+    {
+      "path": "runs/T007/a002/SHA256SUMS.txt",
+      "size": 1458
+    },
+    {
+      "path": "runs/T007/a003/pre_registration.md",
+      "size": 27986
+    },
+    {
+      "path": "runs/T007/a003/SHA256SUMS.txt",
+      "size": 2838
+    },
+    {
+      "path": "runs/T007/a004/pre_registration.md",
+      "size": 30808
+    },
+    {
+      "path": "runs/T007/a004/SHA256SUMS.txt",
+      "size": 37497
+    },
+    {
+      "path": "runs/T007/a005/pre_registration.md",
+      "size": 9156
+    },
+    {
+      "path": "runs/T007/a005/SHA256SUMS.txt",
+      "size": 2736
+    },
+    {
+      "path": "runs/T007/a006/handoff.md",
+      "size": 58945
+    },
+    {
+      "path": "runs/T007/a006/SHA256SUMS.txt",
+      "size": 2477
+    },
+    {
+      "path": "runs/T007/review_gpt_01/a001/pre_registration.md",
+      "size": 19174
+    },
+    {
+      "path": "runs/T007/review_gpt_01/a002/pre_registration.md",
+      "size": 3468
+    },
+    {
+      "path": "runs/T007/review_gpt_01/a004/pre_registration.md",
+      "size": 30808
+    },
+    {
+      "path": "runs/T007/review_gpt_01/a005/pre_registration.md",
+      "size": 9156
+    },
+    {
+      "path": "runs/T007/review_gpt_01/SHA256SUMS.txt",
+      "size": 45759
+    },
+    {
+      "path": "runs/T008/a001/SHA256SUMS.txt",
+      "size": 158
+    },
+    {
+      "path": "runs/T008/a001/summary.md",
+      "size": 883
+    },
+    {
+      "path": "runs/T008/a002/code_snapshot/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a002/pre_registration.md",
+      "size": 5257
+    },
+    {
+      "path": "runs/T008/a002/SHA256SUMS.txt",
+      "size": 1968
+    },
+    {
+      "path": "runs/T008/a002/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a002/summary.md",
+      "size": 4309
+    },
+    {
+      "path": "runs/T008/a003/code_snapshot/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a003/pre_registration.md",
+      "size": 5938
+    },
+    {
+      "path": "runs/T008/a003/SHA256SUMS.txt",
+      "size": 2241
+    },
+    {
+      "path": "runs/T008/a003/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a003/summary.md",
+      "size": 5276
+    },
+    {
+      "path": "runs/T008/a004/code_snapshot/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/a004/code_snapshot/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a004/pre_registration.md",
+      "size": 5222
+    },
+    {
+      "path": "runs/T008/a004/SHA256SUMS.txt",
+      "size": 2766
+    },
+    {
+      "path": "runs/T008/a004/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/a004/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a004/summary.md",
+      "size": 3633
+    },
+    {
+      "path": "runs/T008/a005/code_snapshot/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/a005/code_snapshot/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a005/pre_registration.md",
+      "size": 6929
+    },
+    {
+      "path": "runs/T008/a005/SHA256SUMS.txt",
+      "size": 40979
+    },
+    {
+      "path": "runs/T008/a005/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/a005/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a005/summary.md",
+      "size": 7657
+    },
+    {
+      "path": "runs/T008/a006/code_snapshot/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/a006/code_snapshot/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a006/pre_registration.md",
+      "size": 3311
+    },
+    {
+      "path": "runs/T008/a006/SHA256SUMS.txt",
+      "size": 2060
+    },
+    {
+      "path": "runs/T008/a006/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/a006/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a006/summary.md",
+      "size": 1433
+    },
+    {
+      "path": "runs/T008/a007/code_snapshot/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/a007/code_snapshot/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a007/pre_registration.md",
+      "size": 3473
+    },
+    {
+      "path": "runs/T008/a007/SHA256SUMS.txt",
+      "size": 1972
+    },
+    {
+      "path": "runs/T008/a007/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/a007/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a007/summary.md",
+      "size": 1025
+    },
+    {
+      "path": "runs/T008/a008/code_snapshot/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/a008/code_snapshot/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a008/pre_registration.md",
+      "size": 3515
+    },
+    {
+      "path": "runs/T008/a008/SHA256SUMS.txt",
+      "size": 4220
+    },
+    {
+      "path": "runs/T008/a008/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/a008/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/a008/summary.md",
+      "size": 6310
+    },
+    {
+      "path": "runs/T008/a009/handoff.md",
+      "size": 24917
+    },
+    {
+      "path": "runs/T008/a009/manifest_index.md",
+      "size": 3321
+    },
+    {
+      "path": "runs/T008/a009/SHA256SUMS.txt",
+      "size": 161
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a005/code_snapshot/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a005/code_snapshot/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a005/pre_registration.md",
+      "size": 6929
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a005/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a005/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a005/summary.md",
+      "size": 7657
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a008/code_snapshot/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a008/code_snapshot/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a008/pre_registration.md",
+      "size": 3515
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a008/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a008/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T008/review_gpt_01/a008/summary.md",
+      "size": 6310
+    },
+    {
+      "path": "runs/T008/review_gpt_01/SHA256SUMS.txt",
+      "size": 8434
+    },
+    {
+      "path": "runs/T009/a001/SHA256SUMS.txt",
+      "size": 175
+    },
+    {
+      "path": "runs/T009/a001/summary.md",
+      "size": 705
+    },
+    {
+      "path": "runs/T009/a002/code_snapshot/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a002/code_snapshot/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a002/pre_registration.md",
+      "size": 6136
+    },
+    {
+      "path": "runs/T009/a002/SHA256SUMS.txt",
+      "size": 6994
+    },
+    {
+      "path": "runs/T009/a002/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a002/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a002/summary.md",
+      "size": 4203
+    },
+    {
+      "path": "runs/T009/a003/code_snapshot/pre_registration.md",
+      "size": 5366
+    },
+    {
+      "path": "runs/T009/a003/pre_registration.md",
+      "size": 5366
+    },
+    {
+      "path": "runs/T009/a003/SHA256SUMS.txt",
+      "size": 3908
+    },
+    {
+      "path": "runs/T009/a003/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a003/summary.md",
+      "size": 8302
+    },
+    {
+      "path": "runs/T009/a004/code_snapshot/pre_registration.md",
+      "size": 4918
+    },
+    {
+      "path": "runs/T009/a004/pre_registration.md",
+      "size": 4918
+    },
+    {
+      "path": "runs/T009/a004/SHA256SUMS.txt",
+      "size": 35735
+    },
+    {
+      "path": "runs/T009/a004/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a004/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a004/summary.md",
+      "size": 7098
+    },
+    {
+      "path": "runs/T009/a005/code_snapshot/pre_registration.md",
+      "size": 1684
+    },
+    {
+      "path": "runs/T009/a005/pre_registration.md",
+      "size": 1684
+    },
+    {
+      "path": "runs/T009/a005/SHA256SUMS.txt",
+      "size": 7557
+    },
+    {
+      "path": "runs/T009/a005/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a005/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a005/summary.md",
+      "size": 1567
+    },
+    {
+      "path": "runs/T009/a006/code_snapshot/pre_registration.md",
+      "size": 831
+    },
+    {
+      "path": "runs/T009/a006/pre_registration.md",
+      "size": 831
+    },
+    {
+      "path": "runs/T009/a006/SHA256SUMS.txt",
+      "size": 7297
+    },
+    {
+      "path": "runs/T009/a006/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a006/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a006/summary.md",
+      "size": 905
+    },
+    {
+      "path": "runs/T009/a007/code_snapshot/pre_registration.md",
+      "size": 475
+    },
+    {
+      "path": "runs/T009/a007/pre_registration.md",
+      "size": 475
+    },
+    {
+      "path": "runs/T009/a007/SHA256SUMS.txt",
+      "size": 7613
+    },
+    {
+      "path": "runs/T009/a007/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a007/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a007/summary.md",
+      "size": 2237
+    },
+    {
+      "path": "runs/T009/a008/code_snapshot/pre_registration.md",
+      "size": 2808
+    },
+    {
+      "path": "runs/T009/a008/pre_registration.md",
+      "size": 2808
+    },
+    {
+      "path": "runs/T009/a008/SHA256SUMS.txt",
+      "size": 2007
+    },
+    {
+      "path": "runs/T009/a008/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a008/summary.md",
+      "size": 2706
+    },
+    {
+      "path": "runs/T009/a009/code_snapshot/pre_registration.md",
+      "size": 6287
+    },
+    {
+      "path": "runs/T009/a009/code_snapshot/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a009/code_snapshot/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a009/pre_registration.md",
+      "size": 6287
+    },
+    {
+      "path": "runs/T009/a009/SHA256SUMS.txt",
+      "size": 1726
+    },
+    {
+      "path": "runs/T009/a009/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a009/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a010/code_snapshot/pre_registration.md",
+      "size": 6691
+    },
+    {
+      "path": "runs/T009/a010/code_snapshot/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a010/code_snapshot/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a010/pre_registration.md",
+      "size": 6691
+    },
+    {
+      "path": "runs/T009/a010/SHA256SUMS.txt",
+      "size": 6758
+    },
+    {
+      "path": "runs/T009/a010/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a010/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a010/summary.md",
+      "size": 1449
+    },
+    {
+      "path": "runs/T009/a011/code_snapshot/pre_registration.md",
+      "size": 2242
+    },
+    {
+      "path": "runs/T009/a011/pre_registration.md",
+      "size": 2242
+    },
+    {
+      "path": "runs/T009/a011/SHA256SUMS.txt",
+      "size": 2437
+    },
+    {
+      "path": "runs/T009/a011/summary.md",
+      "size": 4632
+    },
+    {
+      "path": "runs/T009/a012/code_snapshot/pre_registration.md",
+      "size": 4694
+    },
+    {
+      "path": "runs/T009/a012/code_snapshot/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a012/code_snapshot/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a012/pre_registration.md",
+      "size": 4694
+    },
+    {
+      "path": "runs/T009/a012/SHA256SUMS.txt",
+      "size": 11716
+    },
+    {
+      "path": "runs/T009/a012/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/a012/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/a012/summary.md",
+      "size": 1698
+    },
+    {
+      "path": "runs/T009/a013/code_snapshot/pre_registration.md",
+      "size": 1864
+    },
+    {
+      "path": "runs/T009/a013/pre_registration.md",
+      "size": 1864
+    },
+    {
+      "path": "runs/T009/a013/SHA256SUMS.txt",
+      "size": 2547
+    },
+    {
+      "path": "runs/T009/a013/summary.md",
+      "size": 4733
+    },
+    {
+      "path": "runs/T009/a014/handoff.md",
+      "size": 9208
+    },
+    {
+      "path": "runs/T009/a014/manifest_index.md",
+      "size": 2340
+    },
+    {
+      "path": "runs/T009/a014/SHA256SUMS.txt",
+      "size": 238
+    },
+    {
+      "path": "runs/T009/a014/summary.md",
+      "size": 3360
+    },
+    {
+      "path": "runs/T009/review_gpt_01/a002/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/review_gpt_01/a002/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/review_gpt_01/a010/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T009/review_gpt_01/a010/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T009/review_gpt_01/SHA256SUMS.txt",
+      "size": 6283
+    },
+    {
+      "path": "runs/T010/a001/code_snapshot/pre_registration.md",
+      "size": 5016
+    },
+    {
+      "path": "runs/T010/a001/pre_registration.md",
+      "size": 5016
+    },
+    {
+      "path": "runs/T010/a001/SHA256SUMS.txt",
+      "size": 1465
+    },
+    {
+      "path": "runs/T010/a002/code_snapshot/pre_registration.md",
+      "size": 5437
+    },
+    {
+      "path": "runs/T010/a002/pre_registration.md",
+      "size": 5437
+    },
+    {
+      "path": "runs/T010/a002/SHA256SUMS.txt",
+      "size": 2993
+    },
+    {
+      "path": "runs/T010/a003/code_snapshot/pre_registration.md",
+      "size": 5808
+    },
+    {
+      "path": "runs/T010/a003/pre_registration.md",
+      "size": 5808
+    },
+    {
+      "path": "runs/T010/a003/SHA256SUMS.txt",
+      "size": 3159
+    },
+    {
+      "path": "runs/T010/a003/summary.md",
+      "size": 2376
+    },
+    {
+      "path": "runs/T010/a004/code_snapshot/pre_registration.md",
+      "size": 3075
+    },
+    {
+      "path": "runs/T010/a004/pre_registration.md",
+      "size": 3075
+    },
+    {
+      "path": "runs/T010/a004/SHA256SUMS.txt",
+      "size": 2136
+    },
+    {
+      "path": "runs/T010/a004/summary.md",
+      "size": 3502
+    },
+    {
+      "path": "runs/T010/a005/code_snapshot/pre_registration.md",
+      "size": 2442
+    },
+    {
+      "path": "runs/T010/a005/code_snapshot/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a005/pre_registration.md",
+      "size": 2442
+    },
+    {
+      "path": "runs/T010/a005/SHA256SUMS.txt",
+      "size": 8019
+    },
+    {
+      "path": "runs/T010/a005/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a005/summary.md",
+      "size": 3447
+    },
+    {
+      "path": "runs/T010/a006/code_snapshot/pre_registration.md",
+      "size": 4783
+    },
+    {
+      "path": "runs/T010/a006/pre_registration.md",
+      "size": 4783
+    },
+    {
+      "path": "runs/T010/a006/SHA256SUMS.txt",
+      "size": 3056
+    },
+    {
+      "path": "runs/T010/a006/summary.md",
+      "size": 8062
+    },
+    {
+      "path": "runs/T010/a007/code_snapshot/pre_registration.md",
+      "size": 906
+    },
+    {
+      "path": "runs/T010/a007/pre_registration.md",
+      "size": 906
+    },
+    {
+      "path": "runs/T010/a007/SHA256SUMS.txt",
+      "size": 996
+    },
+    {
+      "path": "runs/T010/a007/summary.md",
+      "size": 1059
+    },
+    {
+      "path": "runs/T010/a008/code_snapshot/pre_registration.md",
+      "size": 1206
+    },
+    {
+      "path": "runs/T010/a008/pre_registration.md",
+      "size": 1206
+    },
+    {
+      "path": "runs/T010/a008/SHA256SUMS.txt",
+      "size": 996
+    },
+    {
+      "path": "runs/T010/a008/summary.md",
+      "size": 1929
+    },
+    {
+      "path": "runs/T010/a009/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a009/code_snapshot/pre_registration.md",
+      "size": 10403
+    },
+    {
+      "path": "runs/T010/a009/code_snapshot/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a009/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a009/code_snapshot/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a009/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a009/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a009/pre_registration.md",
+      "size": 10403
+    },
+    {
+      "path": "runs/T010/a009/SHA256SUMS.txt",
+      "size": 4664
+    },
+    {
+      "path": "runs/T010/a009/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a009/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a009/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a009/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a009/summary.md",
+      "size": 4323
+    },
+    {
+      "path": "runs/T010/a010/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a010/code_snapshot/pre_registration.md",
+      "size": 11601
+    },
+    {
+      "path": "runs/T010/a010/code_snapshot/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a010/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a010/code_snapshot/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a010/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a010/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a010/pre_registration.md",
+      "size": 11601
+    },
+    {
+      "path": "runs/T010/a010/SHA256SUMS.txt",
+      "size": 4664
+    },
+    {
+      "path": "runs/T010/a010/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a010/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a010/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a010/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a010/summary.md",
+      "size": 2308
+    },
+    {
+      "path": "runs/T010/a011/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a011/code_snapshot/pre_registration.md",
+      "size": 2324
+    },
+    {
+      "path": "runs/T010/a011/code_snapshot/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a011/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a011/code_snapshot/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a011/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a011/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a011/pre_registration.md",
+      "size": 2324
+    },
+    {
+      "path": "runs/T010/a011/SHA256SUMS.txt",
+      "size": 31601
+    },
+    {
+      "path": "runs/T010/a011/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a011/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a011/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a011/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a011/summary.md",
+      "size": 2778
+    },
+    {
+      "path": "runs/T010/a012/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a012/code_snapshot/pre_registration.md",
+      "size": 3688
+    },
+    {
+      "path": "runs/T010/a012/code_snapshot/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a012/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a012/code_snapshot/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a012/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a012/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a012/pre_registration.md",
+      "size": 3688
+    },
+    {
+      "path": "runs/T010/a012/SHA256SUMS.txt",
+      "size": 2798
+    },
+    {
+      "path": "runs/T010/a012/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a012/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a012/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a012/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a012/summary.md",
+      "size": 1413
+    },
+    {
+      "path": "runs/T010/a013/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a013/code_snapshot/pre_registration.md",
+      "size": 4250
+    },
+    {
+      "path": "runs/T010/a013/code_snapshot/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a013/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a013/code_snapshot/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a013/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a013/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a013/pre_registration.md",
+      "size": 4250
+    },
+    {
+      "path": "runs/T010/a013/SHA256SUMS.txt",
+      "size": 3755
+    },
+    {
+      "path": "runs/T010/a013/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a013/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a013/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a013/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a013/summary.md",
+      "size": 4262
+    },
+    {
+      "path": "runs/T010/a014/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a014/code_snapshot/pre_registration.md",
+      "size": 4309
+    },
+    {
+      "path": "runs/T010/a014/code_snapshot/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a014/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a014/code_snapshot/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a014/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a014/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/a014/pre_registration.md",
+      "size": 4309
+    },
+    {
+      "path": "runs/T010/a014/SHA256SUMS.txt",
+      "size": 32664
+    },
+    {
+      "path": "runs/T010/a014/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/a014/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/a014/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/a014/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T010/a014/summary.md",
+      "size": 4978
+    },
+    {
+      "path": "runs/T010/a015/handoff.md",
+      "size": 26302
+    },
+    {
+      "path": "runs/T010/a015/manifest_index.md",
+      "size": 3165
+    },
+    {
+      "path": "runs/T010/a015/SHA256SUMS.txt",
+      "size": 283
+    },
+    {
+      "path": "runs/T010/a015/summary.md",
+      "size": 7860
+    },
+    {
+      "path": "runs/T010/review_gpt_01/SHA256SUMS.txt",
+      "size": 311
+    },
+    {
+      "path": "runs/T010/review_gpt_02/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T010/review_gpt_02/SHA256SUMS.txt",
+      "size": 7486
+    },
+    {
+      "path": "runs/T010/review_gpt_02/src/engine3_c.py",
+      "size": 54875
+    },
+    {
+      "path": "runs/T010/review_gpt_02/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T010/review_gpt_02/src/physics3.py",
+      "size": 29789
+    },
+    {
+      "path": "runs/T010/review_gpt_02/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a001/code_snapshot/pre_registration.md",
+      "size": 4624
+    },
+    {
+      "path": "runs/T011/a001/pre_registration.md",
+      "size": 4624
+    },
+    {
+      "path": "runs/T011/a001/SHA256SUMS.txt",
+      "size": 1456
+    },
+    {
+      "path": "runs/T011/a002/code_snapshot/pre_registration.md",
+      "size": 5122
+    },
+    {
+      "path": "runs/T011/a002/pre_registration.md",
+      "size": 5122
+    },
+    {
+      "path": "runs/T011/a002/SHA256SUMS.txt",
+      "size": 2074
+    },
+    {
+      "path": "runs/T011/a002/summary.md",
+      "size": 4098
+    },
+    {
+      "path": "runs/T011/a003/code_snapshot/pre_registration.md",
+      "size": 7115
+    },
+    {
+      "path": "runs/T011/a003/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a003/pre_registration.md",
+      "size": 7115
+    },
+    {
+      "path": "runs/T011/a003/SHA256SUMS.txt",
+      "size": 9219
+    },
+    {
+      "path": "runs/T011/a003/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a003/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a003/summary.md",
+      "size": 1398
+    },
+    {
+      "path": "runs/T011/a004/code_snapshot/pre_registration.md",
+      "size": 1763
+    },
+    {
+      "path": "runs/T011/a004/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a004/pre_registration.md",
+      "size": 1763
+    },
+    {
+      "path": "runs/T011/a004/SHA256SUMS.txt",
+      "size": 9372
+    },
+    {
+      "path": "runs/T011/a004/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a004/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a004/summary.md",
+      "size": 7104
+    },
+    {
+      "path": "runs/T011/a005/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a005/code_snapshot/pre_registration.md",
+      "size": 9642
+    },
+    {
+      "path": "runs/T011/a005/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a005/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a005/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a005/pre_registration.md",
+      "size": 9642
+    },
+    {
+      "path": "runs/T011/a005/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a005/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a006/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a006/code_snapshot/pre_registration.md",
+      "size": 16233
+    },
+    {
+      "path": "runs/T011/a006/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a006/code_snapshot/src/engineN_ext.py",
+      "size": 56515
+    },
+    {
+      "path": "runs/T011/a006/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a006/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a006/pre_registration.md",
+      "size": 16233
+    },
+    {
+      "path": "runs/T011/a006/SHA256SUMS.txt",
+      "size": 14452
+    },
+    {
+      "path": "runs/T011/a006/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a006/src/engineN_ext.py",
+      "size": 56515
+    },
+    {
+      "path": "runs/T011/a006/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a006/summary.md",
+      "size": 7778
+    },
+    {
+      "path": "runs/T011/a007/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a007/code_snapshot/pre_registration.md",
+      "size": 20154
+    },
+    {
+      "path": "runs/T011/a007/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a007/code_snapshot/src/engineN_ext.py",
+      "size": 56515
+    },
+    {
+      "path": "runs/T011/a007/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a007/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a007/pre_registration.md",
+      "size": 20154
+    },
+    {
+      "path": "runs/T011/a007/SHA256SUMS.txt",
+      "size": 3165
+    },
+    {
+      "path": "runs/T011/a007/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a007/src/engineN_ext.py",
+      "size": 56515
+    },
+    {
+      "path": "runs/T011/a007/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a007/summary.md",
+      "size": 2520
+    },
+    {
+      "path": "runs/T011/a008/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a008/code_snapshot/pre_registration.md",
+      "size": 21008
+    },
+    {
+      "path": "runs/T011/a008/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a008/code_snapshot/src/engineN_ext.py",
+      "size": 56515
+    },
+    {
+      "path": "runs/T011/a008/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a008/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a008/pre_registration.md",
+      "size": 21008
+    },
+    {
+      "path": "runs/T011/a008/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a008/src/engineN_ext.py",
+      "size": 56515
+    },
+    {
+      "path": "runs/T011/a008/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a009/code_snapshot/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a009/code_snapshot/pre_registration.md",
+      "size": 26879
+    },
+    {
+      "path": "runs/T011/a009/code_snapshot/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a009/code_snapshot/src/engineN_ext.py",
+      "size": 56515
+    },
+    {
+      "path": "runs/T011/a009/code_snapshot/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a009/params/params4p.json",
+      "size": 38063
+    },
+    {
+      "path": "runs/T011/a009/pre_registration.md",
+      "size": 26879
+    },
+    {
+      "path": "runs/T011/a009/src/engineN.py",
+      "size": 54901
+    },
+    {
+      "path": "runs/T011/a009/src/engineN_ext.py",
+      "size": 56515
+    },
+    {
+      "path": "runs/T011/a009/src/physicsN.py",
+      "size": 31086
+    },
+    {
+      "path": "runs/T011/a010/src/physicsN.py",
+      "size": 31086
+    }
+  ],
+  "current_python": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "current_python_exe": "C:\\Users\\MY PC\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "current_python_packages": [
+    [
+      "pip",
+      "26.1.2"
+    ]
+  ]
+}

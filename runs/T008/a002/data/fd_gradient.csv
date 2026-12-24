@@ -1,0 +1,3 @@
+state,min_boundary_margin,max_force_fd_err,max_zgrad_fd_err,rel_force,rel_zgrad,pass_
+multi_contact_3d,0.0639804829691707,np.float64(2.3741308918800996e-10),np.float64(2.4700684206346857e-13),np.float64(2.6728223609092737e-10),np.float64(7.717776148664674e-11),True
+cohesive_3pair,0.05037741974981347,np.float64(4.318524704505222e-12),np.float64(9.095134855755665e-16),np.float64(8.476705258846636e-10),np.float64(4.7252391688249026e-11),True

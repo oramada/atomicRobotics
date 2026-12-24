@@ -1,0 +1,33 @@
+req_id,requirement,mandatory_scope,meaning,SelfDev,LAMMPS,Chrono,MuJoCo,IsaacSim,PhysX,SOFA,Taichi,Warp,Genesis,YADE,HOOMD,Quadrants,JAX-MD,Newton,hoomd-rs,SICONOS,LIGGGHTS,MercuryDPM
+R01,No preset macro robot shape,C (P),Input positions decoded freely; no body/morphology grammar constraint needed from engine.,A,A,A,A,E,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+R02,Arbitrary 3D material point arrangements,A/B/C (P),Arbitrary 3D coordinates with d>=1.4h at launch; spheres and non-spherical walls/instruments.,A,A,A,A,E,A,A,A,A,B,A,A,A,A,B,B,B,A,B
+R03,Local material property differences,A/B/C (P),"Per-point b_i, chi_i, eta_i, kappa_i constant in rollout plus per-point gamma_i multipliers.",B,B,B,B,E,B,B,A,A,B,B,A,A,A,B,B,B,U,U
+R04,Custom interparticle potential and forces,A/B/C (P),"Exact U_ij = K h^3 A(q) - Gamma h^2 b_i b_j B(q), no substitution by Hertz/LJ/Morse.",A,B,B,B,E,C,B,C,C,D,C,B,C,B,D,B,C,U,U
+R05,Short-range attraction and repulsion,A/B/C (P),"Repulsive q<1, cohesive quartic tail 1<q<1.2, C1 force continuity at q=1 and q=1.2.",A,B,C,B,E,C,B,C,C,D,C,B,C,B,D,B,C,U,U
+R06,Dynamically varying interaction radius,A/B/C (P),r_i = h exp(0.12 z_i) coupled to z_i state (anisotropic r_i(n) for Law Q).,A,B,C,B,E,C,B,C,C,C,B,A,C,B,C,B,C,U,U
+R07,"Fixed inertial core, variable range",A/B/C (P),Fixed m = rho v_h and I = 0.4 m h^2 while shell radius varies +-12.75%.,A,B,B,A,E,B,A,C,C,C,B,A,C,C,B,B,B,U,U
+R08,Internal material state evolution (Law D z),A/B/C (P),"Projected flow v_h eta z_dot + d_z U + N_[-1,1](z) = p_i, wall d_z U included.",B,B,C,B,E,C,C,C,C,D,C,B,C,B,D,C,C,U,U
+R09,Unified scalar broadcast drive,A/B/C (P),"Single scalar u(t), |u|<=1, |u_dot|<=8, p_i = v_h chi_i gamma_i u.",A,B,B,A,E,B,B,A,A,B,A,B,A,A,B,B,B,B,U
+R10,No permanent connections,A/B/C (P),No joints/welds/permanent bonds or pair-age physics between material points.,A,A,A,A,E,A,A,A,A,B,A,A,A,A,B,A,A,A,B
+R11,Dynamic contact form/break/re-form,A/B/C (P),Pair interactions purely distance/radius-based each step; arbitrary topology rearrangement.,A,A,A,B,E,B,B,A,A,C,C,B,A,A,C,B,B,U,B
+R12,Normal damping (hard q<1 switch),A/B/C (P),"c_n[-w_n]_+(-n) for q<1 ONLY, zero for q>=1; c_n=0.125; discontinuity at q=1 preserved.",A,B,B,B,E,C,B,C,C,D,C,B,C,C,D,B,D,U,U
+R13,Tangential friction (regularized),A/B/C (P),"mu N_ij w_t/sqrt(|w_t|^2+eps^2) for q<1, N_ij = -K h^3 A'(q)/s_ij, NOT Coulomb stick-slip.",A,B,B,B,E,C,B,C,C,D,C,B,C,C,D,B,E,U,U
+R14,Spin and off-center torques,A/B/C (P),Shared contact point c_ij lever arm on f_d; zero free couple; fixed isotropic I; Law Q director torque extra.,A,B,B,B,E,C,C,C,C,D,B,B,C,C,D,B,B,U,U
+R15,Simultaneous multi-particle contact,A/B/C (P),All pairs act simultaneously in coupled solve; no sequential pairwise impulse override bias.,C,B,B,B,E,C,B,B,B,C,B,B,B,B,C,U,A,U,U
+R16,"Gravity, ground, walls, external objects",A/B/C (P),"mg, floor, corridor/partitions, custom point-surface q=d_center/r_i with zero affinity and wall d_z U.",C,B,B,B,E,B,B,C,C,B,B,B,C,C,B,B,B,U,B
+R17,Moving boundaries and external loads,A/B/C (P),"Sinusoidal compliant pad, rotating handle, probe planes, kicks, reactions & P_fixture work.",D,C,B,B,E,B,B,D,D,B,C,C,D,C,B,C,C,U,U
+R18,Linear and angular momentum accounting,A/B/C (P),Isolated total L and orbital+spin L conserved (rel drift <= 1e-6); external impulses logged.,C,C,C,C,E,C,C,B,B,C,C,C,B,B,C,C,C,U,U
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),"E identity residual <=1e-3, paid ledger P_paid/E_paid/U_bind running max, projection loss, D_c.",C,C,C,C,E,D,C,B,B,D,C,C,B,B,D,C,C,U,U
+R20,Adaptive time step and contact events,M (A/B/C),"Fixed .01 clock, k0=.01/32, k*omega_loc<=.2, k*lambda_loc<=.2, event split, <=16 bisections, 1.4h fault.",B,C,B,C,E,D,B,C,C,D,C,D,C,C,D,C,C,U,U
+R21,Two independent dynamics integrators,M (A/B/C),One coupled implicit midpoint + one independent discrete energy gradient; serialized ICs only; no shared trajectories.,D,C,C,C,E,D,C,C,C,D,C,D,C,C,D,C,D,U,U
+R22,Batch evaluation of variable morphologies,P (B/C),Many varying site counts/positions/fields repeatedly evaluated with fast reset/rebuild.,D,B,C,A,E,C,C,B,B,B,C,C,B,A,B,C,C,C,U
+R23,Connection to external optimizers/controllers,P (B/C),"Python/C API for u(t) per tick, observations, serialized IC/checkpoint-restore, external ML loop.",B,B,C,A,E,C,B,B,B,B,B,B,B,A,A,B,B,U,U
+R24,Parallel computing capability,P (B/C feasibility),"Multi-core CPU and/or GPU parallel across missions and/or within cloud at n_max~17570, s_*=672000.",E,B,C,B,E,C,B,B,E,C,E,E,B,C,E,C,U,C,U
+R25,Reproducibility of results,P (A/B/C),"Fixed seeds, deterministic or bounded-order arithmetic, exact IC serialization, version pinning.",B,B,B,A,U,B,B,B,B,B,B,B,B,B,B,B,B,U,U
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),"Neighbor list covers max dynamic cutoff (D <=2.713h, Q/F up to 4h) + skin, rebuild before motion, zero missed pairs.",C,B,C,B,E,B,B,C,B,C,C,B,C,B,C,B,U,U,U
+R27,"Label, order and reflection invariance",M (numerical),"Point-ID permutation equivariance, randomized summation order neutrality, reflection symmetry.",B,B,B,B,E,B,B,C,C,B,B,B,C,B,B,B,U,U,U
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,"Quenched director vectors dot a_i = omega_i x a_i, anisotropic potential and (I-nn^T) d_n U/d term.",U,C,C,C,E,C,C,C,C,D,C,B,C,C,D,C,C,U,U
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,"On-site (psi-z)^2/2, pair exchange 0.5 h^3 [1-d/4h]_+^4 (psi_i-psi_j)^2, v_h psi_dot = -d_psi U, neighbor cutoff >=4h.",U,C,C,C,E,C,C,C,C,D,C,C,C,C,D,C,C,U,U
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,"True implicit midpoint residual x+ - x- = k v_bar (and v,omega,z midpoint equations), NOT midpoint-kinematics with DG forces.",D,C,C,C,E,D,C,C,C,D,C,D,C,C,D,C,D,U,U
+R21b,[sub of R21] Pure discrete energy gradient solver,M,Discrete gradient U(a+) - U(a-) = overline{grad U}^T (a+ - a-) with matching angular/discrete work and z updates.,B,C,C,C,E,D,C,C,C,D,C,D,C,B,D,C,C,U,U
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,"Internal mu=0.65 vs world coefficient on scenery; world mu~U[.55,.95] in protocol.",U,B,B,B,E,C,B,C,C,C,C,C,C,C,C,U,B,U,U

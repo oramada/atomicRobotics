@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="560" viewBox="0 0 1020 560">
+<rect x="0" y="0" width="1020" height="560" fill="#ffffff"/>
+<text x="510" y="24" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" fill="#111111">Class 1c: Net command effect S1-S0 on same compressed G4 (end 2.2118 um, 0.0264% of natural)</text>
+<line x1="78.00" y1="54" x2="78.00" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="78.00" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">-1.50e-04</text>
+<line x1="78" y1="502.00" x2="996" y2="502.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="506.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">-0.1327</text>
+<line x1="261.60" y1="54" x2="261.60" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="261.60" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">9.10e-04</text>
+<line x1="78" y1="412.40" x2="996" y2="412.40" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="416.40" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.3627</text>
+<line x1="445.20" y1="54" x2="445.20" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="445.20" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.00197</text>
+<line x1="78" y1="322.80" x2="996" y2="322.80" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="326.80" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.8582</text>
+<line x1="628.80" y1="54" x2="628.80" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="628.80" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.00303</text>
+<line x1="78" y1="233.20" x2="996" y2="233.20" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="237.20" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">1.354</text>
+<line x1="812.40" y1="54" x2="812.40" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="812.40" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.00409</text>
+<line x1="78" y1="143.60" x2="996" y2="143.60" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="147.60" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">1.849</text>
+<line x1="996.00" y1="54" x2="996.00" y2="502" stroke="#dddddd" stroke-width="1"/>
+<text x="996.00" y="520" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.00515</text>
+<line x1="78" y1="54.00" x2="996" y2="54.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="58.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">2.344</text>
+<rect x="78" y="54" width="918" height="448" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="537" y="546" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222">time (s)</text>
+<text x="18" y="278" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222" transform="rotate(-90 18 278)">net mean edge S1 - S0 (um)</text>
+<polyline points="103.98,478.00 110.75,478.00 117.51,477.99 124.28,477.97 131.04,477.92 137.81,477.85 144.58,477.74 151.34,477.59 158.11,477.39 164.87,477.14 171.64,476.82 178.41,476.43 185.17,475.98 191.94,475.44 198.70,474.81 205.47,474.10 212.24,473.29 219.00,472.38 225.77,471.37 232.53,470.24 239.30,469.01 246.07,467.65 252.83,466.18 259.60,464.58 266.36,462.85 273.13,461.00 279.90,459.01 286.66,456.89 293.43,454.63 300.19,452.23 306.96,449.69 313.72,447.01 320.49,444.19 327.26,441.23 334.02,438.12 340.79,434.87 347.55,431.47 354.32,427.93 361.09,424.24 367.85,420.48 374.62,416.72 381.38,412.95 388.15,409.18 394.92,405.42 401.68,401.64 408.45,397.87 415.21,394.10 421.98,390.32 428.75,386.54 435.51,382.76 442.28,378.98 449.04,375.20 455.81,371.41 462.57,367.62 469.34,363.83 476.11,360.04 482.87,356.24 489.64,352.45 496.40,348.65 503.17,344.85 509.94,341.05 516.70,337.24 523.47,333.43 530.23,329.63 537.00,325.81 543.77,322.00 550.53,318.19 557.30,314.37 564.06,310.55 570.83,306.73 577.60,302.90 584.36,299.08 591.13,295.25 597.89,291.42 604.66,287.59 611.43,283.75 618.19,279.92 624.96,276.08 631.72,272.24 638.49,268.39 645.25,264.55 652.02,260.70 658.79,256.85 665.55,253.00 672.32,249.15 679.08,245.29 685.85,241.43 692.62,237.57 699.38,233.71 706.15,229.85 712.91,225.98 719.68,222.11 726.45,218.24 733.21,214.37 739.98,210.50 746.74,206.62 753.51,202.75 760.28,198.87 767.04,194.99 773.81,191.11 780.57,187.22 787.34,183.34 794.10,179.45 800.87,175.56 807.64,171.67 814.40,167.78 821.17,163.88 827.93,159.99 834.70,156.09 841.47,152.20 848.23,148.30 855.00,144.40 861.76,140.50 868.53,136.60 875.30,132.69 882.06,128.79 888.83,124.89 895.59,120.98 902.36,117.08 909.13,113.17 915.89,109.26 922.66,105.36 929.42,101.45 936.19,97.54 942.96,93.63 949.72,89.72 956.49,85.82 963.25,81.91 970.02,78.00" fill="none" stroke="#d62728" stroke-width="1.60" stroke-linejoin="round"/>
+<line x1="88" y1="62" x2="114" y2="62" stroke="#d62728" stroke-width="2"/>
+<text x="120" y="66" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">net mean edge (S1 - S0, um)</text>
+</svg>

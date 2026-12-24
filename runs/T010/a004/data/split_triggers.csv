@@ -1,0 +1,7 @@
+run_id,lim_friction,stage,n,friction_only,original_only,both,neither
+c_g3,1.0,pre_screen,2727,2703,1,23,0
+c_g3,1.0,post_screen,6,6,0,0,0
+c_g3,1.0,split_records,2772,2732,0,0,0
+c_g4,1.0,pre_screen,2704,2657,1,46,0
+c_g4,1.0,post_screen,6,6,0,0,0
+c_g4,1.0,split_records,2749,2709,0,0,0

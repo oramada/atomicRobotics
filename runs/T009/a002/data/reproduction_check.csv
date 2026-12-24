@@ -1,0 +1,3 @@
+grid,label,same_n,state_ok,count_ok,pass_,max_dx,max_dv,max_dw,max_dz,ref_substeps,our_substeps,ref_splits,our_splits,ref_contact_exits,our_contact_exits
+3,T008 a005 g3,True,True,True,True,0.0,0.0,0.0,0.0,125,125,61,61,3,3
+4,T008 a008 diag g4,True,True,True,True,0.0,0.0,0.0,0.0,213,213,85,85,3,3

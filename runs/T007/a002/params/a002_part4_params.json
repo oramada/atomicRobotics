@@ -1,0 +1,24 @@
+{
+  "task": "T007",
+  "attempt": "a002",
+  "part4": {
+    "case_id": "drive_far",
+    "independence_rule": "drive_far_analytic.py must NOT import T006 dg_solver or author material/substrates modules. Pure math/numpy closed forms plus scipy solve_ivp DOP853, brentq and quad for independent numerical cross-checks only.",
+    "z_ode_resid_max_tol": 1e-13,
+    "dop853_max_diff_tol": 1e-12,
+    "antiderivative_quad_interval_abs_tol": 1e-20,
+    "continuous_vs_quad_abs_tol": 1e-20,
+    "continuous_energy_identity_abs_tol": 1e-18,
+    "brentq_xtol": 1e-14,
+    "brentq_rtol": 1e-14,
+    "root_scan_intervals": 200000,
+    "t006_csv_vs_metrics_abs_tol": 1e-20,
+    "t006_wneg_vs_exact_z_discrete_rel_tol": 0.02,
+    "t006_wneg_vs_continuous_rel_tol": 0.02,
+    "retroactivity_rule": "T006 frozen gate w_drive_neg_sum < -1e-8 J remains FAILED and is NEVER changed. This diagnostic only explains cause and compares three negative-work definitions."
+  },
+  "t006_dg_solver_sha256": "f0da37883fb7089908ff7533a138d7247751d9bc24adaf88307d1e4e46afd34f",
+  "t006_cases_sha256": "2172fb2ba0671d87f3c8b80b6a8ded0844bb7f7f588882822eef3b9a9f4fbddc",
+  "t006_params_sha256": "cfb36c17a61c574ab5e4b331a5f0bd614ce758896f836fa27aa568c748300935",
+  "a001_manifest_sha256": "a9e02d119721098f5831f65616aa3a0c6b2eb965a0ce0ddfbf58cc6ea45a79e5"
+}

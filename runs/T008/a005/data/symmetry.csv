@@ -1,0 +1,10 @@
+check,case,grid,pass_,max_xB_pos,max_vB,mirror_x,mirror_v,mirror_w,mirror_z,n_entries_01,n_entries_12,n_exits_01,n_exits_12,entry_time_match
+exp2_symmetry,exp2_symmetric_squeeze,1,True,8.615665825223882e-16,7.759509999389619e-14,9.08995101411847e-16,7.782663402622347e-14,0.0,4.882812904005718e-15,1,1,1,1,0.0
+exp2_symmetry,exp2_symmetric_squeeze,2,True,1.6410365501523152e-15,1.5778233817876967e-13,1.6653345369377348e-15,1.5759615834554097e-13,0.0,3.4854909757020547e-13,1,1,1,1,0.0
+exp2_symmetry,exp2_symmetric_squeeze,3,True,3.2166303631765333e-15,3.432580699951429e-13,3.2127078775090467e-15,3.4330871478971403e-13,0.0,1.764734192111206e-14,1,1,1,1,0.0
+exp4_symmetry,exp4_triangle_contraction,1,False,,,,,,,,,,,
+exp4_symmetry,exp4_triangle_contraction,2,False,,,,,,,,,,,
+exp4_symmetry,exp4_triangle_contraction,3,False,,,,,,,,,,,
+exp7_mirror,exp7,1,True,,,2.4474746338805017e-15,1.7508046683250665e-13,0.0,1.1410143663237449e-14,,,,,
+exp7_mirror,exp7,2,True,,,1.6237011735142914e-15,2.740357917358448e-13,0.0,1.1863773852205384e-14,,,,,
+exp7_mirror,exp7,3,True,,,3.6507476070011406e-15,3.297362383136715e-13,0.0,3.2404634531246757e-14,,,,,

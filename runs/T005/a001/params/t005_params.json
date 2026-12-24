@@ -1,0 +1,77 @@
+{
+  "task": "T005",
+  "attempt": "a001",
+  "law": "dilation",
+  "scope": "instantaneous two-material-point contact force, spin moment and loss check of atomlab.material.internal; fixed x, spin and z; no time integration; no production solver",
+  "physics": {
+    "h": 0.025,
+    "rho": 8.0,
+    "K": 20000.0,
+    "Gamma": 0.25,
+    "delta": 0.2,
+    "lambda": 0.12,
+    "mu": 0.65,
+    "epsilon": 0.005
+  },
+  "legal_ranges": {
+    "z_abs_max": 1.0,
+    "u_abs_max": 1.0,
+    "b_min": 0.0,
+    "b_max": 1.0,
+    "chi_min": 0.0,
+    "chi_max": 1.0,
+    "eta_min": 0.25,
+    "eta_max": 4.0,
+    "kappa_min": 0.5,
+    "kappa_max": 2.0
+  },
+  "min_core_separation_factor_h": 1.4,
+  "default_material": {
+    "b": [1.0, 1.0],
+    "chi": [1.0, 1.0],
+    "eta": [1.0, 1.0],
+    "kappa": [1.0, 1.0]
+  },
+  "geometry": {
+    "pair_center": [0.011, -0.007, 0.013],
+    "normal_general": [0.6, 0.8, 0.0],
+    "tangent_1": [-0.8, 0.6, 0.0],
+    "tangent_2": [0.0, 0.0, 1.0],
+    "normal_x_axis": [1.0, 0.0, 0.0],
+    "torque_origins": [[0.0, 0.0, 0.0], [0.031, -0.017, 0.023]],
+    "rotation_quaternion_wxyz": [2.0, 3.0, 5.0, 7.0],
+    "rotation_origin": [0.02, -0.01, 0.03],
+    "velocity_boost": [0.37, -0.23, 0.41]
+  },
+  "tolerances": {
+    "machine_eps_reference": 2.220446049250313e-16,
+    "force_abs": 1e-11,
+    "force_rel": 1e-11,
+    "torque_abs": 1e-12,
+    "torque_rel": 1e-11,
+    "loss_abs": 1e-12,
+    "loss_rel": 1e-11,
+    "loss_nonneg_floor": -1e-12,
+    "energy_abs": 1e-12,
+    "energy_rel": 1e-11,
+    "force_sum_abs": 1e-11,
+    "force_sum_rel": 1e-11,
+    "moment_sum_abs": 1e-13,
+    "moment_sum_rel": 1e-11,
+    "power_abs": 1e-12,
+    "power_rel": 1e-11,
+    "direction_cos_min": 0.999999999999,
+    "small_slip_ratio_min": 0.999,
+    "small_slip_ratio_max": 1.001,
+    "ref_selfcheck_abs": 1e-12,
+    "ref_selfcheck_rel": 1e-12,
+    "zero_conservative_abs": 1e-12,
+    "attractive_sign_abs": 1e-9
+  },
+  "environment_lock": {
+    "python_executable": "runs/T002/a003/.venv/Scripts/python.exe",
+    "python_version": "3.13.14",
+    "numpy_version": "2.3.5",
+    "scipy_version": "1.17.0"
+  }
+}

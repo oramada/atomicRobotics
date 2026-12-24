@@ -1,0 +1,7 @@
+state,pair,branch,u_diff,work_err,passed
+multi_contact_3d,01,secant_correction,-0.00012337256853319736,0.0,True
+multi_contact_3d,02,secant_correction,-9.865606263368993e-05,1.3552527156068805e-20,True
+multi_contact_3d,12,secant_correction,-9.383345828432638e-05,1.3552527156068805e-20,True
+cohesive_3pair,01,secant_correction,6.695761325739908e-07,1.0587911840678754e-22,True
+cohesive_3pair,02,secant_correction,5.493640938784488e-07,-1.0587911840678754e-22,True
+cohesive_3pair,12,secant_correction,5.991212582304825e-07,-1.0587911840678754e-22,True

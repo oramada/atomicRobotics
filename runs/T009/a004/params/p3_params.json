@@ -1,0 +1,1061 @@
+{
+  "attempt": "a004",
+  "common_solver": {
+    "newton_extra_bisect_max": 16,
+    "screen_min_step_denom_power": 20
+  },
+  "control_order": [
+    "F0",
+    "F1",
+    "F2",
+    "S1",
+    "S2",
+    "C1",
+    "P1",
+    "F1S1"
+  ],
+  "controls": {
+    "C1": {
+      "case": {
+        "T": 0.005,
+        "c": [
+          [
+            0.5,
+            0.8,
+            1.2,
+            1.0
+          ],
+          [
+            0.4,
+            0.5,
+            0.8,
+            1.5
+          ],
+          [
+            0.6,
+            0.7,
+            2.0,
+            0.9
+          ]
+        ],
+        "case_id": "p3_F0",
+        "dissipation_enabled": true,
+        "gamma": [
+          1.0,
+          0.8,
+          0.5
+        ],
+        "initial_state": {
+          "v": [
+            [
+              0.15,
+              -0.05,
+              0.1
+            ],
+            [
+              -0.1,
+              0.12,
+              0.03
+            ],
+            [
+              0.02,
+              -0.08,
+              -0.12
+            ]
+          ],
+          "w": [
+            [
+              2.0,
+              -1.0,
+              0.5
+            ],
+            [
+              -1.5,
+              2.5,
+              1.0
+            ],
+            [
+              0.5,
+              0.7,
+              -2.0
+            ]
+          ],
+          "x": [
+            [
+              -0.024004933217876202,
+              -0.00045305781993640673,
+              -9.061156398725055e-05
+            ],
+            [
+              0.023980163604403762,
+              -0.00040998023128868515,
+              -8.199604625770641e-05
+            ],
+            [
+              2.4769613472441107e-05,
+              0.0408630380512251,
+              0.008172607610244957
+            ]
+          ],
+          "z": [
+            0.02,
+            -0.03,
+            0.04
+          ]
+        },
+        "pair_order": "fwd",
+        "t0": 0.0,
+        "u_kinks": [],
+        "u_spec": {
+          "type": "const",
+          "value": 0.15
+        }
+      },
+      "construction": {
+        "achieved_q": {
+          "01": 0.9602740115819566,
+          "02": 0.9666116127060531,
+          "12": 0.9680097585154145
+        },
+        "centroid": [
+          0.0,
+          0.013333333333333334,
+          0.0026666666666666666
+        ],
+        "compression_fraction": 0.5,
+        "initial_d_original": {
+          "01": 0.046,
+          "02": 0.04682947789587238,
+          "12": 0.04682947789587238
+        },
+        "initial_d_target": {
+          "01": 0.04798511693170471,
+          "02": 0.048504919207430226,
+          "12": 0.04842996408150035
+        },
+        "initial_q_original": {
+          "01": 0.9205480231639137,
+          "02": 0.9332232254121067,
+          "12": 0.9360195170308293
+        },
+        "initial_q_target": {
+          "01": 0.960274011581957,
+          "02": 0.9666116127060533,
+          "12": 0.9680097585154146
+        },
+        "max_distance_error": 1.3877787807814457e-17,
+        "max_q_error": 4.440892098500626e-16,
+        "method": "solve triangle from target pair distances, then Kabsch proper rotation and translation to original centroid and frame",
+        "rotation_matrix": [
+          [
+            0.9999995809237108,
+            0.0008977281165956745,
+            0.00017954562331913123
+          ],
+          [
+            -0.0009155066368844451,
+            0.9805802647528098,
+            0.19611605295055975
+          ],
+          [
+            0.0,
+            -0.19611613513818194,
+            0.9805806756909206
+          ]
+        ]
+      },
+      "description": "C1 diagnostic control: initial pairwise compression (1-q) halved on all three pairs, radii (h,lambda,z) and material parameters unchanged",
+      "diagnostic_control": true,
+      "physics": {
+        "Gamma": 0.25,
+        "K": 20000.0,
+        "delta": 0.2,
+        "epsilon": 0.005,
+        "h": 0.025,
+        "lambda": 0.12,
+        "mu": 0.65,
+        "rho": 8.0
+      }
+    },
+    "F0": {
+      "case": {
+        "T": 0.005,
+        "c": [
+          [
+            0.5,
+            0.8,
+            1.2,
+            1.0
+          ],
+          [
+            0.4,
+            0.5,
+            0.8,
+            1.5
+          ],
+          [
+            0.6,
+            0.7,
+            2.0,
+            0.9
+          ]
+        ],
+        "case_id": "p3_F0",
+        "dissipation_enabled": true,
+        "gamma": [
+          1.0,
+          0.8,
+          0.5
+        ],
+        "initial_state": {
+          "v": [
+            [
+              0.15,
+              -0.05,
+              0.1
+            ],
+            [
+              -0.1,
+              0.12,
+              0.03
+            ],
+            [
+              0.02,
+              -0.08,
+              -0.12
+            ]
+          ],
+          "w": [
+            [
+              2.0,
+              -1.0,
+              0.5
+            ],
+            [
+              -1.5,
+              2.5,
+              1.0
+            ],
+            [
+              0.5,
+              0.7,
+              -2.0
+            ]
+          ],
+          "x": [
+            [
+              -0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.04,
+              0.008
+            ]
+          ],
+          "z": [
+            0.02,
+            -0.03,
+            0.04
+          ]
+        },
+        "pair_order": "fwd",
+        "t0": 0.0,
+        "u_kinks": [],
+        "u_spec": {
+          "type": "const",
+          "value": 0.15
+        }
+      },
+      "construction": null,
+      "description": "original exp5_friction_spin (read-only a002 g3-g7)",
+      "diagnostic_control": false,
+      "physics": {
+        "Gamma": 0.25,
+        "K": 20000.0,
+        "delta": 0.2,
+        "epsilon": 0.005,
+        "h": 0.025,
+        "lambda": 0.12,
+        "mu": 0.65,
+        "rho": 8.0
+      }
+    },
+    "F1": {
+      "case": {
+        "T": 0.005,
+        "c": [
+          [
+            0.5,
+            0.8,
+            1.2,
+            1.0
+          ],
+          [
+            0.4,
+            0.5,
+            0.8,
+            1.5
+          ],
+          [
+            0.6,
+            0.7,
+            2.0,
+            0.9
+          ]
+        ],
+        "case_id": "p3_F0",
+        "dissipation_enabled": true,
+        "gamma": [
+          1.0,
+          0.8,
+          0.5
+        ],
+        "initial_state": {
+          "v": [
+            [
+              0.15,
+              -0.05,
+              0.1
+            ],
+            [
+              -0.1,
+              0.12,
+              0.03
+            ],
+            [
+              0.02,
+              -0.08,
+              -0.12
+            ]
+          ],
+          "w": [
+            [
+              2.0,
+              -1.0,
+              0.5
+            ],
+            [
+              -1.5,
+              2.5,
+              1.0
+            ],
+            [
+              0.5,
+              0.7,
+              -2.0
+            ]
+          ],
+          "x": [
+            [
+              -0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.04,
+              0.008
+            ]
+          ],
+          "z": [
+            0.02,
+            -0.03,
+            0.04
+          ]
+        },
+        "pair_order": "fwd",
+        "t0": 0.0,
+        "u_kinks": [],
+        "u_spec": {
+          "type": "const",
+          "value": 0.15
+        }
+      },
+      "construction": null,
+      "description": "F1 diagnostic control: mu=0, all other parameters unchanged",
+      "diagnostic_control": true,
+      "physics": {
+        "Gamma": 0.25,
+        "K": 20000.0,
+        "delta": 0.2,
+        "epsilon": 0.005,
+        "h": 0.025,
+        "lambda": 0.12,
+        "mu": 0.0,
+        "rho": 8.0
+      }
+    },
+    "F1S1": {
+      "case": {
+        "T": 0.005,
+        "c": [
+          [
+            0.5,
+            0.8,
+            1.2,
+            1.0
+          ],
+          [
+            0.4,
+            0.5,
+            0.8,
+            1.5
+          ],
+          [
+            0.6,
+            0.7,
+            2.0,
+            0.9
+          ]
+        ],
+        "case_id": "p3_F0",
+        "dissipation_enabled": true,
+        "gamma": [
+          1.0,
+          0.8,
+          0.5
+        ],
+        "initial_state": {
+          "v": [
+            [
+              0.15,
+              -0.05,
+              0.1
+            ],
+            [
+              -0.1,
+              0.12,
+              0.03
+            ],
+            [
+              0.02,
+              -0.08,
+              -0.12
+            ]
+          ],
+          "w": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "x": [
+            [
+              -0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.04,
+              0.008
+            ]
+          ],
+          "z": [
+            0.02,
+            -0.03,
+            0.04
+          ]
+        },
+        "pair_order": "fwd",
+        "t0": 0.0,
+        "u_kinks": [],
+        "u_spec": {
+          "type": "const",
+          "value": 0.15
+        }
+      },
+      "construction": null,
+      "description": "F1S1 cross diagnostic control: mu=0 and initial w=0",
+      "diagnostic_control": true,
+      "physics": {
+        "Gamma": 0.25,
+        "K": 20000.0,
+        "delta": 0.2,
+        "epsilon": 0.005,
+        "h": 0.025,
+        "lambda": 0.12,
+        "mu": 0.0,
+        "rho": 8.0
+      }
+    },
+    "F2": {
+      "case": {
+        "T": 0.005,
+        "c": [
+          [
+            0.5,
+            0.8,
+            1.2,
+            1.0
+          ],
+          [
+            0.4,
+            0.5,
+            0.8,
+            1.5
+          ],
+          [
+            0.6,
+            0.7,
+            2.0,
+            0.9
+          ]
+        ],
+        "case_id": "p3_F0",
+        "dissipation_enabled": true,
+        "gamma": [
+          1.0,
+          0.8,
+          0.5
+        ],
+        "initial_state": {
+          "v": [
+            [
+              0.15,
+              -0.05,
+              0.1
+            ],
+            [
+              -0.1,
+              0.12,
+              0.03
+            ],
+            [
+              0.02,
+              -0.08,
+              -0.12
+            ]
+          ],
+          "w": [
+            [
+              2.0,
+              -1.0,
+              0.5
+            ],
+            [
+              -1.5,
+              2.5,
+              1.0
+            ],
+            [
+              0.5,
+              0.7,
+              -2.0
+            ]
+          ],
+          "x": [
+            [
+              -0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.04,
+              0.008
+            ]
+          ],
+          "z": [
+            0.02,
+            -0.03,
+            0.04
+          ]
+        },
+        "pair_order": "fwd",
+        "t0": 0.0,
+        "u_kinks": [],
+        "u_spec": {
+          "type": "const",
+          "value": 0.15
+        }
+      },
+      "construction": null,
+      "description": "F2 diagnostic control: mu=0.5*mu0=0.325, all other parameters unchanged",
+      "diagnostic_control": true,
+      "physics": {
+        "Gamma": 0.25,
+        "K": 20000.0,
+        "delta": 0.2,
+        "epsilon": 0.005,
+        "h": 0.025,
+        "lambda": 0.12,
+        "mu": 0.325,
+        "rho": 8.0
+      }
+    },
+    "P1": {
+      "case": {
+        "T": 0.005,
+        "c": [
+          [
+            0.5,
+            0.8,
+            1.2,
+            1.0
+          ],
+          [
+            0.4,
+            0.5,
+            0.8,
+            1.5
+          ],
+          [
+            0.6,
+            0.7,
+            2.0,
+            0.9
+          ]
+        ],
+        "case_id": "p3_F0",
+        "dissipation_enabled": true,
+        "gamma": [
+          1.0,
+          0.8,
+          0.5
+        ],
+        "initial_state": {
+          "v": [
+            [
+              0.15,
+              -0.05,
+              0.1
+            ],
+            [
+              -0.1,
+              0.12,
+              0.03
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "w": [
+            [
+              2.0,
+              -1.0,
+              0.5
+            ],
+            [
+              -1.5,
+              2.5,
+              1.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "x": [
+            [
+              -0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.5
+            ]
+          ],
+          "z": [
+            0.02,
+            -0.03,
+            0.0
+          ]
+        },
+        "pair_order": "fwd",
+        "t0": 0.0,
+        "u_kinks": [],
+        "u_spec": {
+          "type": "const",
+          "value": 0.15
+        }
+      },
+      "construction": {
+        "initial_pair_distances_after_move": {
+          "01": 0.046,
+          "02": 0.5005287204546808,
+          "12": 0.5005287204546808
+        },
+        "pair_kept": "01",
+        "third_state_note": "inert spectator: v=w=0, z=0; c unchanged",
+        "third_target": [
+          0.0,
+          0.0,
+          0.5
+        ]
+      },
+      "description": "P1 diagnostic control: pair 01 unchanged, particle 2 moved to (0,0,0.5) and set to inert v=w=0,z=0; pair 01 state, c, gamma unchanged",
+      "diagnostic_control": true,
+      "physics": {
+        "Gamma": 0.25,
+        "K": 20000.0,
+        "delta": 0.2,
+        "epsilon": 0.005,
+        "h": 0.025,
+        "lambda": 0.12,
+        "mu": 0.65,
+        "rho": 8.0
+      }
+    },
+    "S1": {
+      "case": {
+        "T": 0.005,
+        "c": [
+          [
+            0.5,
+            0.8,
+            1.2,
+            1.0
+          ],
+          [
+            0.4,
+            0.5,
+            0.8,
+            1.5
+          ],
+          [
+            0.6,
+            0.7,
+            2.0,
+            0.9
+          ]
+        ],
+        "case_id": "p3_F0",
+        "dissipation_enabled": true,
+        "gamma": [
+          1.0,
+          0.8,
+          0.5
+        ],
+        "initial_state": {
+          "v": [
+            [
+              0.15,
+              -0.05,
+              0.1
+            ],
+            [
+              -0.1,
+              0.12,
+              0.03
+            ],
+            [
+              0.02,
+              -0.08,
+              -0.12
+            ]
+          ],
+          "w": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "x": [
+            [
+              -0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.04,
+              0.008
+            ]
+          ],
+          "z": [
+            0.02,
+            -0.03,
+            0.04
+          ]
+        },
+        "pair_order": "fwd",
+        "t0": 0.0,
+        "u_kinks": [],
+        "u_spec": {
+          "type": "const",
+          "value": 0.15
+        }
+      },
+      "construction": null,
+      "description": "S1 diagnostic control: initial w=0, all other parameters unchanged",
+      "diagnostic_control": true,
+      "physics": {
+        "Gamma": 0.25,
+        "K": 20000.0,
+        "delta": 0.2,
+        "epsilon": 0.005,
+        "h": 0.025,
+        "lambda": 0.12,
+        "mu": 0.65,
+        "rho": 8.0
+      }
+    },
+    "S2": {
+      "case": {
+        "T": 0.005,
+        "c": [
+          [
+            0.5,
+            0.8,
+            1.2,
+            1.0
+          ],
+          [
+            0.4,
+            0.5,
+            0.8,
+            1.5
+          ],
+          [
+            0.6,
+            0.7,
+            2.0,
+            0.9
+          ]
+        ],
+        "case_id": "p3_F0",
+        "dissipation_enabled": true,
+        "gamma": [
+          1.0,
+          0.8,
+          0.5
+        ],
+        "initial_state": {
+          "v": [
+            [
+              0.15,
+              -0.05,
+              0.1
+            ],
+            [
+              -0.1,
+              0.12,
+              0.03
+            ],
+            [
+              0.02,
+              -0.08,
+              -0.12
+            ]
+          ],
+          "w": [
+            [
+              1.0,
+              -0.5,
+              0.25
+            ],
+            [
+              -0.75,
+              1.25,
+              0.5
+            ],
+            [
+              0.25,
+              0.35,
+              -1.0
+            ]
+          ],
+          "x": [
+            [
+              -0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.04,
+              0.008
+            ]
+          ],
+          "z": [
+            0.02,
+            -0.03,
+            0.04
+          ]
+        },
+        "pair_order": "fwd",
+        "t0": 0.0,
+        "u_kinks": [],
+        "u_spec": {
+          "type": "const",
+          "value": 0.15
+        }
+      },
+      "construction": null,
+      "description": "S2 diagnostic control: initial w=0.5*w0, all other parameters unchanged",
+      "diagnostic_control": true,
+      "physics": {
+        "Gamma": 0.25,
+        "K": 20000.0,
+        "delta": 0.2,
+        "epsilon": 0.005,
+        "h": 0.025,
+        "lambda": 0.12,
+        "mu": 0.65,
+        "rho": 8.0
+      }
+    }
+  },
+  "diagnostic_controls": [
+    "F1",
+    "F2",
+    "S1",
+    "S2",
+    "C1",
+    "P1",
+    "F1S1"
+  ],
+  "floors": {
+    "v": 1e-12,
+    "w": 1e-10,
+    "x": 1e-13,
+    "z": 1e-12
+  },
+  "grids": [
+    {
+      "grid": 3,
+      "k_max": 7.8125e-05,
+      "lim_lambda": 0.05,
+      "lim_omega": 0.05,
+      "lim_rel_motion": 0.000625,
+      "n_nominal_cells": 64
+    },
+    {
+      "grid": 4,
+      "k_max": 3.90625e-05,
+      "lim_lambda": 0.025,
+      "lim_omega": 0.025,
+      "lim_rel_motion": 0.0003125,
+      "n_nominal_cells": 128
+    },
+    {
+      "grid": 5,
+      "k_max": 1.953125e-05,
+      "lim_lambda": 0.0125,
+      "lim_omega": 0.0125,
+      "lim_rel_motion": 0.00015625,
+      "n_nominal_cells": 256
+    },
+    {
+      "grid": 6,
+      "k_max": 9.765625e-06,
+      "lim_lambda": 0.00625,
+      "lim_omega": 0.00625,
+      "lim_rel_motion": 7.8125e-05,
+      "n_nominal_cells": 512
+    },
+    {
+      "grid": 7,
+      "k_max": 4.8828125e-06,
+      "lim_lambda": 0.003125,
+      "lim_omega": 0.003125,
+      "lim_rel_motion": 3.90625e-05,
+      "n_nominal_cells": 1024
+    }
+  ],
+  "notes": [
+    "F0 not rerun: read-only a002 grids 3-7 used as baseline",
+    "every control runs grids 3-7 with unchanged scheme C, gates and Newton 1e-12",
+    "F1/F2/F1S1 override only physics mu; S1/S2 override only initial w; C1 overrides only initial x geometry; P1 overrides only x of particle 2"
+  ],
+  "part": "Part 3 separation-of-factors diagnostic controls",
+  "physics": {
+    "Gamma": 0.25,
+    "K": 20000.0,
+    "delta": 0.2,
+    "epsilon": 0.005,
+    "h": 0.025,
+    "lambda": 0.12,
+    "mu": 0.65,
+    "rho": 8.0
+  },
+  "rule": "for each field require last two D56,D67 <= tolerance and D67<D56 or D56<=floor and D56<D45 or D45<=floor; evaluated on both historical 17-point RMS and dense natural-common-time RMS",
+  "solver": {
+    "dg_denom_min": 1e-28,
+    "event_max_depth": 10,
+    "newton_fd_floor": 0.001,
+    "newton_fd_rel": 1e-07,
+    "newton_max_iter": 25,
+    "newton_max_linesearch": 12,
+    "newton_tol": 1e-12,
+    "newton_v_floor": 0.05,
+    "newton_w_floor": 1.0
+  },
+  "source": {
+    "a002_params": "runs/T009/a002/params/p1_params.json",
+    "a002_params_sha256": "81701d5de414ad5dd946388e1772bfa65b64fb436b40dca5bc906bded6e95e7b",
+    "a005_params_sha256": "0d4f6c2d1d1957906b216f5734573902da1ffaa6db086f84db37abb7edda337d"
+  },
+  "task": "T009",
+  "tolerances": {
+    "v": 0.001,
+    "w": 0.01,
+    "x": 1e-05,
+    "z": 1e-05
+  }
+}

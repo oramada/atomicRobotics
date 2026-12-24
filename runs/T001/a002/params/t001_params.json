@@ -1,0 +1,36 @@
+{
+  "task": "T001",
+  "attempt": "a001",
+  "source": {
+    "manuscript": "protocol/Atomic_Robot_Mechanism_Discovery.tex",
+    "manuscript_sha256": "7ecdd8958768189d01b9d7f141e7d6e51910b27ee20eca6d818636aee7c5ca14",
+    "pdf_page": 18,
+    "pdf_sha256": "1290ea73da9e76d7fe49da24b8634b83a6f85824427411b7f4032b64223dd034",
+    "equations": "B.1-B.2, force definition in Appendix B.1"
+  },
+  "paper_constants": {
+    "h": 0.025,
+    "lambda": 0.12,
+    "delta": 0.20,
+    "K": 20000.0,
+    "Gamma": 0.25,
+    "rho": 8.0
+  },
+  "test_inputs_chosen_by_T001": {
+    "b_cases": [[1.0, 1.0], [0.0, 1.0]],
+    "z": [0.0, 0.0],
+    "direction": [3.0, 4.0, 0.0],
+    "direction_note": "normalized by dividing by 5",
+    "q_grid": [0.9, 1.0, 1.1, 1.2, 1.3],
+    "fd_step_factors": [1e-5, 1e-6],
+    "boundary_offsets_q": [1e-2, 1e-4, 1e-6, 1e-7]
+  },
+  "acceptance": {
+    "component_abs_base": 1e-7,
+    "component_abs_slope": 1e-5,
+    "third_law_norm": 1e-10,
+    "boundary_limit_abs": 1e-12,
+    "boundary_secant_abs_at_1e-7": 1e-6
+  },
+  "precision": "IEEE-754 binary64 via Python float; no randomness"
+}

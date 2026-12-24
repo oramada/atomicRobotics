@@ -1,0 +1,13 @@
+run_id,t006_status,our_status,status_equal,n_substeps_equal,n_substeps,n_cells_completed,n_nominal_completed_t006,t_reached_abs_diff,max_final_state_abs_diff,max_ledger_totals_abs_diff,all_csv_rows_count_match,max_numeric_csv_cell_diff,exact_pass
+A_drive_near_g1,FAILED,FAILED,True,True,17,17,17,0.0,0.0,0.0,True,0.0,True
+A_drive_near_g2,FAILED,FAILED,True,True,588,486,486,0.0,0.0,0.0,True,0.0,True
+A_drive_near_g3,FAILED,FAILED,True,True,471,431,431,0.0,0.0,0.0,True,0.0,True
+A_enter_g1,COMPLETED,COMPLETED,True,True,510,480,480,0.0,0.0,0.0,True,0.0,True
+A_enter_g2,COMPLETED,COMPLETED,True,True,990,960,960,0.0,0.0,0.0,True,0.0,True
+A_enter_g3,COMPLETED,COMPLETED,True,True,1950,1920,1920,0.0,0.0,0.0,True,0.0,True
+A_norm_app_g1,COMPLETED,COMPLETED,True,True,530,480,480,0.0,0.0,0.0,True,0.0,True
+A_norm_app_g2,COMPLETED,COMPLETED,True,True,1010,960,960,0.0,0.0,0.0,True,0.0,True
+A_norm_app_g3,COMPLETED,COMPLETED,True,True,1970,1920,1920,0.0,0.0,0.0,True,0.0,True
+A_tan_spin_g1,COMPLETED,COMPLETED,True,True,410,400,400,0.0,0.0,0.0,True,0.0,True
+A_tan_spin_g2,COMPLETED,COMPLETED,True,True,810,800,800,0.0,0.0,0.0,True,0.0,True
+A_tan_spin_g3,COMPLETED,COMPLETED,True,True,1610,1600,1600,0.0,0.0,0.0,True,0.0,True

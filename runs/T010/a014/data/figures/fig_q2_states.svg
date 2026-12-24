@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+<rect x="0" y="0" width="1000" height="450" fill="#ffffff"/>
+<text x="500" y="26" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#111">Q2 single-vertex (A) compression of the tetrahedron (G3, true scale)</text>
+<rect x="20" y="46" width="228" height="308" fill="#fafafa" stroke="#cccccc"/>
+<line x1="140.00" y1="144.49" x2="205.41" y2="270.27" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="140.00" y1="144.49" x2="152.61" y2="205.45" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="140.00" y1="144.49" x2="61.98" y2="259.79" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="205.41" y1="270.27" x2="152.61" y2="205.45" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="205.41" y1="270.27" x2="61.98" y2="259.79" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="152.61" y1="205.45" x2="61.98" y2="259.79" stroke="#1f77b4" stroke-width="2.00"/>
+<circle cx="140.00" cy="144.49" r="3.2" fill="#d62728"/>
+<text x="145.00" y="140.49" font-family="Arial" font-size="11" fill="#111">A</text>
+<circle cx="205.41" cy="270.27" r="3.2" fill="#d62728"/>
+<text x="210.41" y="266.27" font-family="Arial" font-size="11" fill="#111">B</text>
+<circle cx="152.61" cy="205.45" r="3.2" fill="#d62728"/>
+<text x="157.61" y="201.45" font-family="Arial" font-size="11" fill="#111">C</text>
+<circle cx="61.98" cy="259.79" r="3.2" fill="#d62728"/>
+<text x="56.98" y="255.79" font-family="Arial" font-size="11" fill="#111">D</text>
+<text x="140.00" y="66" text-anchor="middle" font-family="Arial" font-size="12" fill="#111">Q2  t = 0.0000 ms</text>
+<text x="140.00" y="358" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">lat 47.0000 mm, base 48.0000 mm</text>
+<rect x="260" y="46" width="228" height="308" fill="#fafafa" stroke="#cccccc"/>
+<line x1="380.00" y1="143.34" x2="446.30" y2="270.99" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="380.00" y1="143.34" x2="392.78" y2="205.30" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="380.00" y1="143.34" x2="300.92" y2="260.37" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="446.30" y1="270.99" x2="392.78" y2="205.30" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="446.30" y1="270.99" x2="300.92" y2="260.37" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="392.78" y1="205.30" x2="300.92" y2="260.37" stroke="#1f77b4" stroke-width="2.00"/>
+<circle cx="380.00" cy="143.34" r="3.2" fill="#d62728"/>
+<text x="385.00" y="139.34" font-family="Arial" font-size="11" fill="#111">A</text>
+<circle cx="446.30" cy="270.99" r="3.2" fill="#d62728"/>
+<text x="451.30" y="266.99" font-family="Arial" font-size="11" fill="#111">B</text>
+<circle cx="392.78" cy="205.30" r="3.2" fill="#d62728"/>
+<text x="397.78" y="201.30" font-family="Arial" font-size="11" fill="#111">C</text>
+<circle cx="300.92" cy="260.37" r="3.2" fill="#d62728"/>
+<text x="295.92" y="256.37" font-family="Arial" font-size="11" fill="#111">D</text>
+<text x="380.00" y="66" text-anchor="middle" font-family="Arial" font-size="12" fill="#111">Q2  t = 0.7812 ms</text>
+<text x="380.00" y="358" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">lat 47.6878 mm, base 48.6511 mm</text>
+<rect x="500" y="46" width="228" height="308" fill="#fafafa" stroke="#cccccc"/>
+<line x1="620.00" y1="140.23" x2="688.50" y2="272.88" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="620.00" y1="140.23" x2="633.21" y2="204.99" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="620.00" y1="140.23" x2="538.29" y2="261.90" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="688.50" y1="272.88" x2="633.21" y2="204.99" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="688.50" y1="272.88" x2="538.29" y2="261.90" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="633.21" y1="204.99" x2="538.29" y2="261.90" stroke="#1f77b4" stroke-width="2.00"/>
+<circle cx="620.00" cy="140.23" r="3.2" fill="#d62728"/>
+<text x="625.00" y="136.23" font-family="Arial" font-size="11" fill="#111">A</text>
+<circle cx="688.50" cy="272.88" r="3.2" fill="#d62728"/>
+<text x="693.50" y="268.88" font-family="Arial" font-size="11" fill="#111">B</text>
+<circle cx="633.21" cy="204.99" r="3.2" fill="#d62728"/>
+<text x="638.21" y="200.99" font-family="Arial" font-size="11" fill="#111">C</text>
+<circle cx="538.29" cy="261.90" r="3.2" fill="#d62728"/>
+<text x="533.29" y="257.90" font-family="Arial" font-size="11" fill="#111">D</text>
+<text x="620.00" y="66" text-anchor="middle" font-family="Arial" font-size="12" fill="#111">Q2  t = 1.5625 ms</text>
+<text x="620.00" y="358" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">lat 49.5040 mm, base 50.2700 mm</text>
+<rect x="740" y="46" width="228" height="308" fill="#fafafa" stroke="#cccccc"/>
+<line x1="860.00" y1="125.00" x2="938.89" y2="281.94" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="860.00" y1="125.00" x2="875.21" y2="203.77" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="860.00" y1="125.00" x2="765.90" y2="269.30" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="938.89" y1="281.94" x2="875.21" y2="203.77" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="938.89" y1="281.94" x2="765.90" y2="269.30" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="875.21" y1="203.77" x2="765.90" y2="269.30" stroke="#1f77b4" stroke-width="2.00"/>
+<circle cx="860.00" cy="125.00" r="3.2" fill="#d62728"/>
+<text x="865.00" y="121.00" font-family="Arial" font-size="11" fill="#111">A</text>
+<circle cx="938.89" cy="281.94" r="3.2" fill="#d62728"/>
+<text x="943.89" y="277.94" font-family="Arial" font-size="11" fill="#111">B</text>
+<circle cx="875.21" cy="203.77" r="3.2" fill="#d62728"/>
+<text x="880.21" y="199.77" font-family="Arial" font-size="11" fill="#111">C</text>
+<circle cx="765.90" cy="269.30" r="3.2" fill="#d62728"/>
+<text x="760.90" y="265.30" font-family="Arial" font-size="11" fill="#111">D</text>
+<text x="860.00" y="66" text-anchor="middle" font-family="Arial" font-size="12" fill="#111">Q2  t = 5.0000 ms</text>
+<text x="860.00" y="358" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">lat 58.2920 mm, base 57.8896 mm</text>
+<line x1="24" y1="408" x2="84.45" y2="408" stroke="#111" stroke-width="3"/>
+<text x="90.45" y="412" font-family="Arial" font-size="10" fill="#111">scale bar 20 mm (true scale, no magnification)</text>
+<text x="24" y="434" font-family="Arial" font-size="10" fill="#333">Three base edges equal and three lateral edges equal to 1e-13; base 3-fold symmetry kept; panels centred on the geometric centre; true scale.</text>
+</svg>

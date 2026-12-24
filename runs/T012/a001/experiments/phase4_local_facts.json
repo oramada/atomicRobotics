@@ -1,0 +1,259 @@
+{
+  "note": "Local hard-gate facts compiled from Phase 2 survey (survey/phase2_survey.md), verified_citations.json, local_toolchains.json, phase4_download_candidates.json, wheel_central_directories.json, and ledger receipts E000506/E000509/E000510/E000511. Numeric download MB is exact from official_dep_closures_py312.json where a closure key is given; otherwise documented archive size or boolean size_within_budget is used. No simulator has been installed or run.",
+  "tools": {
+    "LAMMPS": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": "lammps",
+      "install_download_mb": 67.6,
+      "proposed_pip_pins": ["lammps==2025.7.22.4.0"],
+      "gate_notes": {
+        "H1": "Official PyPI lammps wheel contains native win_amd64 liblammps.dll/lmp.exe, runs natively on Windows CPU in isolated venv.",
+        "H2": "PyPI lammps 2025.7.22.4.0 (stable_22Jul2025_update4) HTTP Range 206 verified (E000507); bundles liblammps.dll, lammps.lib, 41 headers and CMake config (E000510), enabling single-file plugin .dll build with local MSVC 2022 BuildTools without engine source rebuild. Runtime PLUGIN-package/ABI preflight required after install.",
+        "H3": "CPU MD/DEM runs without CUDA; matrix R24=B.",
+        "H4": "67.6 MB wheel, 1 distribution."
+      }
+    },
+    "Chrono": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": false,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "Chrono C++ supports native Windows MSVC builds in principle; OS is not the blocker.",
+        "H2": "FAIL: PyPI pychrono 1.1.0 is an unrelated timing library; projectchrono is 0.0.0 placeholder; conda.anaconda.org HTTP 403 with no conda installed; official GitHub release v11.0.0-beta.3 has ZERO binary assets (E000509), forcing full C++ engine source build.",
+        "H3": "CPU mechanics runs without CUDA; matrix R24=C.",
+        "H4": "Not size-eliminated (H2 fails first)."
+      }
+    },
+    "MuJoCo": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": "mujoco-core",
+      "install_download_mb": 21.12,
+      "proposed_pip_seed": "mujoco-core==4.2.0",
+      "gate_notes": {
+        "H1": "mujoco-core 4.2.0 wheel bundles native Windows mujoco.dll and Python bindings, runs in isolated venv with headless physics.",
+        "H2": "PyPI mujoco-core 4.2.0 HTTP Range 206 verified (E000507); 9.03 MB wheel + numpy = 21.12 MB closure (2 dists). Optional rendering extras deliberately omitted (glfw/mujoco-studio unnecessary for physics).",
+        "H3": "CPU physics engine runs natively without CUDA; matrix R24=B.",
+        "H4": "21.12 MB official closure download (mujoco-core 4.2.0 + numpy)."
+      }
+    },
+    "IsaacSim": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": false,
+      "size_within_budget": false,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "Isaac Sim has Windows distributions; OS alone is not the failure gate.",
+        "H2": "PyPI isaacsim metadata reachable (6.3.0.0), so distribution channel itself is reachable.",
+        "H3": "FAIL: official Isaac Sim requirements (survey section 4.4 citing docs L548, L556, L560, L580) demand RTX-class GPU with RT cores and 32 GB RAM; host Intel Arc 130T has no CUDA and no RT cores.",
+        "H4": "FAIL: full Isaac Sim platform package set is multi-GB, exceeding the 1 GB interface-download budget."
+      }
+    },
+    "PhysX": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "PhysX SDK supports native Windows x64 MSVC builds.",
+        "H2": "Official public GitHub C++ source with local MSVC 2022 BuildTools; CPU rigid-body build without CUDA.",
+        "H3": "CPU rigid-body solver runs without CUDA; matrix R24=C.",
+        "H4": "Engine SDK source fits size budget. Eliminated on physics/integrator floor H5 (R20=D), not size."
+      }
+    },
+    "SOFA": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 219.43,
+      "gate_notes": {
+        "H1": "Official SOFA v26.06.00 Win64 prebuilt archive runs natively on Windows.",
+        "H2": "Official GitHub release SOFA_v26.06.00 Win64 zip (219.43 MB) HTTP Range 206 verified from release-assets (E000509); prebuilt archive, no conda needed. Python-plugin availability inside archive to be verified at preflight if needed.",
+        "H3": "CPU mechanics framework runs without CUDA; matrix R24=B.",
+        "H4": "219.43 MB verified Win64 zip <= 1000 MB budget."
+      }
+    },
+    "Genesis": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "Pure-Python orchestration layer runs on Windows.",
+        "H2": "PyPI package metadata verified in Phase 2 survey section 4.8.",
+        "H3": "gs.gpu backend candidate list [cuda, amdgpu, metal, cpu] (genesis/__init__.py L142) falls back to CPU on Intel Arc host without CUDA; matrix R24=C. Eliminated on H5 physics grades (R04/R08/R12/R13/R20=D).",
+        "H4": "Not size-eliminated; H5 fails independently."
+      }
+    },
+    "SICONOS": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": false,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "C++ CMake core is cross-platform in principle; native Windows binary support not verified.",
+        "H2": "FAIL: no verified official native Windows prebuilt binary or PyPI wheel; source build with external LCP/QP solver dependencies. Eliminated independently by H5 on R13=E (native Coulomb friction LCP conflicts with smooth regularized friction).",
+        "H3": "CPU solver runs without CUDA; matrix R24=U (not E).",
+        "H4": "Not size-eliminated."
+      }
+    },
+    "HOOMD": {
+      "native_windows_isolated": false,
+      "reachable_dist_and_toolchain": false,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "FAIL: official install doc L505-508 provides conda binaries only for linux-64, osx-64, osx-arm64; Windows requires WSL2 (survey 4.10).",
+        "H2": "FAIL: PyPI hoomd and hoomd-blue both HTTP 404 (CORRECTION E000511); conda-forge package name 'hoomd' unreachable because conda.anaconda.org returned 403 and no conda is installed.",
+        "H3": "FAIL via local parallel gate matrix R24=E (no native Windows binary for this host).",
+        "H4": "Size not evaluated as binding (H1/H2/H3 fail)."
+      }
+    },
+    "YADE": {
+      "native_windows_isolated": false,
+      "reachable_dist_and_toolchain": false,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "FAIL: official install targets Debian/Ubuntu Linux; Windows requires WSL2 (survey 4.9).",
+        "H2": "FAIL: Linux apt/distribution packages only; no official native Windows wheel or conda binary.",
+        "H3": "FAIL via local parallel gate matrix R24=E on this host.",
+        "H4": "Not size-eliminated."
+      }
+    },
+    "LIGGGHTS": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": false,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "C++ source is cross-platform in principle, native Windows build unverified.",
+        "H2": "FAIL: LIGGGHTS-PUBLIC public source fork without verified official prebuilt Windows wheel/archive; full C++ fork source build needed; project README points to commercial successor Aspherix (survey 5.6). Upstream LAMMPS strictly dominates for Phase 4.",
+        "H3": "CPU DEM runs without CUDA; matrix R24=C.",
+        "H4": "Not size-eliminated; also fails H5 on U grades."
+      }
+    },
+    "MercuryDPM": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": false,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "C++ CMake code in principle cross-platform, official native Windows binary unverified.",
+        "H2": "FAIL: authoritative GitLab path returned 404 and no authoritative official tagged release or repo mirror was verified; PyPI 'mercury' is unrelated (survey 5.7). Also fails H5 with U on R04/R13.",
+        "H3": "CPU DEM runs without CUDA in principle; matrix R24=U (not E).",
+        "H4": "Not size-eliminated."
+      }
+    },
+    "hoomd-rs": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": false,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "Rust/MSVC targets Windows in principle.",
+        "H2": "FAIL: cargo/rustc NOT installed on host (local_toolchains.json); only source build of a Rust MD engine would be available, requiring a new toolchain install and full engine compilation (survey 5.4).",
+        "H3": "CPU MD runs without CUDA; matrix R24=C.",
+        "H4": "Not size-eliminated."
+      }
+    },
+    "Taichi": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": "taichi",
+      "install_download_mb": 97.72,
+      "gate_notes": {
+        "H1": "Native cp312-win_amd64 wheel runs on Windows in isolated venv.",
+        "H2": "Official PyPI taichi==1.7.4 has cp312 wheel 83.31 MB (verified https://pypi.org/pypi/taichi/1.7.4/json); files.pythonhosted.org reachable via HTTP Range 206. No cp314 wheel (why Python 3.12 venv chosen).",
+        "H3": "CPU LLVM JIT backend runs without CUDA; matrix R24=B (CPU multithreaded kernels).",
+        "H4": "Official closure 97.72 MB, 8 dists, 0 sdist-only."
+      }
+    },
+    "Quadrants": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": "quadrants",
+      "install_download_mb": 47.32,
+      "gate_notes": {
+        "H1": "Native cp312-win_amd64 wheel runs on Windows in isolated venv.",
+        "H2": "Official PyPI quadrants==1.6.0 cp312 wheel 28.95 MB (28.955 MB exact decimal) with HTTP Range 206 verified on cp314 sibling and PyPI files host reachable (E000507/E000509).",
+        "H3": "CPU LLVM JIT backend runs without CUDA and supports multithreaded parallel loops (matrix R24=B); Vulkan backend for Intel Arc is optional untested bonus, not required.",
+        "H4": "Official closure 47.32 MB, 16 dists, 0 sdist-only."
+      }
+    },
+    "JAX-MD": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": "jax-md",
+      "install_download_mb": 203.56,
+      "gate_notes": {
+        "H1": "Pure-Python jax-md wheel plus Windows jaxlib cp312 wheel run natively on Windows CPU.",
+        "H2": "Official PyPI jax-md==0.2.29 py3-none-any wheel (0.37 MB) and jaxlib 0.12.2 cp312 win_amd64 wheel (69.83 MB) verified via PyPI JSON and files.pythonhosted.org HTTP Range 206.",
+        "H3": "JAX CPU backend runs without CUDA (requires jax_enable_x64=True for float64); matrix local R24=C.",
+        "H4": "Official full dependency closure 203.56 MB (71 dists) <= 1000 MB budget; heavy closure cost is evaluated in Track III tie-break T32, not hidden."
+      }
+    },
+    "Warp": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "Official warp-lang Windows wheel supports native Windows import.",
+        "H2": "Official PyPI warp-lang Windows binary wheel (survey 4.7).",
+        "H3": "FAIL via local parallel gate matrix R24=E: Warp GPU backend requires NVIDIA CUDA (absent on Intel Arc host), and official runtime.rst L48 documents local CPU backend execution as serial. Custom N<=4 kernel could run on CPU, but framework's documented local parallel capability on this machine is E. This gate judges local machine fit, not Warp on NVIDIA GPUs.",
+        "H4": "Not size-eliminated."
+      }
+    },
+    "Newton": {
+      "native_windows_isolated": true,
+      "reachable_dist_and_toolchain": true,
+      "runs_without_cuda_for_custom_model": true,
+      "size_within_budget": true,
+      "closure_key": null,
+      "install_download_mb": 0.0,
+      "gate_notes": {
+        "H1": "Python orchestration layer runs on Windows.",
+        "H2": "PyPI newton metadata verified (evidence pypi_newton_slim.json, survey 5.1).",
+        "H3": "FAIL via matrix R24=E on local machine: Warp-based GPU solvers require CUDA; without CUDA it falls back to a MuJoCo CPU wrapper rather than its own high-performance solver path.",
+        "H4": "Not size-eliminated; also fails H5 with D on R04/R12/R13/R20."
+      }
+    }
+  }
+}

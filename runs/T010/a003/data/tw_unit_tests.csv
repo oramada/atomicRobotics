@@ -1,0 +1,13 @@
+test,expected,got,passed,note
+constant_vector_diff_3comp,0.2886751345948129,0.28867513459481287,True,"norm of constant [0.3,-0.4,0] over non-uniform times"
+zero_diff,0.0,0.0,True,zero difference
+nonuniform_ramp_one_component,2.5495097567963922,2.5495097567963922,True,"D=t on t=[0,1,4]: s=[0,1,16], trap integral 0.5+25.5=26, T=4, sqrt(6.5); uniform-sample weighting would give sqrt(17/3)"
+known_sin_cos_sequence,0.7071067811865476,0.7071067811865476,True,spatial mean = 0.5 identically
+duplicate_time_consistent,0.6123724356957945,0.6123724356957945,True,"duplicate row merged; trapezoid of t^2 at 0,0.5,1"
+two_samples_constant,1.0,1.0,True,two samples
+two_component_exact,0.6454972243679028,0.6454972243679028,True,"s = [0,0.5,0.5], integral 1.25, T=3"
+empty_sample,raise,ValueError: empty sample: time-weighted RMS undefined,True,"must raise, never 0 pass"
+single_sample,raise,ValueError: fewer than two distinct times: time-weighted RMS undefined,True,"must raise, never 0 pass"
+duplicate_conflicting,raise,ValueError: conflicting duplicate time samples at t=0.5,True,conflicting values at same time must raise
+all_duplicate_times,raise,ValueError: fewer than two distinct times: time-weighted RMS undefined,True,single distinct time must raise
+nan_sample,raise,ValueError: non-finite sample,True,non-finite

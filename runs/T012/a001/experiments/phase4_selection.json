@@ -1,0 +1,970 @@
+{
+  "all_18_tool_evaluations": {
+    "Chrono": {
+      "closure_key": null,
+      "failed_gates": [
+        "H2"
+      ],
+      "gate_reasons": {
+        "H1": "Chrono C++ supports native Windows MSVC builds in principle; OS is not the blocker.",
+        "H2": "FAIL: PyPI pychrono 1.1.0 is an unrelated timing library; projectchrono is 0.0.0 placeholder; conda.anaconda.org HTTP 403 with no conda installed; official GitHub release v11.0.0-beta.3 has ZERO binary assets (E000509), forcing full C++ engine source build.",
+        "H3": "CPU mechanics runs without CUDA; matrix R24=C.",
+        "H4": "Not size-eliminated (H2 fails first).",
+        "H5": "All H5 core rows in A/B/C: R04=B, R06=C, R12=B, R13=B, R14=B, R20=B."
+      },
+      "gates": {
+        "H1": true,
+        "H2": false,
+        "H3": true,
+        "H4": true,
+        "H5": true
+      },
+      "matrix_grades_used": {
+        "R04": "B",
+        "R06": "C",
+        "R07": "B",
+        "R08": "C",
+        "R12": "B",
+        "R13": "B",
+        "R14": "B",
+        "R20": "B",
+        "R21": "C",
+        "R24": "C"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_I_scene_multibody_host"
+    },
+    "Genesis": {
+      "closure_key": null,
+      "failed_gates": [
+        "H5"
+      ],
+      "gate_reasons": {
+        "H1": "Pure-Python orchestration layer runs on Windows.",
+        "H2": "PyPI package metadata verified in Phase 2 survey section 4.8.",
+        "H3": "gs.gpu backend candidate list [cuda, amdgpu, metal, cpu] (genesis/__init__.py L142) falls back to CPU on Intel Arc host without CUDA; matrix R24=C. Eliminated on H5 physics grades (R04/R08/R12/R13/R20=D).",
+        "H4": "Not size-eliminated; H5 fails independently.",
+        "H5": "FAIL H5 (core custom physics / smooth friction / spin / integrator grades must be A, B or C, got D/E/U): R04=D, R12=D, R13=D, R14=D, R20=D."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": true,
+        "H4": true,
+        "H5": false
+      },
+      "matrix_grades_used": {
+        "R04": "D",
+        "R06": "C",
+        "R07": "C",
+        "R08": "D",
+        "R12": "D",
+        "R13": "D",
+        "R14": "D",
+        "R20": "D",
+        "R21": "D",
+        "R24": "C"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_I_scene_multibody_host"
+    },
+    "HOOMD": {
+      "closure_key": null,
+      "failed_gates": [
+        "H1",
+        "H2",
+        "H3",
+        "H5"
+      ],
+      "gate_reasons": {
+        "H1": "FAIL: official install doc L505-508 provides conda binaries only for linux-64, osx-64, osx-arm64; Windows requires WSL2 (survey 4.10).",
+        "H2": "FAIL: PyPI hoomd and hoomd-blue both HTTP 404 (CORRECTION E000511); conda-forge package name 'hoomd' unreachable because conda.anaconda.org returned 403 and no conda is installed.",
+        "H3": "FAIL via local parallel gate matrix R24=E (no native Windows binary for this host). FAILED H3.",
+        "H4": "Size not evaluated as binding (H1/H2/H3 fail).",
+        "H5": "FAIL H5 (core custom physics / smooth friction / spin / integrator grades must be A, B or C, got D/E/U): R20=D."
+      },
+      "gates": {
+        "H1": false,
+        "H2": false,
+        "H3": false,
+        "H4": true,
+        "H5": false
+      },
+      "matrix_grades_used": {
+        "R04": "B",
+        "R06": "A",
+        "R07": "A",
+        "R08": "B",
+        "R12": "B",
+        "R13": "B",
+        "R14": "B",
+        "R20": "D",
+        "R21": "D",
+        "R24": "E"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_II_particle_DEM_MD_plugin"
+    },
+    "IsaacSim": {
+      "closure_key": null,
+      "failed_gates": [
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "gate_reasons": {
+        "H1": "Isaac Sim has Windows distributions; OS alone is not the failure gate.",
+        "H2": "PyPI isaacsim metadata reachable (6.3.0.0), so distribution channel itself is reachable.",
+        "H3": "FAIL: official Isaac Sim requirements (survey section 4.4 citing docs L548, L556, L560, L580) demand RTX-class GPU with RT cores and 32 GB RAM; host Intel Arc 130T has no CUDA and no RT cores. FAILED H3. Matrix R24=E (H3 requires != E and non-CUDA custom-model execution).",
+        "H4": "FAIL: full Isaac Sim platform package set is multi-GB, exceeding the 1 GB interface-download budget.",
+        "H5": "FAIL H5 (core custom physics / smooth friction / spin / integrator grades must be A, B or C, got D/E/U): R04=E, R06=E, R12=E, R13=E, R14=E, R20=E."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": false,
+        "H4": false,
+        "H5": false
+      },
+      "matrix_grades_used": {
+        "R04": "E",
+        "R06": "E",
+        "R07": "E",
+        "R08": "E",
+        "R12": "E",
+        "R13": "E",
+        "R14": "E",
+        "R20": "E",
+        "R21": "E",
+        "R24": "E"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_I_scene_multibody_host"
+    },
+    "JAX-MD": {
+      "closure_key": "jax-md",
+      "failed_gates": [],
+      "gate_reasons": {
+        "H1": "Pure-Python jax-md wheel plus Windows jaxlib cp312 wheel run natively on Windows CPU.",
+        "H2": "Official PyPI jax-md==0.2.29 py3-none-any wheel (0.37 MB) and jaxlib 0.12.2 cp312 win_amd64 wheel (69.83 MB) verified via PyPI JSON and files.pythonhosted.org HTTP Range 206.",
+        "H3": "JAX CPU backend runs without CUDA (requires jax_enable_x64=True for float64); matrix local R24=C.",
+        "H4": "Official full dependency closure 203.56 MB (71 dists) <= 1000 MB budget; heavy closure cost is evaluated in Track III tie-break T32, not hidden.",
+        "H5": "All H5 core rows in A/B/C: R04=B, R06=B, R12=C, R13=C, R14=C, R20=C."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": true,
+        "H4": true,
+        "H5": true
+      },
+      "matrix_grades_used": {
+        "R04": "B",
+        "R06": "B",
+        "R07": "C",
+        "R08": "B",
+        "R12": "C",
+        "R13": "C",
+        "R14": "C",
+        "R20": "C",
+        "R21": "C",
+        "R24": "C"
+      },
+      "nonselection_detail": {
+        "own_rank_tuple": [
+          2,
+          [
+            0,
+            203.56,
+            71
+          ],
+          [
+            2,
+            4,
+            0
+          ]
+        ],
+        "track_winner": "Quadrants",
+        "winner_rank_tuple": [
+          1,
+          [
+            0,
+            47.32,
+            16
+          ],
+          [
+            2,
+            7,
+            0
+          ]
+        ]
+      },
+      "nonselection_status": "SURVIVED_GATES_BUT_RANKED_BELOW_TRACK_WINNER",
+      "rank_tuple": [
+        2,
+        [
+          0,
+          203.56,
+          71
+        ],
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "survives_hard_gates": true,
+      "track": "Track_III_programmable_kernel_MD"
+    },
+    "LAMMPS": {
+      "closure_key": "lammps",
+      "failed_gates": [],
+      "gate_reasons": {
+        "H1": "Official PyPI lammps wheel contains native win_amd64 liblammps.dll/lmp.exe, runs natively on Windows CPU in isolated venv.",
+        "H2": "PyPI lammps 2025.7.22.4.0 (stable_22Jul2025_update4) HTTP Range 206 verified (E000507); bundles liblammps.dll, lammps.lib, 41 headers and CMake config (E000510), enabling single-file plugin .dll build with local MSVC 2022 BuildTools without engine source rebuild. Runtime PLUGIN-package/ABI preflight required after install.",
+        "H3": "CPU MD/DEM runs without CUDA; matrix R24=B.",
+        "H4": "67.6 MB wheel, 1 distribution.",
+        "H5": "All H5 core rows in A/B/C: R04=B, R06=B, R12=B, R13=B, R14=B, R20=C."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": true,
+        "H4": true,
+        "H5": true
+      },
+      "matrix_grades_used": {
+        "R04": "B",
+        "R06": "B",
+        "R07": "B",
+        "R08": "B",
+        "R12": "B",
+        "R13": "B",
+        "R14": "B",
+        "R20": "C",
+        "R21": "C",
+        "R24": "B"
+      },
+      "nonselection_status": "SELECTED",
+      "rank_tuple": [
+        2,
+        0,
+        67.6
+      ],
+      "survives_hard_gates": true,
+      "track": "Track_II_particle_DEM_MD_plugin"
+    },
+    "LIGGGHTS": {
+      "closure_key": null,
+      "failed_gates": [
+        "H2",
+        "H5"
+      ],
+      "gate_reasons": {
+        "H1": "C++ source is cross-platform in principle, native Windows build unverified.",
+        "H2": "FAIL: LIGGGHTS-PUBLIC public source fork without verified official prebuilt Windows wheel/archive; full C++ fork source build needed; project README points to commercial successor Aspherix (survey 5.6). Upstream LAMMPS strictly dominates for Phase 4.",
+        "H3": "CPU DEM runs without CUDA; matrix R24=C.",
+        "H4": "Not size-eliminated; also fails H5 on U grades.",
+        "H5": "FAIL H5 (core custom physics / smooth friction / spin / integrator grades must be A, B or C, got D/E/U): R04=U, R06=U, R12=U, R13=U, R14=U, R20=U."
+      },
+      "gates": {
+        "H1": true,
+        "H2": false,
+        "H3": true,
+        "H4": true,
+        "H5": false
+      },
+      "matrix_grades_used": {
+        "R04": "U",
+        "R06": "U",
+        "R07": "U",
+        "R08": "U",
+        "R12": "U",
+        "R13": "U",
+        "R14": "U",
+        "R20": "U",
+        "R21": "U",
+        "R24": "C"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_II_particle_DEM_MD_plugin"
+    },
+    "MercuryDPM": {
+      "closure_key": null,
+      "failed_gates": [
+        "H2",
+        "H5"
+      ],
+      "gate_reasons": {
+        "H1": "C++ CMake code in principle cross-platform, official native Windows binary unverified.",
+        "H2": "FAIL: authoritative GitLab path returned 404 and no authoritative official tagged release or repo mirror was verified; PyPI 'mercury' is unrelated (survey 5.7). Also fails H5 with U on R04/R13.",
+        "H3": "CPU DEM runs without CUDA in principle; matrix R24=U (not E).",
+        "H4": "Not size-eliminated.",
+        "H5": "FAIL H5 (core custom physics / smooth friction / spin / integrator grades must be A, B or C, got D/E/U): R04=U, R06=U, R12=U, R13=U, R14=U, R20=U."
+      },
+      "gates": {
+        "H1": true,
+        "H2": false,
+        "H3": true,
+        "H4": true,
+        "H5": false
+      },
+      "matrix_grades_used": {
+        "R04": "U",
+        "R06": "U",
+        "R07": "U",
+        "R08": "U",
+        "R12": "U",
+        "R13": "U",
+        "R14": "U",
+        "R20": "U",
+        "R21": "U",
+        "R24": "U"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_II_particle_DEM_MD_plugin"
+    },
+    "MuJoCo": {
+      "closure_key": "mujoco-core",
+      "failed_gates": [],
+      "gate_reasons": {
+        "H1": "mujoco-core 4.2.0 wheel bundles native Windows mujoco.dll and Python bindings, runs in isolated venv with headless physics.",
+        "H2": "PyPI mujoco-core 4.2.0 HTTP Range 206 verified (E000507); 9.03 MB wheel + numpy = 21.12 MB closure (2 dists). Optional rendering extras deliberately omitted (glfw/mujoco-studio unnecessary for physics).",
+        "H3": "CPU physics engine runs natively without CUDA; matrix R24=B.",
+        "H4": "21.12 MB official closure download (mujoco-core 4.2.0 + numpy).",
+        "H5": "All H5 core rows in A/B/C: R04=B, R06=B, R12=B, R13=B, R14=B, R20=C."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": true,
+        "H4": true,
+        "H5": true
+      },
+      "matrix_grades_used": {
+        "R04": "B",
+        "R06": "B",
+        "R07": "A",
+        "R08": "B",
+        "R12": "B",
+        "R13": "B",
+        "R14": "B",
+        "R20": "C",
+        "R21": "C",
+        "R24": "B"
+      },
+      "nonselection_status": "SELECTED",
+      "rank_tuple": [
+        0,
+        [
+          2,
+          2
+        ],
+        21.12
+      ],
+      "survives_hard_gates": true,
+      "track": "Track_I_scene_multibody_host"
+    },
+    "Newton": {
+      "closure_key": null,
+      "failed_gates": [
+        "H3",
+        "H5"
+      ],
+      "gate_reasons": {
+        "H1": "Python orchestration layer runs on Windows.",
+        "H2": "PyPI newton metadata verified (evidence pypi_newton_slim.json, survey 5.1).",
+        "H3": "FAIL via matrix R24=E on local machine: Warp-based GPU solvers require CUDA; without CUDA it falls back to a MuJoCo CPU wrapper rather than its own high-performance solver path. FAILED H3.",
+        "H4": "Not size-eliminated; also fails H5 with D on R04/R12/R13/R20.",
+        "H5": "FAIL H5 (core custom physics / smooth friction / spin / integrator grades must be A, B or C, got D/E/U): R04=D, R12=D, R13=D, R14=D, R20=D."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": false,
+        "H4": true,
+        "H5": false
+      },
+      "matrix_grades_used": {
+        "R04": "D",
+        "R06": "C",
+        "R07": "B",
+        "R08": "D",
+        "R12": "D",
+        "R13": "D",
+        "R14": "D",
+        "R20": "D",
+        "R21": "D",
+        "R24": "E"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_III_programmable_kernel_MD"
+    },
+    "PhysX": {
+      "closure_key": null,
+      "failed_gates": [
+        "H5"
+      ],
+      "gate_reasons": {
+        "H1": "PhysX SDK supports native Windows x64 MSVC builds.",
+        "H2": "Official public GitHub C++ source with local MSVC 2022 BuildTools; CPU rigid-body build without CUDA.",
+        "H3": "CPU rigid-body solver runs without CUDA; matrix R24=C.",
+        "H4": "Engine SDK source fits size budget. Eliminated on physics/integrator floor H5 (R20=D), not size.",
+        "H5": "FAIL H5 (core custom physics / smooth friction / spin / integrator grades must be A, B or C, got D/E/U): R20=D."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": true,
+        "H4": true,
+        "H5": false
+      },
+      "matrix_grades_used": {
+        "R04": "C",
+        "R06": "C",
+        "R07": "B",
+        "R08": "C",
+        "R12": "C",
+        "R13": "C",
+        "R14": "C",
+        "R20": "D",
+        "R21": "D",
+        "R24": "C"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_I_scene_multibody_host"
+    },
+    "Quadrants": {
+      "closure_key": "quadrants",
+      "failed_gates": [],
+      "gate_reasons": {
+        "H1": "Native cp312-win_amd64 wheel runs on Windows in isolated venv.",
+        "H2": "Official PyPI quadrants==1.6.0 cp312 wheel 28.95 MB (28.955 MB exact decimal) with HTTP Range 206 verified on cp314 sibling and PyPI files host reachable (E000507/E000509).",
+        "H3": "CPU LLVM JIT backend runs without CUDA and supports multithreaded parallel loops (matrix R24=B); Vulkan backend for Intel Arc is optional untested bonus, not required.",
+        "H4": "Official closure 47.32 MB, 16 dists, 0 sdist-only.",
+        "H5": "All H5 core rows in A/B/C: R04=C, R06=C, R12=C, R13=C, R14=C, R20=C."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": true,
+        "H4": true,
+        "H5": true
+      },
+      "matrix_grades_used": {
+        "R04": "C",
+        "R06": "C",
+        "R07": "C",
+        "R08": "C",
+        "R12": "C",
+        "R13": "C",
+        "R14": "C",
+        "R20": "C",
+        "R21": "C",
+        "R24": "B"
+      },
+      "nonselection_status": "SELECTED",
+      "rank_tuple": [
+        1,
+        [
+          0,
+          47.32,
+          16
+        ],
+        [
+          2,
+          7,
+          0
+        ]
+      ],
+      "survives_hard_gates": true,
+      "track": "Track_III_programmable_kernel_MD"
+    },
+    "SICONOS": {
+      "closure_key": null,
+      "failed_gates": [
+        "H2",
+        "H5"
+      ],
+      "gate_reasons": {
+        "H1": "C++ CMake core is cross-platform in principle; native Windows binary support not verified.",
+        "H2": "FAIL: no verified official native Windows prebuilt binary or PyPI wheel; source build with external LCP/QP solver dependencies. Eliminated independently by H5 on R13=E (native Coulomb friction LCP conflicts with smooth regularized friction).",
+        "H3": "CPU solver runs without CUDA; matrix R24=U (not E).",
+        "H4": "Not size-eliminated.",
+        "H5": "FAIL H5 (core custom physics / smooth friction / spin / integrator grades must be A, B or C, got D/E/U): R12=D, R13=E."
+      },
+      "gates": {
+        "H1": true,
+        "H2": false,
+        "H3": true,
+        "H4": true,
+        "H5": false
+      },
+      "matrix_grades_used": {
+        "R04": "C",
+        "R06": "C",
+        "R07": "B",
+        "R08": "C",
+        "R12": "D",
+        "R13": "E",
+        "R14": "B",
+        "R20": "C",
+        "R21": "D",
+        "R24": "U"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_I_scene_multibody_host"
+    },
+    "SOFA": {
+      "closure_key": null,
+      "failed_gates": [],
+      "gate_reasons": {
+        "H1": "Official SOFA v26.06.00 Win64 prebuilt archive runs natively on Windows.",
+        "H2": "Official GitHub release SOFA_v26.06.00 Win64 zip (219.43 MB) HTTP Range 206 verified from release-assets (E000509); prebuilt archive, no conda needed. Python-plugin availability inside archive to be verified at preflight if needed.",
+        "H3": "CPU mechanics framework runs without CUDA; matrix R24=B.",
+        "H4": "219.43 MB verified Win64 zip <= 1000 MB budget.",
+        "H5": "All H5 core rows in A/B/C: R04=B, R06=B, R12=B, R13=B, R14=C, R20=B."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": true,
+        "H4": true,
+        "H5": true
+      },
+      "matrix_grades_used": {
+        "R04": "B",
+        "R06": "B",
+        "R07": "A",
+        "R08": "C",
+        "R12": "B",
+        "R13": "B",
+        "R14": "C",
+        "R20": "B",
+        "R21": "C",
+        "R24": "B"
+      },
+      "nonselection_detail": {
+        "own_rank_tuple": [
+          2,
+          [
+            1,
+            2
+          ],
+          219.43
+        ],
+        "track_winner": "MuJoCo",
+        "winner_rank_tuple": [
+          0,
+          [
+            2,
+            2
+          ],
+          21.12
+        ]
+      },
+      "nonselection_status": "SURVIVED_GATES_BUT_RANKED_BELOW_TRACK_WINNER",
+      "rank_tuple": [
+        2,
+        [
+          1,
+          2
+        ],
+        219.43
+      ],
+      "survives_hard_gates": true,
+      "track": "Track_I_scene_multibody_host"
+    },
+    "Taichi": {
+      "closure_key": "taichi",
+      "failed_gates": [],
+      "gate_reasons": {
+        "H1": "Native cp312-win_amd64 wheel runs on Windows in isolated venv.",
+        "H2": "Official PyPI taichi==1.7.4 has cp312 wheel 83.31 MB (verified https://pypi.org/pypi/taichi/1.7.4/json); files.pythonhosted.org reachable via HTTP Range 206. No cp314 wheel (why Python 3.12 venv chosen).",
+        "H3": "CPU LLVM JIT backend runs without CUDA; matrix R24=B (CPU multithreaded kernels).",
+        "H4": "Official closure 97.72 MB, 8 dists, 0 sdist-only.",
+        "H5": "All H5 core rows in A/B/C: R04=C, R06=C, R12=C, R13=C, R14=C, R20=C."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": true,
+        "H4": true,
+        "H5": true
+      },
+      "matrix_grades_used": {
+        "R04": "C",
+        "R06": "C",
+        "R07": "C",
+        "R08": "C",
+        "R12": "C",
+        "R13": "C",
+        "R14": "C",
+        "R20": "C",
+        "R21": "C",
+        "R24": "B"
+      },
+      "nonselection_detail": {
+        "own_rank_tuple": [
+          1,
+          [
+            0,
+            97.72,
+            8
+          ],
+          [
+            2,
+            7,
+            0
+          ]
+        ],
+        "track_winner": "Quadrants",
+        "winner_rank_tuple": [
+          1,
+          [
+            0,
+            47.32,
+            16
+          ],
+          [
+            2,
+            7,
+            0
+          ]
+        ]
+      },
+      "nonselection_status": "SURVIVED_GATES_BUT_RANKED_BELOW_TRACK_WINNER",
+      "rank_tuple": [
+        1,
+        [
+          0,
+          97.72,
+          8
+        ],
+        [
+          2,
+          7,
+          0
+        ]
+      ],
+      "survives_hard_gates": true,
+      "track": "Track_III_programmable_kernel_MD"
+    },
+    "Warp": {
+      "closure_key": null,
+      "failed_gates": [
+        "H3"
+      ],
+      "gate_reasons": {
+        "H1": "Official warp-lang Windows wheel supports native Windows import.",
+        "H2": "Official PyPI warp-lang Windows binary wheel (survey 4.7).",
+        "H3": "FAIL via local parallel gate matrix R24=E: Warp GPU backend requires NVIDIA CUDA (absent on Intel Arc host), and official runtime.rst L48 documents local CPU backend execution as serial. Custom N<=4 kernel could run on CPU, but framework's documented local parallel capability on this machine is E. This gate judges local machine fit, not Warp on NVIDIA GPUs. FAILED H3.",
+        "H4": "Not size-eliminated.",
+        "H5": "All H5 core rows in A/B/C: R04=C, R06=C, R12=C, R13=C, R14=C, R20=C."
+      },
+      "gates": {
+        "H1": true,
+        "H2": true,
+        "H3": false,
+        "H4": true,
+        "H5": true
+      },
+      "matrix_grades_used": {
+        "R04": "C",
+        "R06": "C",
+        "R07": "C",
+        "R08": "C",
+        "R12": "C",
+        "R13": "C",
+        "R14": "C",
+        "R20": "C",
+        "R21": "C",
+        "R24": "E"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_III_programmable_kernel_MD"
+    },
+    "YADE": {
+      "closure_key": null,
+      "failed_gates": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "gate_reasons": {
+        "H1": "FAIL: official install targets Debian/Ubuntu Linux; Windows requires WSL2 (survey 4.9).",
+        "H2": "FAIL: Linux apt/distribution packages only; no official native Windows wheel or conda binary.",
+        "H3": "FAIL via local parallel gate matrix R24=E on this host. FAILED H3.",
+        "H4": "Not size-eliminated.",
+        "H5": "All H5 core rows in A/B/C: R04=C, R06=B, R12=C, R13=C, R14=B, R20=C."
+      },
+      "gates": {
+        "H1": false,
+        "H2": false,
+        "H3": false,
+        "H4": true,
+        "H5": true
+      },
+      "matrix_grades_used": {
+        "R04": "C",
+        "R06": "B",
+        "R07": "B",
+        "R08": "C",
+        "R12": "C",
+        "R13": "C",
+        "R14": "B",
+        "R20": "C",
+        "R21": "C",
+        "R24": "E"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_II_particle_DEM_MD_plugin"
+    },
+    "hoomd-rs": {
+      "closure_key": null,
+      "failed_gates": [
+        "H2"
+      ],
+      "gate_reasons": {
+        "H1": "Rust/MSVC targets Windows in principle.",
+        "H2": "FAIL: cargo/rustc NOT installed on host (local_toolchains.json); only source build of a Rust MD engine would be available, requiring a new toolchain install and full engine compilation (survey 5.4).",
+        "H3": "CPU MD runs without CUDA; matrix R24=C.",
+        "H4": "Not size-eliminated.",
+        "H5": "All H5 core rows in A/B/C: R04=B, R06=B, R12=B, R13=B, R14=B, R20=C."
+      },
+      "gates": {
+        "H1": true,
+        "H2": false,
+        "H3": true,
+        "H4": true,
+        "H5": true
+      },
+      "matrix_grades_used": {
+        "R04": "B",
+        "R06": "B",
+        "R07": "B",
+        "R08": "C",
+        "R12": "B",
+        "R13": "B",
+        "R14": "B",
+        "R20": "C",
+        "R21": "C",
+        "R24": "C"
+      },
+      "nonselection_status": "ELIMINATED_BY_HARD_GATES",
+      "survives_hard_gates": false,
+      "track": "Track_II_particle_DEM_MD_plugin"
+    }
+  },
+  "criteria_json_sha256": "9af0b67f7b54469690070c1caebf6ece9728f9a7380a742393ffeb2288770191",
+  "criteria_ledger_freeze_receipt": "CORRECTION E000532 (supersedes placeholder-token PROPOSAL E000530; criteria files byte-identical to hashes above)",
+  "criteria_md_sha256": "a5c510361f223f6be9ab7993f0376ca31f72275ddd75b43bcbe04effc4bc5b4d",
+  "criteria_version": "T012-phase4-selection-v1",
+  "run_verification_status": "ALL 18 external tools still NOT TESTED (selection is pre-experiment; no install or run has occurred).",
+  "selected_candidates": [
+    "LAMMPS",
+    "MuJoCo",
+    "Quadrants"
+  ],
+  "selection_date_utc": "2026-12-24T16:33:08.054530+00:00",
+  "target_python": {
+    "executable": "C:\\Users\\MY PC\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "reason": "Installed CPython 3.12.10 (MSC v.1943, VS2022 v143 ABI-compatible with local MSVC 14.44); native cp312 wheels exist for quadrants 1.6.0, taichi 1.7.4, jaxlib 0.12.2, while taichi 1.7.4 lacks cp314 wheels. All venvs isolated under runs/T012/a001/envs/.",
+    "version": "3.12.10"
+  },
+  "track_rankings": {
+    "Track_III_programmable_kernel_MD": {
+      "alphabetical_tiebreak_used": false,
+      "survivors_detail": [
+        {
+          "grades": {
+            "R04": "C",
+            "R06": "C",
+            "R07": "C",
+            "R08": "C",
+            "R12": "C",
+            "R13": "C",
+            "R14": "C",
+            "R20": "C",
+            "R21": "C",
+            "R24": "B"
+          },
+          "rank_tuple": [
+            1,
+            [
+              0,
+              47.32,
+              16
+            ],
+            [
+              2,
+              7,
+              0
+            ]
+          ],
+          "tool": "Quadrants"
+        },
+        {
+          "grades": {
+            "R04": "C",
+            "R06": "C",
+            "R07": "C",
+            "R08": "C",
+            "R12": "C",
+            "R13": "C",
+            "R14": "C",
+            "R20": "C",
+            "R21": "C",
+            "R24": "B"
+          },
+          "rank_tuple": [
+            1,
+            [
+              0,
+              97.72,
+              8
+            ],
+            [
+              2,
+              7,
+              0
+            ]
+          ],
+          "tool": "Taichi"
+        },
+        {
+          "grades": {
+            "R04": "B",
+            "R06": "B",
+            "R07": "C",
+            "R08": "B",
+            "R12": "C",
+            "R13": "C",
+            "R14": "C",
+            "R20": "C",
+            "R21": "C",
+            "R24": "C"
+          },
+          "rank_tuple": [
+            2,
+            [
+              0,
+              203.56,
+              71
+            ],
+            [
+              2,
+              4,
+              0
+            ]
+          ],
+          "tool": "JAX-MD"
+        }
+      ],
+      "survivors_ranked": [
+        "Quadrants",
+        "Taichi",
+        "JAX-MD"
+      ]
+    },
+    "Track_II_particle_DEM_MD_plugin": {
+      "alphabetical_tiebreak_used": false,
+      "survivors_detail": [
+        {
+          "grades": {
+            "R04": "B",
+            "R06": "B",
+            "R07": "B",
+            "R08": "B",
+            "R12": "B",
+            "R13": "B",
+            "R14": "B",
+            "R20": "C",
+            "R21": "C",
+            "R24": "B"
+          },
+          "rank_tuple": [
+            2,
+            0,
+            67.6
+          ],
+          "tool": "LAMMPS"
+        }
+      ],
+      "survivors_ranked": [
+        "LAMMPS"
+      ]
+    },
+    "Track_I_scene_multibody_host": {
+      "alphabetical_tiebreak_used": false,
+      "survivors_detail": [
+        {
+          "grades": {
+            "R04": "B",
+            "R06": "B",
+            "R07": "A",
+            "R08": "B",
+            "R12": "B",
+            "R13": "B",
+            "R14": "B",
+            "R20": "C",
+            "R21": "C",
+            "R24": "B"
+          },
+          "rank_tuple": [
+            0,
+            [
+              2,
+              2
+            ],
+            21.12
+          ],
+          "tool": "MuJoCo"
+        },
+        {
+          "grades": {
+            "R04": "B",
+            "R06": "B",
+            "R07": "A",
+            "R08": "C",
+            "R12": "B",
+            "R13": "B",
+            "R14": "C",
+            "R20": "B",
+            "R21": "C",
+            "R24": "B"
+          },
+          "rank_tuple": [
+            2,
+            [
+              1,
+              2
+            ],
+            219.43
+          ],
+          "tool": "SOFA"
+        }
+      ],
+      "survivors_ranked": [
+        "MuJoCo",
+        "SOFA"
+      ]
+    }
+  },
+  "track_winners": {
+    "Track_III_programmable_kernel_MD": "Quadrants",
+    "Track_II_particle_DEM_MD_plugin": "LAMMPS",
+    "Track_I_scene_multibody_host": "MuJoCo"
+  }
+}

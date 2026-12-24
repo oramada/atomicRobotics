@@ -1,0 +1,21 @@
+{
+  "task": "T011_a010_final_synthesis_config",
+  "sample_cap_scenario": 320,
+  "sample_cap_natural": 400,
+  "sample_cap_same_mixed": 1200,
+  "spin_tol_w": 0.01,
+  "early_spin_window_s": 0.0003125,
+  "pulse_switch_off_complete_s": 0.20,
+  "pulse_plateau_start_s": 0.15,
+  "fig02_mag_pos": 2000.0,
+  "fig02_mag_rad": 1000.0,
+  "h_m": 0.025,
+  "lam": 0.12,
+  "core_d_m": 0.035,
+  "core_d_over_h_sum": 0.7,
+  "source_attempts_for_runs": ["a006", "a008", "a009"],
+  "strict_seal_required_in_config": true,
+  "cred_table_metrics": ["mean_edge", "mean_r_delta", "shape_dev_norm", "scale", "e01_minus_e23"],
+  "cred_table_stat": "end",
+  "notes": "All positions and curves are plotted from real sealed trajectories. True-scale views use M_pos=1 and M_r=1. Magnified static figure fig02 uses M_pos=2000 on (p_on-p_off) and fig02 radius magnified uses M_r=100 via r_draw=h+M_r*(r-h), with banners stating exact factors."
+}

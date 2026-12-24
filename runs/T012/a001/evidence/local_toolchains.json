@@ -1,0 +1,85 @@
+{
+  "vs_x86_root": {
+    "exists": true,
+    "children": [
+      "18",
+      "2022",
+      "Installer",
+      "Shared"
+    ]
+  },
+  "vs_root": {
+    "exists": false
+  },
+  "llvm": {
+    "exists": false
+  },
+  "cmake": {
+    "exists": false
+  },
+  "msys64": {
+    "exists": false
+  },
+  "docker_desktop": {
+    "exists": true,
+    "children": [
+      "7zr.exe",
+      "com.docker.service",
+      "com.docker.service.config",
+      "com.docker.service.pdb",
+      "courgette64.exe",
+      "Docker Desktop Installer.exe",
+      "Docker Desktop Installer.exe.config",
+      "Docker Desktop Installer.pdb",
+      "Docker Desktop.exe",
+      "Docker.Core.dll",
+      "Docker.Core.pdb",
+      "DockerCli.exe",
+      "frontend",
+      "HttpOverStream.Client.dll",
+      "HttpOverStream.dll",
+      "HttpOverStream.NamedPipe.dll",
+      "HttpOverStream.Server.Owin.dll",
+      "InstallerCli.exe",
+      "InstallerCli.exe.config",
+      "InstallerCli.pdb"
+    ]
+  },
+  "msvc_cl_exe": [
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe"
+  ],
+  "vswhere_exists": true,
+  "vs_products": [
+    {
+      "name": "Visual Studio ???? 2022",
+      "version": "17.14.37411.7",
+      "path": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools"
+    }
+  ],
+  "vs_with_cpp_toolset": [
+    {
+      "name": "Visual Studio ???? 2022",
+      "path": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools"
+    }
+  ],
+  "wsl_status": "UNKNOWN: invoking wsl.exe blocked by sandbox policy-denied (error 8006); not retried",
+  "conda_dirs": [
+    "C:\\Users\\MY PC\\.anaconda",
+    "C:\\Users\\MY PC\\.conda"
+  ],
+  "cmake_bundled": [
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin\\cmake.exe"
+  ],
+  "ninja_bundled": [
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja\\ninja.exe"
+  ],
+  "vcvars64": [
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Auxiliary\\Build\\vcvars64.bat"
+  ],
+  "winsdk_lib_um": [
+    "C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\um\\x64"
+  ],
+  "winsdk_ucrt": [
+    "C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\ucrt\\x64"
+  ]
+}

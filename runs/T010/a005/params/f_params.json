@@ -1,0 +1,160 @@
+{
+  "T_full": 0.005,
+  "T_short": 0.0003125,
+  "attempt": "a005",
+  "common_solver": {
+    "newton_extra_bisect_max": 16,
+    "screen_min_step_denom_power": 20
+  },
+  "decision_rule": {
+    "otherwise": "stop after phase 1, report short-window results only, no full trajectory convergence claim",
+    "phase2_proceed_if": [
+      "all four short runs COMPLETED",
+      "short accepted mean k: F-B < F-A and F-C < F-B and F-D < F-A; median k same direction for F-B/F-C vs F-A",
+      "non-grid-cap friction constraint indeed active: max_k_friction on accepted short runs <= 1.0 and friction splits > 0",
+      "f_a_s prefix substeps/trajectory match sealed a010 c_g3 prefix within 1e-14 on t_end, k and all shared columns",
+      "projected full wall = short wall * 3.19 (2836/890 observed full/short substep ratio for F-A) <= 600 s per run and <= 1500 s total"
+    ]
+  },
+  "grids": [
+    {
+      "grid": 3,
+      "k_max": 7.8125e-05,
+      "lim_lambda": 0.05,
+      "lim_omega": 0.05,
+      "lim_rel_motion": 0.000625,
+      "n_nominal_cells": 64
+    },
+    {
+      "grid": 4,
+      "k_max": 3.90625e-05,
+      "lim_lambda": 0.025,
+      "lim_omega": 0.025,
+      "lim_rel_motion": 0.0003125,
+      "n_nominal_cells": 128
+    },
+    {
+      "grid": 5,
+      "k_max": 1.953125e-05,
+      "lim_lambda": 0.0125,
+      "lim_omega": 0.0125,
+      "lim_rel_motion": 0.00015625,
+      "n_nominal_cells": 256
+    },
+    {
+      "grid": 6,
+      "k_max": 9.765625e-06,
+      "lim_lambda": 0.00625,
+      "lim_omega": 0.00625,
+      "lim_rel_motion": 7.8125e-05,
+      "n_nominal_cells": 512
+    },
+    {
+      "grid": 7,
+      "k_max": 4.8828125e-06,
+      "lim_lambda": 0.003125,
+      "lim_omega": 0.003125,
+      "lim_rel_motion": 3.90625e-05,
+      "n_nominal_cells": 1024
+    }
+  ],
+  "part": "Stage 1B friction-limit refinement runs",
+  "phase1_short_runs": [
+    {
+      "T": 0.0003125,
+      "grid": 3,
+      "label": "F-A",
+      "lim_friction": 1.0,
+      "role": "short",
+      "run_id": "f_a_s"
+    },
+    {
+      "T": 0.0003125,
+      "grid": 3,
+      "label": "F-B",
+      "lim_friction": 0.5,
+      "role": "short",
+      "run_id": "f_b_s"
+    },
+    {
+      "T": 0.0003125,
+      "grid": 3,
+      "label": "F-C",
+      "lim_friction": 0.25,
+      "role": "short",
+      "run_id": "f_c_s"
+    },
+    {
+      "T": 0.0003125,
+      "grid": 4,
+      "label": "F-D",
+      "lim_friction": 0.5,
+      "role": "short",
+      "run_id": "f_d_s"
+    }
+  ],
+  "phase2_full_runs": [
+    {
+      "T": 0.005,
+      "grid": 3,
+      "label": "F-B",
+      "lim_friction": 0.5,
+      "role": "full",
+      "run_id": "f_b"
+    },
+    {
+      "T": 0.005,
+      "grid": 3,
+      "label": "F-C",
+      "lim_friction": 0.25,
+      "role": "full",
+      "run_id": "f_c"
+    },
+    {
+      "T": 0.005,
+      "grid": 4,
+      "label": "F-D",
+      "lim_friction": 0.5,
+      "role": "full",
+      "run_id": "f_d"
+    }
+  ],
+  "physics": {
+    "Gamma": 0.25,
+    "K": 20000.0,
+    "delta": 0.2,
+    "epsilon": 0.005,
+    "h": 0.025,
+    "lambda": 0.12,
+    "mu": 0.65,
+    "rho": 8.0
+  },
+  "reuse_full": {
+    "F-A": "T009 a010 c_g3 read-only (g3, lim 1.0, T 0.005)"
+  },
+  "solver": {
+    "dg_denom_min": 1e-28,
+    "event_max_depth": 10,
+    "newton_fd_floor": 0.001,
+    "newton_fd_rel": 1e-07,
+    "newton_max_iter": 25,
+    "newton_max_linesearch": 12,
+    "newton_tol": 1e-12,
+    "newton_v_floor": 0.05,
+    "newton_w_floor": 1.0
+  },
+  "source": {
+    "a010_c_g3_sha": "c818ee122622c94a7e917f584d0d12704bb34120efeb00a63b67fdc9a565d2ac",
+    "a010_c_g4_sha": "4651436265f5da166a4b182b8bcf4129194d940ffc476ad17a776ae51b344c0b",
+    "c_g3_substeps_sha": "05c1156fe99e83eb02624687a0c49b41a1a24328ada3ddfc943f2f7dd297b55c",
+    "c_g3_trajectory_sha": "7f60f583f2d8f509784d816b1bc74b6e9049e859b3ccd6e54493709102dd1af3",
+    "p1_params_sha256": "81701d5de414ad5dd946388e1772bfa65b64fb436b40dca5bc906bded6e95e7b"
+  },
+  "task": "T010",
+  "tolerances": {
+    "v": 0.001,
+    "w": 0.01,
+    "x": 1e-05,
+    "z": 1e-05
+  }
+}

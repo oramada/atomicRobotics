@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="455" viewBox="0 0 1120 455">
+<rect x="0" y="0" width="1120" height="455" fill="#ffffff"/>
+<text x="560" y="22" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#16283f">Class 2b MAGNIFIED POSITION DIFFERENCE: a006_b0_4S_pos_const_g3 at end</text>
+<text x="560" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" fill="#b3261e">p_draw = p_off + 2000*(p_on - p_off), M_pos = 2000; true max net displacement = 14.6001 um</text>
+<line x1="322.79" y1="224.29" x2="290.26" y2="264.56" stroke="#7d8a99" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="322.79" y1="224.29" x2="237.21" y2="217.25" stroke="#7d8a99" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="322.79" y1="224.29" x2="269.74" y2="293.90" stroke="#7d8a99" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="290.26" y1="264.56" x2="237.21" y2="217.25" stroke="#7d8a99" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="290.26" y1="264.56" x2="269.74" y2="293.90" stroke="#7d8a99" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="237.21" y1="217.25" x2="269.74" y2="293.90" stroke="#7d8a99" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="155.0" y="385.0" font-family="Arial,sans-serif" font-size="11" fill="#5a6878">dashed grey = off control (M_pos=1 on off)</text>
+<line x1="363.60" y1="199.77" x2="300.05" y2="278.44" stroke="#2c3e50" stroke-width="2.2"/>
+<line x1="363.60" y1="199.77" x2="196.40" y2="186.02" stroke="#2c3e50" stroke-width="2.2"/>
+<line x1="363.60" y1="199.77" x2="259.95" y2="335.77" stroke="#2c3e50" stroke-width="2.2"/>
+<line x1="300.05" y1="278.44" x2="196.40" y2="186.02" stroke="#2c3e50" stroke-width="2.2"/>
+<line x1="300.05" y1="278.44" x2="259.95" y2="335.77" stroke="#2c3e50" stroke-width="2.2"/>
+<line x1="196.40" y1="186.02" x2="259.95" y2="335.77" stroke="#2c3e50" stroke-width="2.2"/>
+<circle cx="300.05" cy="278.44" r="44.03" fill="#2b78c5" fill-opacity="0.38" stroke="#2b78c5" stroke-width="1.3"/>
+<circle cx="196.40" cy="186.02" r="44.03" fill="#2b78c5" fill-opacity="0.38" stroke="#2b78c5" stroke-width="1.3"/>
+<circle cx="363.60" cy="199.77" r="44.03" fill="#2b78c5" fill-opacity="0.38" stroke="#2b78c5" stroke-width="1.3"/>
+<circle cx="259.95" cy="335.77" r="44.03" fill="#2b78c5" fill-opacity="0.38" stroke="#2b78c5" stroke-width="1.3"/>
+<text x="363.6" y="203.8" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#111111">p0</text>
+<text x="300.1" y="282.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#111111">p1</text>
+<text x="196.4" y="190.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#111111">p2</text>
+<text x="259.9" y="339.8" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#111111">p3</text>
+<line x1="110.0" y1="115.0" x2="127.6" y2="115.0" stroke="#222222" stroke-width="2"/>
+<text x="110.0" y="109.0" font-family="Arial,sans-serif" font-size="10.5" fill="#222222">bar = 10 mm (17.6 px)</text>
+<text x="280.0" y="92.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#16283f">Magnified on positions + true-radii spheres</text>
+<text x="280.0" y="422.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#b3261e">DEFORMATION MAGNIFIED: M_pos = 2000, M_r = 1</text>
+<text x="280.0" y="440.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#333333">camera px/m = 1760 (auto-fit); bar shows exact 10 mm</text>
+<line x1="882.79" y1="224.29" x2="850.26" y2="264.56" stroke="#2c3e50" stroke-width="2.2"/>
+<line x1="882.79" y1="224.29" x2="797.21" y2="217.25" stroke="#2c3e50" stroke-width="2.2"/>
+<line x1="882.79" y1="224.29" x2="829.74" y2="293.90" stroke="#2c3e50" stroke-width="2.2"/>
+<line x1="850.26" y1="264.56" x2="797.21" y2="217.25" stroke="#2c3e50" stroke-width="2.2"/>
+<line x1="850.26" y1="264.56" x2="829.74" y2="293.90" stroke="#2c3e50" stroke-width="2.2"/>
+<line x1="797.21" y1="217.25" x2="829.74" y2="293.90" stroke="#2c3e50" stroke-width="2.2"/>
+<circle cx="850.26" cy="264.56" r="44.01" fill="#2b78c5" fill-opacity="0.38" stroke="#2b78c5" stroke-width="1.3"/>
+<circle cx="797.21" cy="217.25" r="44.01" fill="#2b78c5" fill-opacity="0.38" stroke="#2b78c5" stroke-width="1.3"/>
+<circle cx="882.79" cy="224.29" r="44.01" fill="#2b78c5" fill-opacity="0.38" stroke="#2b78c5" stroke-width="1.3"/>
+<circle cx="829.74" cy="293.90" r="44.01" fill="#2b78c5" fill-opacity="0.38" stroke="#2b78c5" stroke-width="1.3"/>
+<text x="882.8" y="228.3" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#111111">p0</text>
+<text x="850.3" y="268.6" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#111111">p1</text>
+<text x="797.2" y="221.3" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#111111">p2</text>
+<text x="829.7" y="297.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#111111">p3</text>
+<line x1="670.0" y1="115.0" x2="687.6" y2="115.0" stroke="#222222" stroke-width="2"/>
+<text x="670.0" y="109.0" font-family="Arial,sans-serif" font-size="10.5" fill="#222222">bar = 10 mm (17.6 px)</text>
+<text x="840.0" y="92.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#16283f">Off reference drawn at same camera px/m</text>
+<text x="840.0" y="422.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#2d6e35">Off geometry itself NOT magnified (M_pos=1 on off)</text>
+<text x="840.0" y="440.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#333333">compare wireframe direction, NOT absolute proportions</text>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "criteria_version": "T012-phase4-selection-v1",
+  "frozen_before_selection": true,
+  "python_target": {
+    "version": "3.12.10",
+    "executable": "C:\\Users\\MY PC\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "reason": "Installed CPython 3.12.10 (MSC v.1943, VS2022 v143 ABI-compatible with local MSVC 14.44); native cp312 wheels exist for quadrants 1.6.0, taichi 1.7.4, jaxlib 0.12.2, while taichi 1.7.4 lacks cp314 wheels. All venvs isolated under runs/T012/a001/envs/."
+  },
+  "grade_order": {"A": 0, "B": 1, "C": 2, "D": 3, "E": 4, "U": 5},
+  "core_physics_rows": ["R04", "R06", "R07", "R08", "R12", "R13", "R14"],
+  "tracks": {
+    "Track_I_scene_multibody_host": ["MuJoCo", "Chrono", "SOFA", "PhysX", "IsaacSim", "Genesis", "SICONOS"],
+    "Track_II_particle_DEM_MD_plugin": ["LAMMPS", "HOOMD", "YADE", "LIGGGHTS", "MercuryDPM", "hoomd-rs"],
+    "Track_III_programmable_kernel_MD": ["Taichi", "Quadrants", "JAX-MD", "Warp", "Newton"]
+  },
+  "track_assignment_note": "Disjoint partition of all 18 external matrix tools (SelfDev excluded from external candidate selection and used only as contextual/historical comparator, never as ground truth). Newton is placed in Track III as a Warp-kernel solver framework; if placed in Track I it still fails H3 and H5, so assignment cannot affect selection.",
+  "hard_gates": {
+    "H1_native_windows_isolated": "local_facts.native_windows_isolated == true: can execute custom physics natively on Windows 11 x86_64 without WSL, Linux VM, or Docker, and install/extract entirely under runs/T012/a001/envs/ without admin rights or system-wide modification.",
+    "H2_reachable_dist_and_toolchain": "local_facts.reachable_dist_and_toolchain == true: official binary wheel or official prebuilt Windows archive downloadable from a host-verified reachable URL (files.pythonhosted.org HTTP 206 or GitHub release-assets HTTP 206 per E000509), OR official source whose single-plugin build uses already-installed MSVC 2022 BuildTools 17.14 against prebuilt import library (LAMMPS model). Full engine source rebuilds, conda-only packages (conda.anaconda.org returned HTTP 403), unrelated/placeholder PyPI names, and missing compiler toolchains (Rust cargo/rustc not installed) fail H2.",
+    "H3_local_hardware_parallel_no_cuda": "local_facts.runs_without_cuda_for_custom_model == true AND matrix[tool]['R24'] != 'E': custom force loop runs on local CPU or Intel Arc 130T without NVIDIA CUDA/RTX, AND local matrix R24 grade is not E (excludes serial-only local runtimes). Explicitly judges local Phase 4 testability, NOT whether CUDA-only tools would perform well on external NVIDIA GPUs.",
+    "H4_isolated_size_budget": "local_facts.size_within_budget == true: interface download <= 1000 MB and unpacked footprint <= 3.0 GB, no multi-GB platform SDK or multi-GB dependency set, fits isolated venv/directory budget.",
+    "H5_physics_integration_floor": "For every row in H5_rows = ['R04','R06','R12','R13','R14','R20'], frozen Phase 3 matrix grade is in ['A','B','C'] (never D = core rewrite, E = incompatible, or U = unverified fork interface). R20 check requires ability to run custom time-stepping / adaptive bisection rather than a non-replaceable internal engine stepper; R13 requires smooth regularized friction (not native Coulomb stick-slip LCP substitution)."
+  },
+  "H5_rows": ["R04", "R06", "R12", "R13", "R14", "R20"],
+  "H5_allowed_grades": ["A", "B", "C"],
+  "track_ranking": {
+    "Track_I_scene_multibody_host": [
+      {"key": "I1_core_physics_C_count", "direction": "asc", "rule": "Count of grade 'C' on core_physics_rows (R04,R06,R07,R08,R12,R13,R14); smaller is better because Scope A physics should be config (A) or local extension (B), not large surrounding custom rebuild (C)."},
+      {"key": "I2_integrator_grades", "direction": "asc_tuple", "rule": "Tuple (grade_order[R20], grade_order[R21]); smaller is better (easier custom time-stepping and independent integrators)."},
+      {"key": "I3_official_download_mb", "direction": "asc", "rule": "Official install download size in MB (closure total_download_mb for pip seeds where computed, else verified archive size_mb from local_facts.install_download_mb); smaller is better."}
+    ],
+    "Track_II_particle_DEM_MD_plugin": [
+      {"key": "II1_integrator_grade", "direction": "asc", "rule": "grade_order[R20]; smaller is better."},
+      {"key": "II2_core_physics_C_count", "direction": "asc", "rule": "Count of grade 'C' on core_physics_rows; smaller is better."},
+      {"key": "II3_official_download_mb", "direction": "asc", "rule": "Official install download size in MB (closure total_download_mb or local_facts.install_download_mb); smaller is better."}
+    ],
+    "Track_III_programmable_kernel_MD": [
+      {"key": "T31_local_parallel_grade", "direction": "asc", "rule": "grade_order[R24] on local machine (A < B < C < D < E); rewards local CPU multithreading / local non-CUDA GPU parallelism over weaker local parallel grades."},
+      {"key": "T32_official_dep_closure_cost", "direction": "asc_tuple", "rule": "Tuple (n_sdist_only_packages, total_official_download_mb, n_distributions) from official_dep_closures_py312.json for plain 'pip install <pkg>==<ver>' closure on Python 3.12 win_amd64 WITHOUT --no-deps pruning; smaller is better. Rationale: standard official environment, zero source-only builds preferred, smaller downloads and fewer transitive packages preferred. Custom N<=4 loops use exact all-pairs enumeration (<=6 pairs), so built-in MD neighbor-list convenience does not justify heavy unrelated dependency closures."},
+      {"key": "T33_integrator_and_physics_tiebreak", "direction": "asc_tuple", "rule": "Tuple (grade_order[R20], count_C_on_core_physics_rows, count_A_on_core_physics_rows negated as -count_A); smaller is better."}
+    ]
+  },
+  "selection_rule": {
+    "method": "Track-based winner selection (one winner per track) rather than a global weighted total score, so strong engineering scores can never hide a critical physics or integrator incompatibility. Select the top-ranked survivor of each track that has at least one survivor, subject to a maximum of 3 external candidates overall (prompt allows 2-3). Expected number of selected candidates is bounded above by 3 by construction (3 tracks).",
+    "tie_handling": "If two candidates tie on ALL predeclared track ranking tuple elements, break tie deterministically by alphabetical order of matrix tool name and record that tie explicitly in phase4_selection.md.",
+    "no_posthoc_edits": "After ledger PROPOSAL records the SHA256 of this JSON and the companion .md, weights/gates/rows may NOT be changed in response to computed rankings. Any bug fix must use a new versioned file and CORRECTION entry preserving the original."
+  }
+}

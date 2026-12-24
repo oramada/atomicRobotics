@@ -1,0 +1,7 @@
+run_a009,run_a006,n_a009,n_a006,n_common,max_x_diff,max_z_diff,bit_identical
+r4_4S_off_g1,b0_4S_off_g1,161,161,161,0.0,0.0,True
+r4_4S_off_g2,b0_4S_off_g2,321,321,321,0.0,0.0,True
+r4_4S_off_g3,b0_4S_off_g3,641,641,641,0.0,0.0,True
+r4_4S_pos_const_g1,b0_4S_pos_const_g1,161,161,161,0.0,0.0,True
+r4_4S_pos_const_g2,b0_4S_pos_const_g2,321,321,321,0.0,0.0,True
+r4_4S_pos_const_g3,b0_4S_pos_const_g3,641,641,641,0.0,0.0,True

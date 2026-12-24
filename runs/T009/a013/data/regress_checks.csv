@@ -1,0 +1,118 @@
+check,value,threshold,passed,note
+sym_exp2_mirror_x,1.3600199190897827e-15,1e-09,True,baseline 3.217e-15
+sym_exp2_mirror_v,3.5964287103951165e-13,1e-08,True,baseline 3.433e-13
+sym_exp2_mirror_w,0.0,1e-07,True,baseline 0.000e+00
+sym_exp2_mirror_z,2.438557168693567e-13,1e-09,True,baseline 1.765e-14
+sym_exp4_c3_x,9.635695019660773e-14,1e-09,True,baseline 5.668e-14
+sym_exp4_c3_v,1.1702930291512814e-11,1e-08,True,baseline 6.906e-12
+sym_exp4_c3_w,7.913597905939745e-10,1e-07,True,baseline 4.260e-10
+sym_exp4_c3_z,3.331107091553154e-13,1e-09,True,baseline 2.001e-13
+sym_exp4_side,1.6116274981214929e-13,1e-09,True,baseline 9.819e-14
+sym_exp4_com_pos,2.872642482307744e-17,1e-10,True,baseline 2.878e-17
+sym_exp4_com_vel,1.2067204447300894e-15,1e-09,True,baseline 1.207e-15
+exp1_far_particle_displacement,0.0,1e-10,True,v 0.00e+00 w 0.00e+00 z 0.00e+00
+exp1_cand_g3_vs_base_g3_x,3.662335894506549e-08,1e-05,True,
+exp1_cand_g2_vs_g3_x,6.138616718703595e-08,1e-05,True,
+exp1_cand_g3_vs_base_g3_v,2.7156928663702308e-06,0.001,True,
+exp1_cand_g2_vs_g3_v,3.986910323653594e-06,0.001,True,
+exp1_cand_g3_vs_base_g3_w,5.993014371293611e-05,0.01,True,
+exp1_cand_g2_vs_g3_w,1.0899633444484766e-05,0.01,True,
+exp1_cand_g3_vs_base_g3_z,2.5248600381526875e-08,1e-05,True,
+exp1_cand_g2_vs_g3_z,8.040811230903935e-08,1e-05,True,
+health_status_reg_exp2_fric_g3,COMPLETED,COMPLETED,True,
+health_newton_resid_reg_exp2_fric_g3,9.788356134827483e-13,1e-12,True,newton_fail 0
+health_energy_gap_reg_exp2_fric_g3,3.780985669953746e-17,1e-10,True,
+health_R_disc_reg_exp2_fric_g3,4.129981524914055e-17,1e-10,True,
+health_min_d_reg_exp2_fric_g3,0.0496872462778206,0.035,True,
+health_zmax_reg_exp2_fric_g3,0.006718722735110207,1.0,True,
+health_status_reg_exp4_fric_g3,COMPLETED,COMPLETED,True,
+health_newton_resid_reg_exp4_fric_g3,9.918021107814104e-13,1e-12,True,newton_fail 0
+health_energy_gap_reg_exp4_fric_g3,8.700722434196173e-18,1e-10,True,
+health_R_disc_reg_exp4_fric_g3,1.0805959167878722e-16,1e-10,True,
+health_min_d_reg_exp4_fric_g3,0.04953378747169991,0.035,True,
+health_zmax_reg_exp4_fric_g3,0.006179057371078517,1.0,True,
+health_status_reg_exp6_fric_g2,COMPLETED,COMPLETED,True,
+health_newton_resid_reg_exp6_fric_g2,9.794645058860057e-13,1e-12,True,newton_fail 10
+health_energy_gap_reg_exp6_fric_g2,3.622865794525049e-18,1e-10,True,
+health_R_disc_reg_exp6_fric_g2,2.25491554632275e-18,1e-10,True,
+health_min_d_reg_exp6_fric_g2,0.0499809701211895,0.035,True,
+health_zmax_reg_exp6_fric_g2,0.15506171628493035,1.0,True,
+health_status_reg_exp6_fric_g3,COMPLETED,COMPLETED,True,
+health_newton_resid_reg_exp6_fric_g3,9.974944410962499e-13,1e-12,True,newton_fail 6
+health_energy_gap_reg_exp6_fric_g3,2.4246318115154347e-20,1e-10,True,
+health_R_disc_reg_exp6_fric_g3,5.712894776456659e-18,1e-10,True,
+health_min_d_reg_exp6_fric_g3,0.0499809684677071,0.035,True,
+health_zmax_reg_exp6_fric_g3,0.15506166895880635,1.0,True,
+health_status_reg_exp1_fric_g2,COMPLETED,COMPLETED,True,
+health_newton_resid_reg_exp1_fric_g2,9.677062642337627e-13,1e-12,True,newton_fail 0
+health_energy_gap_reg_exp1_fric_g2,5.80658026001768e-17,1e-10,True,
+health_R_disc_reg_exp1_fric_g2,1.0059209358628152e-16,1e-10,True,
+health_min_d_reg_exp1_fric_g2,0.04946365904902587,0.035,True,
+health_zmax_reg_exp1_fric_g2,0.002864668822728676,1.0,True,
+health_status_reg_exp1_fric_g3,COMPLETED,COMPLETED,True,
+health_newton_resid_reg_exp1_fric_g3,9.98651230136773e-13,1e-12,True,newton_fail 0
+health_energy_gap_reg_exp1_fric_g3,2.2733347864768716e-16,1e-10,True,
+health_R_disc_reg_exp1_fric_g3,9.159815228325424e-17,1e-10,True,
+health_min_d_reg_exp1_fric_g3,0.04946369711285114,0.035,True,
+health_zmax_reg_exp1_fric_g3,0.0028645030394642687,1.0,True,
+health_status_reg_r1_base_g3,COMPLETED,COMPLETED,True,
+health_newton_resid_reg_r1_base_g3,7.276330235256781e-13,1e-12,True,newton_fail 0
+health_energy_gap_reg_r1_base_g3,9.488801888321574e-15,1e-10,True,
+health_R_disc_reg_r1_base_g3,3.0318613371731864e-15,1e-10,True,
+health_min_d_reg_r1_base_g3,0.04602130112288893,0.035,True,
+health_zmax_reg_r1_base_g3,0.043078377634183276,1.0,True,
+health_status_reg_r1_base_g4,COMPLETED,COMPLETED,True,
+health_newton_resid_reg_r1_base_g4,9.682460855700483e-13,1e-12,True,newton_fail 0
+health_energy_gap_reg_r1_base_g4,5.458285733117574e-14,1e-10,True,
+health_R_disc_reg_r1_base_g4,2.7760768237788312e-15,1e-10,True,
+health_min_d_reg_r1_base_g4,0.04602102901209494,0.035,True,
+health_zmax_reg_r1_base_g4,0.043080629245273894,1.0,True,
+health_status_reg_r1_fric_g3,COMPLETED,COMPLETED,True,
+health_newton_resid_reg_r1_fric_g3,9.755085199048812e-13,1e-12,True,newton_fail 0
+health_energy_gap_reg_r1_fric_g3,1.060802379097836e-14,1e-10,True,
+health_R_disc_reg_r1_fric_g3,2.1827658251944476e-15,1e-10,True,
+health_min_d_reg_r1_fric_g3,0.046021008525231166,0.035,True,
+health_zmax_reg_r1_fric_g3,0.04308032550249466,1.0,True,
+health_status_reg_r1_fric_g4,COMPLETED,COMPLETED,True,
+health_newton_resid_reg_r1_fric_g4,9.755085199048812e-13,1e-12,True,newton_fail 0
+health_energy_gap_reg_r1_fric_g4,8.336208242795684e-14,1e-10,True,
+health_R_disc_reg_r1_fric_g4,2.9845041233796635e-15,1e-10,True,
+health_min_d_reg_r1_fric_g4,0.046021008525231166,0.035,True,
+health_zmax_reg_r1_fric_g4,0.04308032550249466,1.0,True,
+strict_zero_newton_fail_reg_exp2_fric_g3,0,0,True,baseline_compare_required_for_exp6
+strict_zero_newton_fail_reg_exp4_fric_g3,0,0,True,baseline_compare_required_for_exp6
+strict_zero_newton_fail_reg_exp6_fric_g2,10,0,False,baseline_compare_required_for_exp6
+strict_zero_newton_fail_reg_exp6_fric_g3,6,0,False,baseline_compare_required_for_exp6
+strict_zero_newton_fail_reg_exp1_fric_g2,0,0,True,baseline_compare_required_for_exp6
+strict_zero_newton_fail_reg_exp1_fric_g3,0,0,True,baseline_compare_required_for_exp6
+strict_zero_newton_fail_reg_r1_base_g3,0,0,True,baseline_compare_required_for_exp6
+strict_zero_newton_fail_reg_r1_base_g4,0,0,True,baseline_compare_required_for_exp6
+strict_zero_newton_fail_reg_r1_fric_g3,0,0,True,baseline_compare_required_for_exp6
+strict_zero_newton_fail_reg_r1_fric_g4,0,0,True,baseline_compare_required_for_exp6
+no_new_newton_fail_vs_base_exp2_symmetric_squeeze,0,0,True,baseline 0
+no_new_newton_fail_vs_base_exp4_triangle_contraction,0,0,True,baseline 0
+no_new_newton_fail_vs_base_exp6_broadcast_drive,6,6,True,baseline 6
+no_new_newton_fail_vs_base_exp1_enter,0,0,True,baseline 0
+cost_sub_ratio_exp2_symmetric_squeeze,1.5785714285714285,2.0,True,wall_ratio 2.211
+cost_wall_ratio_exp2_symmetric_squeeze,2.2113798011932273,3.0,True,sub_ratio 1.579
+cost_sub_ratio_exp4_triangle_contraction,1.7489214840379637,2.0,True,wall_ratio 3.224
+cost_wall_ratio_exp4_triangle_contraction,3.224394903390314,3.0,False,sub_ratio 1.749
+cost_sub_ratio_exp6_broadcast_drive,1.0,2.0,True,wall_ratio 1.439
+cost_wall_ratio_exp6_broadcast_drive,1.4389464428259173,3.0,True,sub_ratio 1.000
+cost_sub_ratio_exp1_enter,1.4541176470588235,2.0,True,wall_ratio 3.065
+cost_wall_ratio_exp1_enter,3.0648165722569964,3.0,False,sub_ratio 1.454
+exp6_cand_g2_vs_g3_dense_x,1.3790574399514998e-08,1e-05,True,
+exp6_cand_g3_vs_base_g3_dense_x,0.0,1e-05,True,
+exp6_cand_g2_vs_g3_dense_v,1.174941528296648e-06,0.001,True,
+exp6_cand_g3_vs_base_g3_dense_v,0.0,0.001,True,
+exp6_cand_g2_vs_g3_dense_w,2.016448549996123e-06,0.01,True,
+exp6_cand_g3_vs_base_g3_dense_w,0.0,0.01,True,
+exp6_cand_g2_vs_g3_dense_z,7.341778706516968e-08,1e-05,True,
+exp6_cand_g3_vs_base_g3_dense_z,0.0,1e-05,True,
+R1_cand_g3_vs_g4_dense_x,2.0768223274677323e-09,1e-05,True,
+R1_cand_g3_vs_g4_dense_v,2.8219647370945053e-08,0.001,True,
+R1_cand_g3_vs_g4_dense_w,3.7744254633747105e-13,0.01,True,
+R1_cand_g3_vs_g4_dense_z,3.31265949437687e-08,1e-05,True,
+R1_activity_all3_contact,1372,0,True,max_spin 24.84 D_ct 5.502e-06 exits 3
+R1_activity_friction_work,5.501936424052085e-06,0.0,True,
+R1_activity_spin,24.840535041998006,0.001,True,

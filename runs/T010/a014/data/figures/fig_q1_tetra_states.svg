@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+<rect x="0" y="0" width="1000" height="450" fill="#ffffff"/>
+<text x="500" y="26" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#111">Q1 symmetric tetrahedron contraction (G3, true scale, centred on geometric centre)</text>
+<rect x="20" y="46" width="228" height="308" fill="#fafafa" stroke="#cccccc"/>
+<line x1="148.17" y1="209.37" x2="66.48" y2="269.81" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="148.17" y1="209.37" x2="213.52" y2="261.98" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="148.17" y1="209.37" x2="131.83" y2="138.84" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="66.48" y1="269.81" x2="213.52" y2="261.98" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="66.48" y1="269.81" x2="131.83" y2="138.84" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="213.52" y1="261.98" x2="131.83" y2="138.84" stroke="#1f77b4" stroke-width="2.00"/>
+<circle cx="148.17" cy="209.37" r="3.2" fill="#d62728"/>
+<text x="153.17" y="205.37" font-family="Arial" font-size="11" fill="#111">A</text>
+<circle cx="66.48" cy="269.81" r="3.2" fill="#d62728"/>
+<text x="61.48" y="265.81" font-family="Arial" font-size="11" fill="#111">B</text>
+<circle cx="213.52" cy="261.98" r="3.2" fill="#d62728"/>
+<text x="218.52" y="257.98" font-family="Arial" font-size="11" fill="#111">C</text>
+<circle cx="131.83" cy="138.84" r="3.2" fill="#d62728"/>
+<text x="126.83" y="134.84" font-family="Arial" font-size="11" fill="#111">D</text>
+<text x="140.00" y="66" text-anchor="middle" font-family="Arial" font-size="12" fill="#111">t = 0 (all q = 0.96)  t = 0.0000 ms</text>
+<text x="140.00" y="358" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">mean edge 48.0000 mm, spread 0.0e+00</text>
+<rect x="260" y="46" width="228" height="308" fill="#fafafa" stroke="#cccccc"/>
+<line x1="388.25" y1="209.26" x2="305.76" y2="270.31" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="388.25" y1="209.26" x2="454.24" y2="262.39" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="388.25" y1="209.26" x2="371.75" y2="138.04" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="305.76" y1="270.31" x2="454.24" y2="262.39" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="305.76" y1="270.31" x2="371.75" y2="138.04" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="454.24" y1="262.39" x2="371.75" y2="138.04" stroke="#1f77b4" stroke-width="2.00"/>
+<circle cx="388.25" cy="209.26" r="3.2" fill="#d62728"/>
+<text x="393.25" y="205.26" font-family="Arial" font-size="11" fill="#111">A</text>
+<circle cx="305.76" cy="270.31" r="3.2" fill="#d62728"/>
+<text x="300.76" y="266.31" font-family="Arial" font-size="11" fill="#111">B</text>
+<circle cx="454.24" cy="262.39" r="3.2" fill="#d62728"/>
+<text x="459.24" y="258.39" font-family="Arial" font-size="11" fill="#111">C</text>
+<circle cx="371.75" cy="138.04" r="3.2" fill="#d62728"/>
+<text x="366.75" y="134.04" font-family="Arial" font-size="11" fill="#111">D</text>
+<text x="380.00" y="66" text-anchor="middle" font-family="Arial" font-size="12" fill="#111">contraction  t = 0.7812 ms</text>
+<text x="380.00" y="358" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">mean edge 48.4744 mm, spread 1.4e-15</text>
+<rect x="500" y="46" width="228" height="308" fill="#fafafa" stroke="#cccccc"/>
+<line x1="628.48" y1="208.97" x2="543.72" y2="271.68" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="628.48" y1="208.97" x2="696.28" y2="263.55" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="628.48" y1="208.97" x2="611.52" y2="135.80" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="543.72" y1="271.68" x2="696.28" y2="263.55" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="543.72" y1="271.68" x2="611.52" y2="135.80" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="696.28" y1="263.55" x2="611.52" y2="135.80" stroke="#1f77b4" stroke-width="2.00"/>
+<circle cx="628.48" cy="208.97" r="3.2" fill="#d62728"/>
+<text x="633.48" y="204.97" font-family="Arial" font-size="11" fill="#111">A</text>
+<circle cx="543.72" cy="271.68" r="3.2" fill="#d62728"/>
+<text x="538.72" y="267.68" font-family="Arial" font-size="11" fill="#111">B</text>
+<circle cx="696.28" cy="263.55" r="3.2" fill="#d62728"/>
+<text x="701.28" y="259.55" font-family="Arial" font-size="11" fill="#111">C</text>
+<circle cx="611.52" cy="135.80" r="3.2" fill="#d62728"/>
+<text x="606.52" y="131.80" font-family="Arial" font-size="11" fill="#111">D</text>
+<text x="620.00" y="66" text-anchor="middle" font-family="Arial" font-size="12" fill="#111">just before contact exit  t = 1.5625 ms</text>
+<text x="620.00" y="358" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">mean edge 49.8013 mm, spread 2.5e-15</text>
+<rect x="740" y="46" width="228" height="308" fill="#fafafa" stroke="#cccccc"/>
+<line x1="869.56" y1="207.55" x2="773.94" y2="278.31" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="869.56" y1="207.55" x2="946.06" y2="269.14" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="869.56" y1="207.55" x2="850.44" y2="125.00" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="773.94" y1="278.31" x2="946.06" y2="269.14" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="773.94" y1="278.31" x2="850.44" y2="125.00" stroke="#1f77b4" stroke-width="2.00"/>
+<line x1="946.06" y1="269.14" x2="850.44" y2="125.00" stroke="#1f77b4" stroke-width="2.00"/>
+<circle cx="869.56" cy="207.55" r="3.2" fill="#d62728"/>
+<text x="874.56" y="203.55" font-family="Arial" font-size="11" fill="#111">A</text>
+<circle cx="773.94" cy="278.31" r="3.2" fill="#d62728"/>
+<text x="768.94" y="274.31" font-family="Arial" font-size="11" fill="#111">B</text>
+<circle cx="946.06" cy="269.14" r="3.2" fill="#d62728"/>
+<text x="951.06" y="265.14" font-family="Arial" font-size="11" fill="#111">C</text>
+<circle cx="850.44" cy="125.00" r="3.2" fill="#d62728"/>
+<text x="845.44" y="121.00" font-family="Arial" font-size="11" fill="#111">D</text>
+<text x="860.00" y="66" text-anchor="middle" font-family="Arial" font-size="12" fill="#111">t = 5 ms (cohesion)  t = 5.0000 ms</text>
+<text x="860.00" y="358" text-anchor="middle" font-family="Arial" font-size="10" fill="#444">mean edge 56.1882 mm, spread 3.5e-14</text>
+<line x1="24" y1="408" x2="85.64" y2="408" stroke="#111" stroke-width="3"/>
+<text x="91.64" y="412" font-family="Arial" font-size="10" fill="#111">scale bar 20 mm (true scale, no magnification)</text>
+<text x="24" y="434" font-family="Arial" font-size="10" fill="#333">Edges all equal within 3.5e-14 relative; no rotation; panels centred on the geometric centre; true scale (no magnification).</text>
+</svg>

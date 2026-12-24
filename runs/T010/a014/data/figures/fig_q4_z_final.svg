@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470">
+<rect width="920" height="470" fill="#fff"/>
+<text x="460" y="26" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold">Final internal state z (x 1e-4) per particle at t = 5 ms (G3)</text>
+<line x1="80" y1="400.0" x2="900" y2="400.0" stroke="#e2e2e2"/>
+<text x="74" y="403.0" text-anchor="end" font-family="Arial" font-size="10" fill="#333">0</text>
+<line x1="80" y1="332.0" x2="900" y2="332.0" stroke="#e2e2e2"/>
+<text x="74" y="335.0" text-anchor="end" font-family="Arial" font-size="10" fill="#333">1.463</text>
+<line x1="80" y1="264.0" x2="900" y2="264.0" stroke="#e2e2e2"/>
+<text x="74" y="267.0" text-anchor="end" font-family="Arial" font-size="10" fill="#333">2.926</text>
+<line x1="80" y1="196.0" x2="900" y2="196.0" stroke="#e2e2e2"/>
+<text x="74" y="199.0" text-anchor="end" font-family="Arial" font-size="10" fill="#333">4.388</text>
+<line x1="80" y1="128.0" x2="900" y2="128.0" stroke="#e2e2e2"/>
+<text x="74" y="131.0" text-anchor="end" font-family="Arial" font-size="10" fill="#333">5.851</text>
+<line x1="80" y1="60.0" x2="900" y2="60.0" stroke="#e2e2e2"/>
+<text x="74" y="63.0" text-anchor="end" font-family="Arial" font-size="10" fill="#333">7.314</text>
+<line x1="80" y1="400" x2="900" y2="400" stroke="#333"/>
+<text x="18" y="230" font-family="Arial" font-size="11" fill="#222" transform="rotate(-90 18 230)">z x 1e-4</text>
+<rect x="94.0" y="400.0" width="44.1" height="11747.5" fill="#1f77b4"/>
+<text x="117.1" y="397.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 117.1 397.0)">-252.7</text>
+<rect x="140.1" y="400.0" width="44.1" height="11747.5" fill="#d62728"/>
+<text x="163.2" y="397.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 163.2 397.0)">-252.7</text>
+<rect x="186.2" y="400.0" width="44.1" height="11747.5" fill="#2ca02c"/>
+<text x="209.3" y="397.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 209.3 397.0)">-252.7</text>
+<rect x="232.4" y="400.0" width="44.1" height="11747.5" fill="#ff7f0e"/>
+<text x="255.4" y="397.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 255.4 397.0)">-252.7</text>
+<text x="187.2" y="416" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">S1 contacting</text>
+<rect x="296.5" y="400.0" width="44.1" height="11524.3" fill="#1f77b4"/>
+<text x="319.6" y="397.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 319.6 397.0)">-247.9</text>
+<rect x="342.6" y="400.0" width="44.1" height="11524.3" fill="#d62728"/>
+<text x="365.7" y="397.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 365.7 397.0)">-247.9</text>
+<rect x="388.8" y="400.0" width="44.1" height="22270.1" fill="#2ca02c"/>
+<text x="411.8" y="397.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 411.8 397.0)">-479.1</text>
+<rect x="434.9" y="400.0" width="44.1" height="22270.1" fill="#ff7f0e"/>
+<text x="457.9" y="397.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 457.9 397.0)">-479.1</text>
+<text x="389.8" y="416" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">D1 contacting</text>
+<rect x="499.0" y="168.0" width="44.1" height="232.0" fill="#1f77b4"/>
+<text x="522.1" y="165.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 522.1 165.0)">4.99</text>
+<rect x="545.1" y="168.0" width="44.1" height="232.0" fill="#d62728"/>
+<text x="568.2" y="165.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 568.2 165.0)">4.99</text>
+<rect x="591.2" y="168.0" width="44.1" height="232.0" fill="#2ca02c"/>
+<text x="614.3" y="165.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 614.3 165.0)">4.99</text>
+<rect x="637.4" y="168.0" width="44.1" height="232.0" fill="#ff7f0e"/>
+<text x="660.4" y="165.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 660.4 165.0)">4.99</text>
+<text x="592.2" y="416" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">S1F non-contact</text>
+<rect x="701.5" y="168.0" width="44.1" height="232.0" fill="#1f77b4"/>
+<text x="724.6" y="165.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 724.6 165.0)">4.99</text>
+<rect x="747.6" y="168.0" width="44.1" height="232.0" fill="#d62728"/>
+<text x="770.7" y="165.0" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 770.7 165.0)">4.99</text>
+<rect x="793.8" y="111.9" width="44.1" height="288.1" fill="#2ca02c"/>
+<text x="816.8" y="108.9" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 816.8 108.9)">6.198</text>
+<rect x="839.9" y="111.9" width="44.1" height="288.1" fill="#ff7f0e"/>
+<text x="862.9" y="108.9" text-anchor="middle" font-family="Arial" font-size="8.5" fill="#222" transform="rotate(-90 862.9 108.9)">6.198</text>
+<text x="794.8" y="416" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">D1F non-contact</text>
+<rect x="90" y="39" width="11" height="11" fill="#1f77b4"/>
+<text x="105" y="48" font-family="Arial" font-size="10">p0</text>
+<rect x="134" y="39" width="11" height="11" fill="#d62728"/>
+<text x="149" y="48" font-family="Arial" font-size="10">p1</text>
+<rect x="178" y="39" width="11" height="11" fill="#2ca02c"/>
+<text x="193" y="48" font-family="Arial" font-size="10">p2</text>
+<rect x="222" y="39" width="11" height="11" fill="#ff7f0e"/>
+<text x="237" y="48" font-family="Arial" font-size="10">p3</text>
+<text x="24" y="456" font-family="Arial" font-size="10" fill="#333">S1F: all four equal +4.9896e-4; D1F: p0,p1 +4.9896e-4, p2,p3 +6.1982e-4; contacting S1 all -2.527e-2, D1 S -2.479e-2, D -4.791e-2.</text>
+</svg>

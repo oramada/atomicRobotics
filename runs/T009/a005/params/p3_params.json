@@ -1,0 +1,322 @@
+{
+  "attempt": "a005",
+  "common_solver": {
+    "newton_extra_bisect_max": 16,
+    "screen_min_step_denom_power": 20
+  },
+  "control_order": [
+    "F0",
+    "S1F2"
+  ],
+  "controls": {
+    "F0": {
+      "case": {
+        "T": 0.005,
+        "c": [
+          [
+            0.5,
+            0.8,
+            1.2,
+            1.0
+          ],
+          [
+            0.4,
+            0.5,
+            0.8,
+            1.5
+          ],
+          [
+            0.6,
+            0.7,
+            2.0,
+            0.9
+          ]
+        ],
+        "case_id": "p3_F0",
+        "dissipation_enabled": true,
+        "gamma": [
+          1.0,
+          0.8,
+          0.5
+        ],
+        "initial_state": {
+          "v": [
+            [
+              0.15,
+              -0.05,
+              0.1
+            ],
+            [
+              -0.1,
+              0.12,
+              0.03
+            ],
+            [
+              0.02,
+              -0.08,
+              -0.12
+            ]
+          ],
+          "w": [
+            [
+              2.0,
+              -1.0,
+              0.5
+            ],
+            [
+              -1.5,
+              2.5,
+              1.0
+            ],
+            [
+              0.5,
+              0.7,
+              -2.0
+            ]
+          ],
+          "x": [
+            [
+              -0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.04,
+              0.008
+            ]
+          ],
+          "z": [
+            0.02,
+            -0.03,
+            0.04
+          ]
+        },
+        "pair_order": "fwd",
+        "t0": 0.0,
+        "u_kinks": [],
+        "u_spec": {
+          "type": "const",
+          "value": 0.15
+        }
+      },
+      "construction": null,
+      "description": "original exp5_friction_spin (read-only a002 g3-g7)",
+      "diagnostic_control": false,
+      "physics": {
+        "Gamma": 0.25,
+        "K": 20000.0,
+        "delta": 0.2,
+        "epsilon": 0.005,
+        "h": 0.025,
+        "lambda": 0.12,
+        "mu": 0.65,
+        "rho": 8.0
+      }
+    },
+    "S1F2": {
+      "case": {
+        "T": 0.005,
+        "c": [
+          [
+            0.5,
+            0.8,
+            1.2,
+            1.0
+          ],
+          [
+            0.4,
+            0.5,
+            0.8,
+            1.5
+          ],
+          [
+            0.6,
+            0.7,
+            2.0,
+            0.9
+          ]
+        ],
+        "case_id": "p3_S1F2",
+        "dissipation_enabled": true,
+        "gamma": [
+          1.0,
+          0.8,
+          0.5
+        ],
+        "initial_state": {
+          "v": [
+            [
+              0.15,
+              -0.05,
+              0.1
+            ],
+            [
+              -0.1,
+              0.12,
+              0.03
+            ],
+            [
+              0.02,
+              -0.08,
+              -0.12
+            ]
+          ],
+          "w": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "x": [
+            [
+              -0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.023,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.04,
+              0.008
+            ]
+          ],
+          "z": [
+            0.02,
+            -0.03,
+            0.04
+          ]
+        },
+        "pair_order": "fwd",
+        "t0": 0.0,
+        "u_kinks": [],
+        "u_spec": {
+          "type": "const",
+          "value": 0.15
+        }
+      },
+      "construction": null,
+      "description": "S1F2 cross diagnostic control: mu=0.325 and initial w=0",
+      "diagnostic_control": true,
+      "physics": {
+        "Gamma": 0.25,
+        "K": 20000.0,
+        "delta": 0.2,
+        "epsilon": 0.005,
+        "h": 0.025,
+        "lambda": 0.12,
+        "mu": 0.325,
+        "rho": 8.0
+      }
+    }
+  },
+  "diagnostic_controls": [
+    "S1F2"
+  ],
+  "floors": {
+    "v": 1e-12,
+    "w": 1e-10,
+    "x": 1e-13,
+    "z": 1e-12
+  },
+  "grids": [
+    {
+      "grid": 3,
+      "k_max": 7.8125e-05,
+      "lim_lambda": 0.05,
+      "lim_omega": 0.05,
+      "lim_rel_motion": 0.000625,
+      "n_nominal_cells": 64
+    },
+    {
+      "grid": 4,
+      "k_max": 3.90625e-05,
+      "lim_lambda": 0.025,
+      "lim_omega": 0.025,
+      "lim_rel_motion": 0.0003125,
+      "n_nominal_cells": 128
+    },
+    {
+      "grid": 5,
+      "k_max": 1.953125e-05,
+      "lim_lambda": 0.0125,
+      "lim_omega": 0.0125,
+      "lim_rel_motion": 0.00015625,
+      "n_nominal_cells": 256
+    },
+    {
+      "grid": 6,
+      "k_max": 9.765625e-06,
+      "lim_lambda": 0.00625,
+      "lim_omega": 0.00625,
+      "lim_rel_motion": 7.8125e-05,
+      "n_nominal_cells": 512
+    },
+    {
+      "grid": 7,
+      "k_max": 4.8828125e-06,
+      "lim_lambda": 0.003125,
+      "lim_omega": 0.003125,
+      "lim_rel_motion": 3.90625e-05,
+      "n_nominal_cells": 1024
+    }
+  ],
+  "notes": [
+    "F0 read-only from a002; only S1F2 runs g3-g7 with unchanged scheme C, gates, Newton 1e-12",
+    "S1F2 overrides mu=0.325 and initial w=0 only"
+  ],
+  "part": "Part 3 cross control S1F2 (friction-spin interaction)",
+  "physics": {
+    "Gamma": 0.25,
+    "K": 20000.0,
+    "delta": 0.2,
+    "epsilon": 0.005,
+    "h": 0.025,
+    "lambda": 0.12,
+    "mu": 0.65,
+    "rho": 8.0
+  },
+  "rule": "for each field require last two D56,D67 <= tolerance and D67<D56 or D56<=floor and D56<D45 or D45<=floor; evaluated on both historical 17-point RMS and dense natural-common-time RMS",
+  "solver": {
+    "dg_denom_min": 1e-28,
+    "event_max_depth": 10,
+    "newton_fd_floor": 0.001,
+    "newton_fd_rel": 1e-07,
+    "newton_max_iter": 25,
+    "newton_max_linesearch": 12,
+    "newton_tol": 1e-12,
+    "newton_v_floor": 0.05,
+    "newton_w_floor": 1.0
+  },
+  "source": {
+    "a004_params": "runs/T009/a004/params/p3_params.json",
+    "a004_params_sha256": "a91b19eeccde35e9081d6f536654131f3acfe65e861c7ce835d5ea4f3f31dfff"
+  },
+  "task": "T009",
+  "tolerances": {
+    "v": 0.001,
+    "w": 0.01,
+    "x": 1e-05,
+    "z": 1e-05
+  }
+}

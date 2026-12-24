@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+<rect x="0" y="0" width="920" height="520" fill="#ffffff"/>
+<text x="460" y="24" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" fill="#111111">T009 a011: spatial RMS of v difference vs g7</text>
+<line x1="78.00" y1="54" x2="78.00" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="78.00" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0</text>
+<line x1="78" y1="462.00" x2="896" y2="462.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="466.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">4.29e-08</text>
+<line x1="241.60" y1="54" x2="241.60" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="241.60" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">2.00e-04</text>
+<line x1="78" y1="380.40" x2="896" y2="380.40" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="384.40" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">4.80e-07</text>
+<line x1="405.20" y1="54" x2="405.20" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="405.20" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">4.00e-04</text>
+<line x1="78" y1="298.80" x2="896" y2="298.80" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="302.80" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">5.37e-06</text>
+<line x1="568.80" y1="54" x2="568.80" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="568.80" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">6.00e-04</text>
+<line x1="78" y1="217.20" x2="896" y2="217.20" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="221.20" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">6.01e-05</text>
+<line x1="732.40" y1="54" x2="732.40" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="732.40" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">8.00e-04</text>
+<line x1="78" y1="135.60" x2="896" y2="135.60" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="139.60" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">6.72e-04</text>
+<line x1="896.00" y1="54" x2="896.00" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="896.00" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.001</text>
+<line x1="78" y1="54.00" x2="896" y2="54.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="58.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.007522</text>
+<rect x="78" y="54" width="818" height="408" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="487" y="506" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222">t (s)</text>
+<text x="18" y="258" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222" transform="rotate(-90 18 258)">spatial RMS of v difference</text>
+<polyline points="141.91,75.86 205.81,83.65 269.72,90.08 333.62,95.86 397.53,101.33 461.44,106.70 525.34,112.09 589.25,117.63 653.16,123.38 717.06,129.44 780.97,135.90 844.88,142.84" fill="none" stroke="#1f77b4" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="109.95,88.55 141.91,118.03 173.86,132.00 205.81,144.28 237.77,155.86 269.72,167.07 301.67,178.04 333.62,188.75 365.58,199.09 397.53,208.86 429.48,217.69 461.44,225.13 493.39,230.82 525.34,234.72 557.30,237.12 589.25,238.50 621.20,239.30 653.16,239.82 685.11,240.25 717.06,240.68 749.02,241.18 780.97,241.77 812.92,242.48 844.88,243.32 876.83,244.30" fill="none" stroke="#d62728" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="93.98,198.37 109.95,144.88 125.93,170.80 141.91,171.51 157.88,194.03 173.86,215.72 189.84,236.56 205.81,256.47 221.79,275.06 237.77,291.08 253.74,302.34 269.72,307.86 285.70,309.43 301.67,309.28 317.65,308.54 333.62,307.67 349.60,306.78 365.58,305.93 381.55,305.13 397.53,304.38 413.51,303.68 429.48,303.03 445.46,302.42 461.44,301.87 477.41,301.35 493.39,300.88 509.37,300.45 525.34,300.07 541.32,299.72 557.30,299.42 573.27,299.15 589.25,298.93 605.23,298.74 621.20,298.59 637.18,298.48 653.16,298.40 669.13,298.37 685.11,298.37 701.09,298.40 717.06,298.48 733.04,298.59 749.02,298.74 764.99,298.93 780.97,299.16 796.95,299.42 812.92,299.73 828.90,300.07 844.88,300.46 860.85,300.89 876.83,301.36 892.80,301.87" fill="none" stroke="#2ca02c" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="85.99,288.40 93.98,251.29 101.96,177.20 109.95,225.42 117.94,275.67 125.93,287.02 133.92,215.36 141.91,268.39 149.89,315.74 157.88,335.62 165.87,337.27 173.86,337.10 181.85,336.83 189.84,336.56 197.82,336.30 205.81,336.05 213.80,335.80 221.79,335.56 229.78,335.33 237.77,335.10 245.75,334.88 253.74,334.66 261.73,334.46 269.72,334.26 277.71,334.06 285.70,333.87 293.68,333.69 301.67,333.52 309.66,333.35 317.65,333.18 325.64,333.03 333.62,332.87 341.61,332.73 349.60,332.59 357.59,332.46 365.58,332.33 373.57,332.21 381.55,332.10 389.54,331.99 397.53,331.89 405.52,331.79 413.51,331.70 421.50,331.62 429.48,331.54 437.47,331.47 445.46,331.40 453.45,331.34 461.44,331.29 469.43,331.24 477.41,331.20 485.40,331.17 493.39,331.14 501.38,331.11 509.37,331.10 517.36,331.08 525.34,331.08 533.33,331.08 541.32,331.09 549.31,331.10 557.30,331.12 565.29,331.14 573.27,331.18 581.26,331.21 589.25,331.26 597.24,331.31 605.23,331.36 613.21,331.43 621.20,331.49 629.19,331.57 637.18,331.65 645.17,331.74 653.16,331.83 661.14,331.93 669.13,332.04 677.12,332.16 685.11,332.28 693.10,332.40 701.09,332.54 709.07,332.68 717.06,332.83 725.05,332.98 733.04,333.14 741.03,333.31 749.02,333.49 757.00,333.67 764.99,333.86 772.98,334.05 780.97,334.26 788.96,334.47 796.95,334.69 804.93,334.92 812.92,335.15 820.91,335.39 828.90,335.65 836.89,335.90 844.88,336.17 852.86,336.45 860.85,336.73 868.84,337.02 876.83,337.32 884.82,337.63 892.80,337.95" fill="none" stroke="#ff7f0e" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="141.91,409.51 205.81,432.68 269.72,421.68 333.62,413.92 397.53,408.20 461.44,404.11 525.34,401.15 589.25,399.08 653.16,397.78 717.06,397.20 780.97,397.29 844.88,398.06" fill="none" stroke="#e377c2" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="109.95,321.99 141.91,409.51 173.86,440.14 205.81,432.68 237.77,426.66 269.72,421.68 301.67,417.49 333.62,413.92 365.58,410.85 397.53,408.20 429.48,405.97 461.44,404.11 493.39,402.51 525.34,401.15 557.30,400.01 589.25,399.08 621.20,398.34 653.16,397.78 685.11,397.40 717.06,397.20 749.02,397.16 780.97,397.29 812.92,397.59 844.88,398.06 876.83,398.70" fill="none" stroke="#17becf" stroke-width="1.60" stroke-linejoin="round"/>
+<line x1="88" y1="62" x2="114" y2="62" stroke="#1f77b4" stroke-width="2"/>
+<text x="120" y="66" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">p1_exp5_g3</text>
+<line x1="88" y1="77" x2="114" y2="77" stroke="#d62728" stroke-width="2"/>
+<text x="120" y="81" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">p1_exp5_g4</text>
+<line x1="88" y1="92" x2="114" y2="92" stroke="#2ca02c" stroke-width="2"/>
+<text x="120" y="96" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">p1_exp5_g5</text>
+<line x1="88" y1="107" x2="114" y2="107" stroke="#ff7f0e" stroke-width="2"/>
+<text x="120" y="111" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">p1_exp5_g6</text>
+<line x1="88" y1="122" x2="114" y2="122" stroke="#9467bd" stroke-width="2"/>
+<text x="120" y="126" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">b_g3_combined</text>
+<line x1="88" y1="137" x2="114" y2="137" stroke="#8c564b" stroke-width="2"/>
+<text x="120" y="141" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">b_g4_combined</text>
+<line x1="88" y1="152" x2="114" y2="152" stroke="#e377c2" stroke-width="2"/>
+<text x="120" y="156" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">c_g3</text>
+<line x1="88" y1="167" x2="114" y2="167" stroke="#17becf" stroke-width="2"/>
+<text x="120" y="171" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">c_g4</text>
+</svg>

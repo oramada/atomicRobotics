@@ -1,0 +1,10 @@
+id,kind,base_case_id,pass,gate_count,failed_gates
+swap_C_mix_2_unequal_z_b_u,label_swap,C_mix_2_unequal_z_b_u,True,11,
+rot_C_mix_2_unequal_z_b_u,rigid_rotation,C_mix_2_unequal_z_b_u,True,11,
+boost_C_mix_2_unequal_z_b_u,velocity_boost,C_mix_2_unequal_z_b_u,True,11,
+swap_Spin_both_3d,label_swap,Spin_both_3d,True,11,
+rot_Spin_both_3d,rigid_rotation,Spin_both_3d,True,11,
+boost_Spin_both_3d,velocity_boost,Spin_both_3d,True,11,
+swap_T_pure_oblique,label_swap,T_pure_oblique,True,11,
+rot_T_pure_oblique,rigid_rotation,T_pure_oblique,True,11,
+boost_T_pure_oblique,velocity_boost,T_pure_oblique,True,11,

@@ -1,0 +1,609 @@
+req_id,requirement,mandatory_scope,tool,grade,run_verified,panel
+R01,No preset macro robot shape,C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (limited T004-T011 cases; R21/R24 full-scale untested),main_required
+R01,No preset macro robot shape,C (P),LAMMPS,A,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),Chrono,A,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),MuJoCo,A,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),IsaacSim,E,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),PhysX,A,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),SOFA,A,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),Taichi,A,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),Warp,A,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),Genesis,A,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),YADE,A,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),HOOMD,A,NOT TESTED,main_required
+R01,No preset macro robot shape,C (P),Quadrants,A,NOT TESTED,supplement
+R01,No preset macro robot shape,C (P),JAX-MD,A,NOT TESTED,supplement
+R01,No preset macro robot shape,C (P),Newton,A,NOT TESTED,supplement
+R01,No preset macro robot shape,C (P),hoomd-rs,A,NOT TESTED,supplement
+R01,No preset macro robot shape,C (P),SICONOS,A,NOT TESTED,supplement
+R01,No preset macro robot shape,C (P),LIGGGHTS,A,NOT TESTED,supplement
+R01,No preset macro robot shape,C (P),MercuryDPM,A,NOT TESTED,supplement
+R02,Arbitrary 3D material point arrangements,A/B/C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (limited T004-T011 cases; R21/R24 full-scale untested),main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),LAMMPS,A,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),Chrono,A,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),MuJoCo,A,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),PhysX,A,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),SOFA,A,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),Taichi,A,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),Warp,A,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),Genesis,B,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),YADE,A,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),HOOMD,A,NOT TESTED,main_required
+R02,Arbitrary 3D material point arrangements,A/B/C (P),Quadrants,A,NOT TESTED,supplement
+R02,Arbitrary 3D material point arrangements,A/B/C (P),JAX-MD,A,NOT TESTED,supplement
+R02,Arbitrary 3D material point arrangements,A/B/C (P),Newton,B,NOT TESTED,supplement
+R02,Arbitrary 3D material point arrangements,A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R02,Arbitrary 3D material point arrangements,A/B/C (P),SICONOS,B,NOT TESTED,supplement
+R02,Arbitrary 3D material point arrangements,A/B/C (P),LIGGGHTS,A,NOT TESTED,supplement
+R02,Arbitrary 3D material point arrangements,A/B/C (P),MercuryDPM,B,NOT TESTED,supplement
+R03,Local material property differences,A/B/C (P),SelfDev,B,NOT TESTED (full requirement never verified end-to-end),main_required
+R03,Local material property differences,A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),Chrono,B,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),PhysX,B,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),SOFA,B,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),Taichi,A,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),Warp,A,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),Genesis,B,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),YADE,B,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),HOOMD,A,NOT TESTED,main_required
+R03,Local material property differences,A/B/C (P),Quadrants,A,NOT TESTED,supplement
+R03,Local material property differences,A/B/C (P),JAX-MD,A,NOT TESTED,supplement
+R03,Local material property differences,A/B/C (P),Newton,B,NOT TESTED,supplement
+R03,Local material property differences,A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R03,Local material property differences,A/B/C (P),SICONOS,B,NOT TESTED,supplement
+R03,Local material property differences,A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R03,Local material property differences,A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R04,Custom interparticle potential and forces,A/B/C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R04,Custom interparticle potential and forces,A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),Chrono,B,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),PhysX,C,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),SOFA,B,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),Taichi,C,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),Warp,C,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),Genesis,D,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),YADE,C,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),HOOMD,B,NOT TESTED,main_required
+R04,Custom interparticle potential and forces,A/B/C (P),Quadrants,C,NOT TESTED,supplement
+R04,Custom interparticle potential and forces,A/B/C (P),JAX-MD,B,NOT TESTED,supplement
+R04,Custom interparticle potential and forces,A/B/C (P),Newton,D,NOT TESTED,supplement
+R04,Custom interparticle potential and forces,A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R04,Custom interparticle potential and forces,A/B/C (P),SICONOS,C,NOT TESTED,supplement
+R04,Custom interparticle potential and forces,A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R04,Custom interparticle potential and forces,A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R05,Short-range attraction and repulsion,A/B/C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R05,Short-range attraction and repulsion,A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),Chrono,C,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),PhysX,C,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),SOFA,B,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),Taichi,C,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),Warp,C,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),Genesis,D,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),YADE,C,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),HOOMD,B,NOT TESTED,main_required
+R05,Short-range attraction and repulsion,A/B/C (P),Quadrants,C,NOT TESTED,supplement
+R05,Short-range attraction and repulsion,A/B/C (P),JAX-MD,B,NOT TESTED,supplement
+R05,Short-range attraction and repulsion,A/B/C (P),Newton,D,NOT TESTED,supplement
+R05,Short-range attraction and repulsion,A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R05,Short-range attraction and repulsion,A/B/C (P),SICONOS,C,NOT TESTED,supplement
+R05,Short-range attraction and repulsion,A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R05,Short-range attraction and repulsion,A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R06,Dynamically varying interaction radius,A/B/C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R06,Dynamically varying interaction radius,A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),Chrono,C,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),PhysX,C,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),SOFA,B,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),Taichi,C,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),Warp,C,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),Genesis,C,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),YADE,B,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),HOOMD,A,NOT TESTED,main_required
+R06,Dynamically varying interaction radius,A/B/C (P),Quadrants,C,NOT TESTED,supplement
+R06,Dynamically varying interaction radius,A/B/C (P),JAX-MD,B,NOT TESTED,supplement
+R06,Dynamically varying interaction radius,A/B/C (P),Newton,C,NOT TESTED,supplement
+R06,Dynamically varying interaction radius,A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R06,Dynamically varying interaction radius,A/B/C (P),SICONOS,C,NOT TESTED,supplement
+R06,Dynamically varying interaction radius,A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R06,Dynamically varying interaction radius,A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R07,"Fixed inertial core, variable range",A/B/C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),Chrono,B,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),MuJoCo,A,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),PhysX,B,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),SOFA,A,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),Taichi,C,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),Warp,C,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),Genesis,C,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),YADE,B,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),HOOMD,A,NOT TESTED,main_required
+R07,"Fixed inertial core, variable range",A/B/C (P),Quadrants,C,NOT TESTED,supplement
+R07,"Fixed inertial core, variable range",A/B/C (P),JAX-MD,C,NOT TESTED,supplement
+R07,"Fixed inertial core, variable range",A/B/C (P),Newton,B,NOT TESTED,supplement
+R07,"Fixed inertial core, variable range",A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R07,"Fixed inertial core, variable range",A/B/C (P),SICONOS,B,NOT TESTED,supplement
+R07,"Fixed inertial core, variable range",A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R07,"Fixed inertial core, variable range",A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R08,Internal material state evolution (Law D z),A/B/C (P),SelfDev,B,NOT TESTED (full requirement never verified end-to-end),main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),Chrono,C,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),PhysX,C,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),SOFA,C,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),Taichi,C,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),Warp,C,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),Genesis,D,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),YADE,C,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),HOOMD,B,NOT TESTED,main_required
+R08,Internal material state evolution (Law D z),A/B/C (P),Quadrants,C,NOT TESTED,supplement
+R08,Internal material state evolution (Law D z),A/B/C (P),JAX-MD,B,NOT TESTED,supplement
+R08,Internal material state evolution (Law D z),A/B/C (P),Newton,D,NOT TESTED,supplement
+R08,Internal material state evolution (Law D z),A/B/C (P),hoomd-rs,C,NOT TESTED,supplement
+R08,Internal material state evolution (Law D z),A/B/C (P),SICONOS,C,NOT TESTED,supplement
+R08,Internal material state evolution (Law D z),A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R08,Internal material state evolution (Law D z),A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R09,Unified scalar broadcast drive,A/B/C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R09,Unified scalar broadcast drive,A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),Chrono,B,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),MuJoCo,A,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),PhysX,B,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),SOFA,B,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),Taichi,A,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),Warp,A,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),Genesis,B,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),YADE,A,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),HOOMD,B,NOT TESTED,main_required
+R09,Unified scalar broadcast drive,A/B/C (P),Quadrants,A,NOT TESTED,supplement
+R09,Unified scalar broadcast drive,A/B/C (P),JAX-MD,A,NOT TESTED,supplement
+R09,Unified scalar broadcast drive,A/B/C (P),Newton,B,NOT TESTED,supplement
+R09,Unified scalar broadcast drive,A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R09,Unified scalar broadcast drive,A/B/C (P),SICONOS,B,NOT TESTED,supplement
+R09,Unified scalar broadcast drive,A/B/C (P),LIGGGHTS,B,NOT TESTED,supplement
+R09,Unified scalar broadcast drive,A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R10,No permanent connections,A/B/C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R10,No permanent connections,A/B/C (P),LAMMPS,A,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),Chrono,A,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),MuJoCo,A,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),PhysX,A,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),SOFA,A,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),Taichi,A,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),Warp,A,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),Genesis,B,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),YADE,A,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),HOOMD,A,NOT TESTED,main_required
+R10,No permanent connections,A/B/C (P),Quadrants,A,NOT TESTED,supplement
+R10,No permanent connections,A/B/C (P),JAX-MD,A,NOT TESTED,supplement
+R10,No permanent connections,A/B/C (P),Newton,B,NOT TESTED,supplement
+R10,No permanent connections,A/B/C (P),hoomd-rs,A,NOT TESTED,supplement
+R10,No permanent connections,A/B/C (P),SICONOS,A,NOT TESTED,supplement
+R10,No permanent connections,A/B/C (P),LIGGGHTS,A,NOT TESTED,supplement
+R10,No permanent connections,A/B/C (P),MercuryDPM,B,NOT TESTED,supplement
+R11,Dynamic contact form/break/re-form,A/B/C (P),SelfDev,A,NOT TESTED (full requirement never verified end-to-end),main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),LAMMPS,A,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),Chrono,A,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),PhysX,B,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),SOFA,B,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),Taichi,A,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),Warp,A,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),Genesis,C,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),YADE,C,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),HOOMD,B,NOT TESTED,main_required
+R11,Dynamic contact form/break/re-form,A/B/C (P),Quadrants,A,NOT TESTED,supplement
+R11,Dynamic contact form/break/re-form,A/B/C (P),JAX-MD,A,NOT TESTED,supplement
+R11,Dynamic contact form/break/re-form,A/B/C (P),Newton,C,NOT TESTED,supplement
+R11,Dynamic contact form/break/re-form,A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R11,Dynamic contact form/break/re-form,A/B/C (P),SICONOS,B,NOT TESTED,supplement
+R11,Dynamic contact form/break/re-form,A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R11,Dynamic contact form/break/re-form,A/B/C (P),MercuryDPM,B,NOT TESTED,supplement
+R12,Normal damping (hard q<1 switch),A/B/C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),Chrono,B,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),PhysX,C,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),SOFA,B,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),Taichi,C,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),Warp,C,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),Genesis,D,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),YADE,C,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),HOOMD,B,NOT TESTED,main_required
+R12,Normal damping (hard q<1 switch),A/B/C (P),Quadrants,C,NOT TESTED,supplement
+R12,Normal damping (hard q<1 switch),A/B/C (P),JAX-MD,C,NOT TESTED,supplement
+R12,Normal damping (hard q<1 switch),A/B/C (P),Newton,D,NOT TESTED,supplement
+R12,Normal damping (hard q<1 switch),A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R12,Normal damping (hard q<1 switch),A/B/C (P),SICONOS,D,NOT TESTED,supplement
+R12,Normal damping (hard q<1 switch),A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R12,Normal damping (hard q<1 switch),A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R13,Tangential friction (regularized),A/B/C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R13,Tangential friction (regularized),A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),Chrono,B,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),PhysX,C,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),SOFA,B,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),Taichi,C,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),Warp,C,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),Genesis,D,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),YADE,C,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),HOOMD,B,NOT TESTED,main_required
+R13,Tangential friction (regularized),A/B/C (P),Quadrants,C,NOT TESTED,supplement
+R13,Tangential friction (regularized),A/B/C (P),JAX-MD,C,NOT TESTED,supplement
+R13,Tangential friction (regularized),A/B/C (P),Newton,D,NOT TESTED,supplement
+R13,Tangential friction (regularized),A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R13,Tangential friction (regularized),A/B/C (P),SICONOS,E,NOT TESTED,supplement
+R13,Tangential friction (regularized),A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R13,Tangential friction (regularized),A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R14,Spin and off-center torques,A/B/C (P),SelfDev,A,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R14,Spin and off-center torques,A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),Chrono,B,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),PhysX,C,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),SOFA,C,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),Taichi,C,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),Warp,C,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),Genesis,D,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),YADE,B,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),HOOMD,B,NOT TESTED,main_required
+R14,Spin and off-center torques,A/B/C (P),Quadrants,C,NOT TESTED,supplement
+R14,Spin and off-center torques,A/B/C (P),JAX-MD,C,NOT TESTED,supplement
+R14,Spin and off-center torques,A/B/C (P),Newton,D,NOT TESTED,supplement
+R14,Spin and off-center torques,A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R14,Spin and off-center torques,A/B/C (P),SICONOS,B,NOT TESTED,supplement
+R14,Spin and off-center torques,A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R14,Spin and off-center torques,A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R15,Simultaneous multi-particle contact,A/B/C (P),SelfDev,C,PARTIAL_OBSERVED_HISTORICAL (limited T004-T011 cases; R21/R24 full-scale untested),main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),Chrono,B,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),PhysX,C,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),SOFA,B,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),Taichi,B,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),Warp,B,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),Genesis,C,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),YADE,B,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),HOOMD,B,NOT TESTED,main_required
+R15,Simultaneous multi-particle contact,A/B/C (P),Quadrants,B,NOT TESTED,supplement
+R15,Simultaneous multi-particle contact,A/B/C (P),JAX-MD,B,NOT TESTED,supplement
+R15,Simultaneous multi-particle contact,A/B/C (P),Newton,C,NOT TESTED,supplement
+R15,Simultaneous multi-particle contact,A/B/C (P),hoomd-rs,U,NOT TESTED,supplement
+R15,Simultaneous multi-particle contact,A/B/C (P),SICONOS,A,NOT TESTED,supplement
+R15,Simultaneous multi-particle contact,A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R15,Simultaneous multi-particle contact,A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R16,"Gravity, ground, walls, external objects",A/B/C (P),SelfDev,C,PARTIAL_OBSERVED_HISTORICAL (limited T004-T011 cases; R21/R24 full-scale untested),main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),LAMMPS,B,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),Chrono,B,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),PhysX,B,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),SOFA,B,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),Taichi,C,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),Warp,C,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),Genesis,B,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),YADE,B,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),HOOMD,B,NOT TESTED,main_required
+R16,"Gravity, ground, walls, external objects",A/B/C (P),Quadrants,C,NOT TESTED,supplement
+R16,"Gravity, ground, walls, external objects",A/B/C (P),JAX-MD,C,NOT TESTED,supplement
+R16,"Gravity, ground, walls, external objects",A/B/C (P),Newton,B,NOT TESTED,supplement
+R16,"Gravity, ground, walls, external objects",A/B/C (P),hoomd-rs,B,NOT TESTED,supplement
+R16,"Gravity, ground, walls, external objects",A/B/C (P),SICONOS,B,NOT TESTED,supplement
+R16,"Gravity, ground, walls, external objects",A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R16,"Gravity, ground, walls, external objects",A/B/C (P),MercuryDPM,B,NOT TESTED,supplement
+R17,Moving boundaries and external loads,A/B/C (P),SelfDev,D,NOT TESTED (full requirement never verified end-to-end),main_required
+R17,Moving boundaries and external loads,A/B/C (P),LAMMPS,C,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),Chrono,B,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),MuJoCo,B,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),PhysX,B,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),SOFA,B,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),Taichi,D,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),Warp,D,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),Genesis,B,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),YADE,C,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),HOOMD,C,NOT TESTED,main_required
+R17,Moving boundaries and external loads,A/B/C (P),Quadrants,D,NOT TESTED,supplement
+R17,Moving boundaries and external loads,A/B/C (P),JAX-MD,C,NOT TESTED,supplement
+R17,Moving boundaries and external loads,A/B/C (P),Newton,B,NOT TESTED,supplement
+R17,Moving boundaries and external loads,A/B/C (P),hoomd-rs,C,NOT TESTED,supplement
+R17,Moving boundaries and external loads,A/B/C (P),SICONOS,C,NOT TESTED,supplement
+R17,Moving boundaries and external loads,A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R17,Moving boundaries and external loads,A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R18,Linear and angular momentum accounting,A/B/C (P),SelfDev,C,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R18,Linear and angular momentum accounting,A/B/C (P),LAMMPS,C,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),Chrono,C,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),MuJoCo,C,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),PhysX,C,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),SOFA,C,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),Taichi,B,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),Warp,B,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),Genesis,C,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),YADE,C,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),HOOMD,C,NOT TESTED,main_required
+R18,Linear and angular momentum accounting,A/B/C (P),Quadrants,B,NOT TESTED,supplement
+R18,Linear and angular momentum accounting,A/B/C (P),JAX-MD,B,NOT TESTED,supplement
+R18,Linear and angular momentum accounting,A/B/C (P),Newton,C,NOT TESTED,supplement
+R18,Linear and angular momentum accounting,A/B/C (P),hoomd-rs,C,NOT TESTED,supplement
+R18,Linear and angular momentum accounting,A/B/C (P),SICONOS,C,NOT TESTED,supplement
+R18,Linear and angular momentum accounting,A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R18,Linear and angular momentum accounting,A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),SelfDev,C,PARTIAL_OBSERVED_HISTORICAL (T001-T011 N<=4 Scope A subset only; failed kink cases also observed; NOT formal L1156 two-solver pass),main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),LAMMPS,C,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),Chrono,C,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),MuJoCo,C,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),IsaacSim,E,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),PhysX,D,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),SOFA,C,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),Taichi,B,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),Warp,B,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),Genesis,D,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),YADE,C,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),HOOMD,C,NOT TESTED,main_required
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),Quadrants,B,NOT TESTED,supplement
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),JAX-MD,B,NOT TESTED,supplement
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),Newton,D,NOT TESTED,supplement
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),hoomd-rs,C,NOT TESTED,supplement
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),SICONOS,C,NOT TESTED,supplement
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),LIGGGHTS,U,NOT TESTED,supplement
+R19,"Energy, drive work and dissipation ledgers",A/B/C (P),MercuryDPM,U,NOT TESTED,supplement
+R20,Adaptive time step and contact events,M (A/B/C),SelfDev,B,PARTIAL_OBSERVED_HISTORICAL (limited T004-T011 cases; R21/R24 full-scale untested),main_required
+R20,Adaptive time step and contact events,M (A/B/C),LAMMPS,C,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),Chrono,B,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),MuJoCo,C,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),IsaacSim,E,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),PhysX,D,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),SOFA,B,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),Taichi,C,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),Warp,C,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),Genesis,D,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),YADE,C,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),HOOMD,D,NOT TESTED,main_required
+R20,Adaptive time step and contact events,M (A/B/C),Quadrants,C,NOT TESTED,supplement
+R20,Adaptive time step and contact events,M (A/B/C),JAX-MD,C,NOT TESTED,supplement
+R20,Adaptive time step and contact events,M (A/B/C),Newton,D,NOT TESTED,supplement
+R20,Adaptive time step and contact events,M (A/B/C),hoomd-rs,C,NOT TESTED,supplement
+R20,Adaptive time step and contact events,M (A/B/C),SICONOS,C,NOT TESTED,supplement
+R20,Adaptive time step and contact events,M (A/B/C),LIGGGHTS,U,NOT TESTED,supplement
+R20,Adaptive time step and contact events,M (A/B/C),MercuryDPM,U,NOT TESTED,supplement
+R21,Two independent dynamics integrators,M (A/B/C),SelfDev,D,NOT TESTED (full requirement never verified end-to-end),main_required
+R21,Two independent dynamics integrators,M (A/B/C),LAMMPS,C,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),Chrono,C,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),MuJoCo,C,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),IsaacSim,E,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),PhysX,D,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),SOFA,C,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),Taichi,C,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),Warp,C,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),Genesis,D,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),YADE,C,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),HOOMD,D,NOT TESTED,main_required
+R21,Two independent dynamics integrators,M (A/B/C),Quadrants,C,NOT TESTED,supplement
+R21,Two independent dynamics integrators,M (A/B/C),JAX-MD,C,NOT TESTED,supplement
+R21,Two independent dynamics integrators,M (A/B/C),Newton,D,NOT TESTED,supplement
+R21,Two independent dynamics integrators,M (A/B/C),hoomd-rs,C,NOT TESTED,supplement
+R21,Two independent dynamics integrators,M (A/B/C),SICONOS,D,NOT TESTED,supplement
+R21,Two independent dynamics integrators,M (A/B/C),LIGGGHTS,U,NOT TESTED,supplement
+R21,Two independent dynamics integrators,M (A/B/C),MercuryDPM,U,NOT TESTED,supplement
+R22,Batch evaluation of variable morphologies,P (B/C),SelfDev,D,NOT TESTED (full requirement never verified end-to-end),main_required
+R22,Batch evaluation of variable morphologies,P (B/C),LAMMPS,B,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),Chrono,C,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),MuJoCo,A,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),IsaacSim,E,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),PhysX,C,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),SOFA,C,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),Taichi,B,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),Warp,B,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),Genesis,B,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),YADE,C,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),HOOMD,C,NOT TESTED,main_required
+R22,Batch evaluation of variable morphologies,P (B/C),Quadrants,B,NOT TESTED,supplement
+R22,Batch evaluation of variable morphologies,P (B/C),JAX-MD,A,NOT TESTED,supplement
+R22,Batch evaluation of variable morphologies,P (B/C),Newton,B,NOT TESTED,supplement
+R22,Batch evaluation of variable morphologies,P (B/C),hoomd-rs,C,NOT TESTED,supplement
+R22,Batch evaluation of variable morphologies,P (B/C),SICONOS,C,NOT TESTED,supplement
+R22,Batch evaluation of variable morphologies,P (B/C),LIGGGHTS,C,NOT TESTED,supplement
+R22,Batch evaluation of variable morphologies,P (B/C),MercuryDPM,U,NOT TESTED,supplement
+R23,Connection to external optimizers/controllers,P (B/C),SelfDev,B,PARTIAL_OBSERVED_HISTORICAL (limited T004-T011 cases; R21/R24 full-scale untested),main_required
+R23,Connection to external optimizers/controllers,P (B/C),LAMMPS,B,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),Chrono,C,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),MuJoCo,A,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),IsaacSim,E,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),PhysX,C,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),SOFA,B,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),Taichi,B,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),Warp,B,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),Genesis,B,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),YADE,B,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),HOOMD,B,NOT TESTED,main_required
+R23,Connection to external optimizers/controllers,P (B/C),Quadrants,B,NOT TESTED,supplement
+R23,Connection to external optimizers/controllers,P (B/C),JAX-MD,A,NOT TESTED,supplement
+R23,Connection to external optimizers/controllers,P (B/C),Newton,A,NOT TESTED,supplement
+R23,Connection to external optimizers/controllers,P (B/C),hoomd-rs,B,NOT TESTED,supplement
+R23,Connection to external optimizers/controllers,P (B/C),SICONOS,B,NOT TESTED,supplement
+R23,Connection to external optimizers/controllers,P (B/C),LIGGGHTS,U,NOT TESTED,supplement
+R23,Connection to external optimizers/controllers,P (B/C),MercuryDPM,U,NOT TESTED,supplement
+R24,Parallel computing capability,P (B/C feasibility),SelfDev,E,NOT TESTED (full requirement never verified end-to-end),main_required
+R24,Parallel computing capability,P (B/C feasibility),LAMMPS,B,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),Chrono,C,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),MuJoCo,B,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),IsaacSim,E,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),PhysX,C,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),SOFA,B,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),Taichi,B,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),Warp,E,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),Genesis,C,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),YADE,E,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),HOOMD,E,NOT TESTED,main_required
+R24,Parallel computing capability,P (B/C feasibility),Quadrants,B,NOT TESTED,supplement
+R24,Parallel computing capability,P (B/C feasibility),JAX-MD,C,NOT TESTED,supplement
+R24,Parallel computing capability,P (B/C feasibility),Newton,E,NOT TESTED,supplement
+R24,Parallel computing capability,P (B/C feasibility),hoomd-rs,C,NOT TESTED,supplement
+R24,Parallel computing capability,P (B/C feasibility),SICONOS,U,NOT TESTED,supplement
+R24,Parallel computing capability,P (B/C feasibility),LIGGGHTS,C,NOT TESTED,supplement
+R24,Parallel computing capability,P (B/C feasibility),MercuryDPM,U,NOT TESTED,supplement
+R25,Reproducibility of results,P (A/B/C),SelfDev,B,PARTIAL_OBSERVED_HISTORICAL (limited T004-T011 cases; R21/R24 full-scale untested),main_required
+R25,Reproducibility of results,P (A/B/C),LAMMPS,B,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),Chrono,B,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),MuJoCo,A,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),IsaacSim,U,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),PhysX,B,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),SOFA,B,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),Taichi,B,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),Warp,B,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),Genesis,B,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),YADE,B,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),HOOMD,B,NOT TESTED,main_required
+R25,Reproducibility of results,P (A/B/C),Quadrants,B,NOT TESTED,supplement
+R25,Reproducibility of results,P (A/B/C),JAX-MD,B,NOT TESTED,supplement
+R25,Reproducibility of results,P (A/B/C),Newton,B,NOT TESTED,supplement
+R25,Reproducibility of results,P (A/B/C),hoomd-rs,B,NOT TESTED,supplement
+R25,Reproducibility of results,P (A/B/C),SICONOS,B,NOT TESTED,supplement
+R25,Reproducibility of results,P (A/B/C),LIGGGHTS,U,NOT TESTED,supplement
+R25,Reproducibility of results,P (A/B/C),MercuryDPM,U,NOT TESTED,supplement
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),SelfDev,C,NOT TESTED (full requirement never verified end-to-end),main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),LAMMPS,B,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),Chrono,C,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),MuJoCo,B,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),IsaacSim,E,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),PhysX,B,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),SOFA,B,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),Taichi,C,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),Warp,B,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),Genesis,C,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),YADE,C,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),HOOMD,B,NOT TESTED,main_required
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),Quadrants,C,NOT TESTED,supplement
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),JAX-MD,B,NOT TESTED,supplement
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),Newton,C,NOT TESTED,supplement
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),hoomd-rs,B,NOT TESTED,supplement
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),SICONOS,U,NOT TESTED,supplement
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),LIGGGHTS,U,NOT TESTED,supplement
+R26,Neighbor/cutoff acceleration correctness,P (A>2/B/C),MercuryDPM,U,NOT TESTED,supplement
+R27,"Label, order and reflection invariance",M (numerical),SelfDev,B,NOT TESTED (full requirement never verified end-to-end),main_required
+R27,"Label, order and reflection invariance",M (numerical),LAMMPS,B,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),Chrono,B,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),MuJoCo,B,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),IsaacSim,E,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),PhysX,B,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),SOFA,B,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),Taichi,C,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),Warp,C,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),Genesis,B,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),YADE,B,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),HOOMD,B,NOT TESTED,main_required
+R27,"Label, order and reflection invariance",M (numerical),Quadrants,C,NOT TESTED,supplement
+R27,"Label, order and reflection invariance",M (numerical),JAX-MD,B,NOT TESTED,supplement
+R27,"Label, order and reflection invariance",M (numerical),Newton,B,NOT TESTED,supplement
+R27,"Label, order and reflection invariance",M (numerical),hoomd-rs,B,NOT TESTED,supplement
+R27,"Label, order and reflection invariance",M (numerical),SICONOS,U,NOT TESTED,supplement
+R27,"Label, order and reflection invariance",M (numerical),LIGGGHTS,U,NOT TESTED,supplement
+R27,"Label, order and reflection invariance",M (numerical),MercuryDPM,U,NOT TESTED,supplement
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,SelfDev,U,NOT TESTED (full requirement never verified end-to-end),main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,LAMMPS,C,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,Chrono,C,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,MuJoCo,C,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,IsaacSim,E,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,PhysX,C,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,SOFA,C,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,Taichi,C,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,Warp,C,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,Genesis,D,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,YADE,C,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,HOOMD,B,NOT TESTED,main_required
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,Quadrants,C,NOT TESTED,supplement
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,JAX-MD,C,NOT TESTED,supplement
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,Newton,D,NOT TESTED,supplement
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,hoomd-rs,C,NOT TESTED,supplement
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,SICONOS,C,NOT TESTED,supplement
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,LIGGGHTS,U,NOT TESTED,supplement
+R08Q,[sub of R08] Law Q anisotropic r_i(n) + directors a_i,C,MercuryDPM,U,NOT TESTED,supplement
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,SelfDev,U,NOT TESTED (full requirement never verified end-to-end),main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,LAMMPS,C,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,Chrono,C,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,MuJoCo,C,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,IsaacSim,E,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,PhysX,C,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,SOFA,C,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,Taichi,C,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,Warp,C,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,Genesis,D,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,YADE,C,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,HOOMD,C,NOT TESTED,main_required
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,Quadrants,C,NOT TESTED,supplement
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,JAX-MD,C,NOT TESTED,supplement
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,Newton,D,NOT TESTED,supplement
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,hoomd-rs,C,NOT TESTED,supplement
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,SICONOS,C,NOT TESTED,supplement
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,LIGGGHTS,U,NOT TESTED,supplement
+R08F,[sub of R08] Law F field psi and 4h exchange cutoff,C,MercuryDPM,U,NOT TESTED,supplement
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,SelfDev,D,NOT TESTED (full requirement never verified end-to-end),main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,LAMMPS,C,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,Chrono,C,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,MuJoCo,C,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,IsaacSim,E,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,PhysX,D,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,SOFA,C,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,Taichi,C,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,Warp,C,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,Genesis,D,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,YADE,C,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,HOOMD,D,NOT TESTED,main_required
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,Quadrants,C,NOT TESTED,supplement
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,JAX-MD,C,NOT TESTED,supplement
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,Newton,D,NOT TESTED,supplement
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,hoomd-rs,C,NOT TESTED,supplement
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,SICONOS,D,NOT TESTED,supplement
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,LIGGGHTS,U,NOT TESTED,supplement
+R21a,[sub of R21] Pure coupled implicit midpoint solver,M,MercuryDPM,U,NOT TESTED,supplement
+R21b,[sub of R21] Pure discrete energy gradient solver,M,SelfDev,B,NOT TESTED (full requirement never verified end-to-end),main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,LAMMPS,C,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,Chrono,C,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,MuJoCo,C,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,IsaacSim,E,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,PhysX,D,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,SOFA,C,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,Taichi,C,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,Warp,C,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,Genesis,D,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,YADE,C,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,HOOMD,D,NOT TESTED,main_required
+R21b,[sub of R21] Pure discrete energy gradient solver,M,Quadrants,C,NOT TESTED,supplement
+R21b,[sub of R21] Pure discrete energy gradient solver,M,JAX-MD,B,NOT TESTED,supplement
+R21b,[sub of R21] Pure discrete energy gradient solver,M,Newton,D,NOT TESTED,supplement
+R21b,[sub of R21] Pure discrete energy gradient solver,M,hoomd-rs,C,NOT TESTED,supplement
+R21b,[sub of R21] Pure discrete energy gradient solver,M,SICONOS,C,NOT TESTED,supplement
+R21b,[sub of R21] Pure discrete energy gradient solver,M,LIGGGHTS,U,NOT TESTED,supplement
+R21b,[sub of R21] Pure discrete energy gradient solver,M,MercuryDPM,U,NOT TESTED,supplement
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,SelfDev,U,NOT TESTED (full requirement never verified end-to-end),main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,LAMMPS,B,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,Chrono,B,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,MuJoCo,B,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,IsaacSim,E,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,PhysX,C,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,SOFA,B,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,Taichi,C,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,Warp,C,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,Genesis,C,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,YADE,C,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,HOOMD,C,NOT TESTED,main_required
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,Quadrants,C,NOT TESTED,supplement
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,JAX-MD,C,NOT TESTED,supplement
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,Newton,C,NOT TESTED,supplement
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,hoomd-rs,U,NOT TESTED,supplement
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,SICONOS,B,NOT TESTED,supplement
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,LIGGGHTS,U,NOT TESTED,supplement
+R16mu,[sub of R16] Scenery friction mu_world distinct from internal mu,B,MercuryDPM,U,NOT TESTED,supplement

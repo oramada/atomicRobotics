@@ -1,0 +1,1 @@
+nominal_index,t_nom_start,t_nom_end,dt_nom,q_pre_nom,q_post_nom,q_min_sub,q_max_sub,contact_pre_nom,contact_post_nom,n_substeps,n_splits,n_min_bracket_substeps,min_k,max_depth_used,newton_iters_sum,max_newton_scaled_resid,R_disc_sum,W_drive_sum,D_resp_sum,D_contact_n_sum,D_contact_t_sum,delta_E_sum,status

@@ -1,0 +1,616 @@
+{
+  "attempt": "a012",
+  "cases": {
+    "R1_asym_friction_spin": {
+      "T": 0.005,
+      "c": [
+        [
+          0.5,
+          0.7,
+          1.1,
+          0.9
+        ],
+        [
+          0.45,
+          0.6,
+          0.9,
+          1.4
+        ],
+        [
+          0.55,
+          0.65,
+          1.8,
+          1.0
+        ]
+      ],
+      "case_id": "R1_asym_friction_spin",
+      "dissipation_enabled": true,
+      "gamma": [
+        1.0,
+        0.75,
+        0.6
+      ],
+      "initial_state": {
+        "v": [
+          [
+            0.12,
+            -0.04,
+            0.05
+          ],
+          [
+            -0.09,
+            0.11,
+            -0.02
+          ],
+          [
+            0.03,
+            -0.07,
+            0.13
+          ]
+        ],
+        "w": [
+          [
+            1.5,
+            -0.8,
+            0.4
+          ],
+          [
+            -1.1,
+            1.9,
+            0.7
+          ],
+          [
+            0.6,
+            0.9,
+            -1.7
+          ]
+        ],
+        "x": [
+          [
+            -0.024,
+            0.002,
+            0.001
+          ],
+          [
+            0.023,
+            -0.004,
+            0.002
+          ],
+          [
+            0.001,
+            0.04,
+            0.008
+          ]
+        ],
+        "z": [
+          0.015,
+          -0.02,
+          0.03
+        ]
+      },
+      "pair_order": "fwd",
+      "t0": 0.0,
+      "u_kinks": [],
+      "u_spec": {
+        "type": "const",
+        "value": 0.11
+      }
+    },
+    "exp1_enter": {
+      "T": 0.06,
+      "c": [
+        [
+          0.4,
+          0.5,
+          2.0,
+          2.0
+        ],
+        [
+          0.4,
+          0.5,
+          2.0,
+          2.0
+        ],
+        [
+          0.4,
+          0.5,
+          2.0,
+          2.0
+        ]
+      ],
+      "case_id": "exp1_enter",
+      "dissipation_enabled": true,
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": {
+        "v": [
+          [
+            0.18395402500377095,
+            0.0740261627831381,
+            0.0518321055348816
+          ],
+          [
+            -0.18395402500377095,
+            -0.054026162783138106,
+            -0.0518321055348816
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "w": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "x": [
+          [
+            -0.0169958882994175,
+            -0.03349794414970875,
+            0.006901233510174749
+          ],
+          [
+            0.0369958882994175,
+            -0.00650205585029125,
+            0.02309876648982525
+          ],
+          [
+            0.3869958882994175,
+            0.21349794414970874,
+            -0.15690123351017474
+          ]
+        ],
+        "z": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pair_order": "fwd",
+      "t0": 0.0,
+      "u_kinks": [],
+      "u_spec": {
+        "type": "const",
+        "value": 0.0
+      }
+    },
+    "exp2_symmetric_squeeze": {
+      "T": 0.08,
+      "c": [
+        [
+          0.5,
+          0.8,
+          1.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.8,
+          1.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.8,
+          1.5,
+          2.0
+        ]
+      ],
+      "case_id": "exp2_symmetric_squeeze",
+      "dissipation_enabled": true,
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": {
+        "v": [
+          [
+            0.15,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.15,
+            0.0,
+            0.0
+          ]
+        ],
+        "w": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "x": [
+          [
+            -0.053,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.053,
+            0.0,
+            0.0
+          ]
+        ],
+        "z": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pair_order": "fwd",
+      "t0": 0.0,
+      "u_kinks": [],
+      "u_spec": {
+        "type": "const",
+        "value": 0.0
+      }
+    },
+    "exp4_triangle_contraction": {
+      "T": 0.08,
+      "c": [
+        [
+          0.5,
+          0.8,
+          1.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.8,
+          1.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.8,
+          1.5,
+          2.0
+        ]
+      ],
+      "case_id": "exp4_triangle_contraction",
+      "dissipation_enabled": true,
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "initial_state": {
+        "v": [
+          [
+            -0.0,
+            -0.15,
+            0.0
+          ],
+          [
+            0.12990381056766578,
+            0.075,
+            0.0
+          ],
+          [
+            -0.12990381056766578,
+            0.075,
+            0.0
+          ]
+        ],
+        "w": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "x": [
+          [
+            0.0,
+            0.0357957166897568,
+            0.0
+          ],
+          [
+            -0.031,
+            -0.0178978583448784,
+            0.0
+          ],
+          [
+            0.031,
+            -0.0178978583448784,
+            0.0
+          ]
+        ],
+        "z": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pair_order": "fwd",
+      "t0": 0.0,
+      "u_kinks": [],
+      "u_spec": {
+        "type": "const",
+        "value": 0.0
+      }
+    },
+    "exp6_broadcast_drive": {
+      "T": 0.2,
+      "c": [
+        [
+          0.5,
+          1.0,
+          0.5,
+          1.0
+        ],
+        [
+          0.5,
+          0.5,
+          2.0,
+          2.0
+        ],
+        [
+          0.5,
+          0.5,
+          1.0,
+          1.0
+        ]
+      ],
+      "case_id": "exp6_broadcast_drive",
+      "dissipation_enabled": true,
+      "gamma": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "initial_state": {
+        "v": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "w": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "x": [
+          [
+            -0.05025,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0504,
+            0.003,
+            0.0
+          ]
+        ],
+        "z": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pair_order": "fwd",
+      "t0": 0.0,
+      "u_kinks": [
+        0.1
+      ],
+      "u_spec": {
+        "slew": 6.0,
+        "t_kink": 0.1,
+        "type": "ramp_hold",
+        "u_max": 0.6
+      }
+    }
+  },
+  "common_solver": {
+    "newton_extra_bisect_max": 16,
+    "screen_min_step_denom_power": 20
+  },
+  "grids": [
+    {
+      "grid": 1,
+      "k_max": 0.0003125,
+      "lim_lambda": 0.2,
+      "lim_omega": 0.2,
+      "lim_rel_motion": 0.0025
+    },
+    {
+      "grid": 2,
+      "k_max": 0.00015625,
+      "lim_lambda": 0.1,
+      "lim_omega": 0.1,
+      "lim_rel_motion": 0.00125
+    },
+    {
+      "grid": 3,
+      "k_max": 7.8125e-05,
+      "lim_lambda": 0.05,
+      "lim_omega": 0.05,
+      "lim_rel_motion": 0.000625
+    },
+    {
+      "grid": 4,
+      "k_max": 3.90625e-05,
+      "lim_lambda": 0.025,
+      "lim_omega": 0.025,
+      "lim_rel_motion": 0.0003125
+    }
+  ],
+  "part": "Part 10 regression",
+  "physics": {
+    "Gamma": 0.25,
+    "K": 20000.0,
+    "delta": 0.2,
+    "epsilon": 0.005,
+    "h": 0.025,
+    "lambda": 0.12,
+    "mu": 0.65,
+    "rho": 8.0
+  },
+  "runs": [
+    {
+      "case_id": "exp2_symmetric_squeeze",
+      "engine": "fric",
+      "grid": 3,
+      "lim_friction": 1.0,
+      "run_id": "reg_exp2_fric_g3"
+    },
+    {
+      "case_id": "exp4_triangle_contraction",
+      "engine": "fric",
+      "grid": 3,
+      "lim_friction": 1.0,
+      "run_id": "reg_exp4_fric_g3"
+    },
+    {
+      "case_id": "exp6_broadcast_drive",
+      "engine": "fric",
+      "grid": 2,
+      "lim_friction": 1.0,
+      "run_id": "reg_exp6_fric_g2"
+    },
+    {
+      "case_id": "exp6_broadcast_drive",
+      "engine": "fric",
+      "grid": 3,
+      "lim_friction": 1.0,
+      "run_id": "reg_exp6_fric_g3"
+    },
+    {
+      "case_id": "exp1_enter",
+      "engine": "fric",
+      "grid": 2,
+      "lim_friction": 1.0,
+      "run_id": "reg_exp1_fric_g2"
+    },
+    {
+      "case_id": "exp1_enter",
+      "engine": "fric",
+      "grid": 3,
+      "lim_friction": 1.0,
+      "run_id": "reg_exp1_fric_g3"
+    },
+    {
+      "case_id": "R1_asym_friction_spin",
+      "engine": "c",
+      "grid": 3,
+      "lim_friction": 0.0,
+      "run_id": "reg_r1_base_g3"
+    },
+    {
+      "case_id": "R1_asym_friction_spin",
+      "engine": "c",
+      "grid": 4,
+      "lim_friction": 0.0,
+      "run_id": "reg_r1_base_g4"
+    },
+    {
+      "case_id": "R1_asym_friction_spin",
+      "engine": "fric",
+      "grid": 3,
+      "lim_friction": 1.0,
+      "run_id": "reg_r1_fric_g3"
+    },
+    {
+      "case_id": "R1_asym_friction_spin",
+      "engine": "fric",
+      "grid": 4,
+      "lim_friction": 1.0,
+      "run_id": "reg_r1_fric_g4"
+    }
+  ],
+  "solver": {
+    "dg_denom_min": 1e-28,
+    "event_max_depth": 10,
+    "newton_fd_floor": 0.001,
+    "newton_fd_rel": 1e-07,
+    "newton_max_iter": 25,
+    "newton_max_linesearch": 12,
+    "newton_tol": 1e-12,
+    "newton_v_floor": 0.05,
+    "newton_w_floor": 1.0
+  },
+  "source_inputs": {
+    "t008_experiment_params_sha256": "0d4f6c2d1d1957906b216f5734573902da1ffaa6db086f84db37abb7edda337d"
+  },
+  "task": "T009"
+}

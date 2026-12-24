@@ -1,0 +1,70 @@
+{
+  "task": "T007",
+  "attempt": "a001",
+  "label": "Targeted diagnostic on known T006 failures and independent drive_far analytic check; NOT blind prediction and NOT production solver acceptance",
+  "t006_readonly_root_rel": "runs/T006/a005",
+  "locked_python_rel": "runs/T002/a003/.venv/Scripts/python.exe",
+  "t006_inputs": {
+    "dg_solver_sha256": "f0da37883fb7089908ff7533a138d7247751d9bc24adaf88307d1e4e46afd34f",
+    "cases_json_sha256": "2172fb2ba0671d87f3c8b80b6a8ded0844bb7f7f588882822eef3b9a9f4fbddc",
+    "t006_params_sha256": "cfb36c17a61c574ab5e4b331a5f0bd614ce758896f836fa27aa568c748300935",
+    "drive_near_summary_sha256": {
+      "drive_near_dt1": "5e01f2429e6a3235b215181414220eb2b04a14f5aeb28179219ba87a1f161b44",
+      "drive_near_dt2": "a68973241acfc230fc9b03648bd81c00862c16a25a4eb53b1efb1e515ceee19a",
+      "drive_near_dt3": "fd1232407c7d117e59a0b0a01d825b9f3ff34c38c3650a6a7dd6b3680282c1fe"
+    }
+  },
+  "part1": {
+    "cases": [
+      {"tag": "drive_near_dt1", "case_id": "drive_near", "dt_nom": 0.001},
+      {"tag": "drive_near_dt2", "case_id": "drive_near", "dt_nom": 0.0005},
+      {"tag": "drive_near_dt3", "case_id": "drive_near", "dt_nom": 0.00025}
+    ],
+    "reconstruction": {
+      "q_pre_match_tol": 1e-15,
+      "state_time_match_tol": 1e-15,
+      "unmodified_reason_must_equal": "linesearch_failed",
+      "unmodified_scaled_resid_abs_tol": 1e-12
+    },
+    "trace": {
+      "fd_rel_sensitivity_values": [1e-6, 1e-7, 1e-8, 1e-9],
+      "fd_cross_rel_tol_to_call_crossing": 0.0,
+      "cond_svd_driver": "numpy.linalg.svd compute_uv=False",
+      "jump_bisection_steps": 60
+    },
+    "branch_fixed": {
+      "definition": "Replace ONLY the normal-damping indicator (q_stage < 1) by fixed b_fix in {0,1} in f_d on particle 0: (-cn*max(0,-wn)*b_fix)*n + tangential term unchanged. Momentum, spin, torque and all other residuals use identical formulas and scaling.",
+      "tol_max_scaled_resid": 1e-12,
+      "stage_self_consistency_rule": "b_fix=0 requires q_stage(Y_star) >= 1.0; b_fix=1 requires q_stage(Y_star) < 1.0. Primary branch variable is q_stage because T006 residual switches on stage_contact q (not q_pre or q_post).",
+      "original_resid_certificate_tol": 1e-12,
+      "standard_pass": {"max_iter": 25, "max_ls": 12, "seeds": ["Y_init"]},
+      "extended_pass": {
+        "max_iter": 100,
+        "max_ls": 40,
+        "extra_relative_vbar_scale_factors": [0.5, 0.75, 1.25, 1.5],
+        "seed_from_halved_ladder_max_n": 12
+      },
+      "root_dedup_inf_norm_tol": 1e-10
+    },
+    "local_halving_ladder": {
+      "max_n": 20,
+      "rule": "Single candidate discrete step from the FROZEN reconstructed state at t_start with duration k_n = k_fail / 2^n, using UNMODIFIED T006 solve_newton and settings. No state chaining and no time advance beyond that one candidate step."
+    }
+  },
+  "part4": {
+    "case_id": "drive_far",
+    "independence_rule": "drive_far_analytic.py must NOT import T006 dg_solver or author material/substrates modules. Pure math/numpy closed forms plus scipy solve_ivp DOP853, brentq and quad for independent numerical cross-checks only.",
+    "z_ode_resid_max_tol": 1e-13,
+    "dop853_max_diff_tol": 1e-12,
+    "antiderivative_quad_interval_abs_tol": 1e-20,
+    "continuous_vs_quad_abs_tol": 1e-20,
+    "continuous_energy_identity_abs_tol": 1e-18,
+    "brentq_xtol": 1e-14,
+    "brentq_rtol": 1e-14,
+    "root_scan_intervals": 200000,
+    "t006_csv_vs_metrics_abs_tol": 1e-20,
+    "t006_wneg_vs_exact_z_discrete_rel_tol": 0.02,
+    "t006_wneg_vs_continuous_rel_tol": 0.02,
+    "retroactivity_rule": "T006 frozen gate w_drive_neg_sum < -1e-8 J remains FAILED and is NEVER changed. This diagnostic only explains cause and compares three negative-work definitions."
+  }
+}

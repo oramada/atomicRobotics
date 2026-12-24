@@ -1,0 +1,692 @@
+case_id,gate,passed,value,budget,detail
+S_rest_q090,G1_finite,True,0.0,0.0,count of nonfinite entries
+S_rest_q090,G2_baseline_zero_loss,True,0.0,1e-12,
+S_rest_q090,G3_full_force_ref,True,1.1102230246251565e-16,1.685871056241427e-11,ref_inf=0.685871056241427
+S_rest_q090,G4_full_moment_ref,True,0.0,1e-12,ref_inf=0.0
+S_rest_q090,G5_dissip_force_ref,True,0.0,1e-11,ref_inf=0.0
+S_rest_q090,G6_dissip_moment_ref,True,0.0,1e-12,ref_inf=0.0
+S_rest_q090,G7_loss_ref,True,0.0,1e-12,
+S_rest_q090,G8_loss_nonneg,True,0.0,-1e-12,lower bound >= -1e-12
+S_rest_q090,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+S_rest_q090,G9_force_sum_zero,True,0.0,1e-11,
+S_rest_q090,G10_total_moment_about_origin_O0,True,0.0,1e-13,M_scale=0.0
+S_rest_q090,G10_total_moment_about_origin_O1,True,0.0,1e-13,M_scale=0.0
+S_rest_q090,G11_mechanical_power,True,0.0,1e-12,"P_mech=0.0, loss=0.0"
+S_rest_q090,tag_loss_zero,True,0.0,1e-12,
+S_rest_q090,tag_dissip_zero_F,True,0.0,1e-11,
+S_rest_q090,tag_dissip_zero_T,True,0.0,1e-12,
+S_rest_q090,tag_torque_zero_full_moment,True,0.0,1e-12,
+S_rest_q090,tag_torque_zero_dT,True,0.0,1e-12,
+S_rest_q097,G1_finite,True,0.0,0.0,count of nonfinite entries
+S_rest_q097,G2_baseline_zero_loss,True,0.0,1e-12,
+S_rest_q097,G3_full_force_ref,True,0.0,1.1643524022294957e-11,ref_inf=0.16435240222949576
+S_rest_q097,G4_full_moment_ref,True,0.0,1e-12,ref_inf=0.0
+S_rest_q097,G5_dissip_force_ref,True,0.0,1e-11,ref_inf=0.0
+S_rest_q097,G6_dissip_moment_ref,True,0.0,1e-12,ref_inf=0.0
+S_rest_q097,G7_loss_ref,True,0.0,1e-12,
+S_rest_q097,G8_loss_nonneg,True,0.0,-1e-12,lower bound >= -1e-12
+S_rest_q097,G12_energy_independent_of_motion,True,2.710505431213761e-20,1.0006508296577745e-12,
+S_rest_q097,G9_force_sum_zero,True,0.0,1e-11,
+S_rest_q097,G10_total_moment_about_origin_O0,True,0.0,1e-13,M_scale=0.0
+S_rest_q097,G10_total_moment_about_origin_O1,True,0.0,1e-13,M_scale=0.0
+S_rest_q097,G11_mechanical_power,True,0.0,1e-12,"P_mech=0.0, loss=0.0"
+S_rest_q097,tag_loss_zero,True,0.0,1e-12,
+S_rest_q097,tag_dissip_zero_F,True,0.0,1e-11,
+S_rest_q097,tag_dissip_zero_T,True,0.0,1e-12,
+S_rest_q097,tag_torque_zero_full_moment,True,0.0,1e-12,
+S_rest_q097,tag_torque_zero_dT,True,0.0,1e-12,
+N_app_sym_q090,G1_finite,True,0.0,0.0,count of nonfinite entries
+N_app_sym_q090,G2_baseline_zero_loss,True,0.0,1e-12,
+N_app_sym_q090,G3_full_force_ref,True,1.2212453270876722e-14,1.7658710562414392e-11,ref_inf=0.7658710562414394
+N_app_sym_q090,G4_full_moment_ref,True,1.6696713456276768e-16,1.0000000000000016e-12,ref_inf=1.6696713456276768e-16
+N_app_sym_q090,G5_dissip_force_ref,True,1.2323475573339238e-14,1.0800000000000124e-11,ref_inf=0.0800000000000124
+N_app_sym_q090,G6_dissip_moment_ref,True,1.6696713456276768e-16,1.0000000000000016e-12,ref_inf=1.6696713456276768e-16
+N_app_sym_q090,G7_loss_ref,True,1.3877787807814457e-17,1.8000000000000002e-12,
+N_app_sym_q090,G8_loss_nonneg,True,0.08000000000000004,-1e-12,lower bound >= -1e-12
+N_app_sym_q090,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+N_app_sym_q090,G9_force_sum_zero,True,0.0,1.16e-11,
+N_app_sym_q090,G10_total_moment_about_origin_O0,True,2.168404344971009e-19,1.5812574781530268e-13,M_scale=0.00581257478153027
+N_app_sym_q090,G10_total_moment_about_origin_O1,True,0.0,1.6629868326792508e-13,M_scale=0.006629868326792507
+N_app_sym_q090,G11_mechanical_power,True,4.163336342344337e-17,2.600000000000001e-12,"P_mech=-0.08000000000000008, loss=0.08000000000000004"
+N_app_sym_q090,tag_approach_ref_wn_negative,True,-0.8,0.0,strict < 0
+N_app_sym_q090,tag_approach_loss_positive,True,0.08000000000000004,1e-09,strict > lower bound
+N_app_sym_q090,tag_approach_push_apart_on_i,True,0.10000000000000009,0.0,"dot(dF_0, -n) strict > 0"
+N_app_sym_q090,tag_normal_only_transverse_zero,True,0.0,1e-11,
+N_app_sym_q090,tag_normal_only_dT_zero,True,0.0,1e-12,
+N_app_asym_q085,G1_finite,True,0.0,0.0,count of nonfinite entries
+N_app_asym_q085,G2_baseline_zero_loss,True,0.0,1e-12,
+N_app_asym_q085,G3_full_force_ref,True,0.0,2.281249745572959e-11,ref_inf=1.2812497455729592
+N_app_asym_q085,G4_full_moment_ref,True,0.0,1.0000000000000004e-12,ref_inf=4.694595406862234e-17
+N_app_asym_q085,G5_dissip_force_ref,True,5.551115123125783e-17,1.059999999999989e-11,ref_inf=0.05999999999998901
+N_app_asym_q085,G6_dissip_moment_ref,True,0.0,1.0000000000000004e-12,ref_inf=4.694595406862234e-17
+N_app_asym_q085,G7_loss_ref,True,9.256484467812243e-15,1.45e-12,
+N_app_asym_q085,G8_loss_nonneg,True,0.04499999999999076,-1e-12,lower bound >= -1e-12
+N_app_asym_q085,G12_energy_independent_of_motion,True,0.0,1.047096669550173e-12,
+N_app_asym_q085,G9_force_sum_zero,True,0.0,1.1199999999999778e-11,
+N_app_asym_q085,G10_total_moment_about_origin_O0,True,3.2526065174565133e-18,1.421601650192356e-13,M_scale=0.004216016501923559
+N_app_asym_q085,G10_total_moment_about_origin_O1,True,3.469446951953614e-18,1.484814824193344e-13,M_scale=0.004848148241933439
+N_app_asym_q085,G11_mechanical_power,True,6.938893903907228e-18,1.899999999999815e-12,"P_mech=-0.044999999999990756, loss=0.04499999999999076"
+N_app_asym_q085,tag_approach_ref_wn_negative,True,-0.6000000000000001,0.0,strict < 0
+N_app_asym_q085,tag_approach_loss_positive,True,0.04499999999999076,1e-09,strict > lower bound
+N_app_asym_q085,tag_approach_push_apart_on_i,True,0.07499999999998459,0.0,"dot(dF_0, -n) strict > 0"
+N_app_asym_q085,tag_normal_only_transverse_zero,True,2.1316300142831553e-15,1e-11,
+N_app_asym_q085,tag_normal_only_dT_zero,True,4.694595406862234e-17,1e-12,
+N_app_offcenter_z,G1_finite,True,0.0,0.0,count of nonfinite entries
+N_app_offcenter_z,G2_baseline_zero_loss,True,0.0,1e-12,
+N_app_offcenter_z,G3_full_force_ref,True,0.0,1.9223661965709738e-11,ref_inf=0.9223661965709739
+N_app_offcenter_z,G4_full_moment_ref,True,1.0842021724855044e-19,1.0000000000000014e-12,ref_inf=1.4268100589909238e-16
+N_app_offcenter_z,G5_dissip_force_ref,True,2.7755575615628914e-17,1.05e-11,ref_inf=0.05000000000000002
+N_app_offcenter_z,G6_dissip_moment_ref,True,1.0842021724855044e-19,1.0000000000000014e-12,ref_inf=1.4268100589909238e-16
+N_app_offcenter_z,G7_loss_ref,True,2.3592239273284576e-15,1.3125e-12,
+N_app_offcenter_z,G8_loss_nonneg,True,0.031250000000002366,-1e-12,lower bound >= -1e-12
+N_app_offcenter_z,G12_energy_independent_of_motion,True,4.336808689942018e-19,1.028640977635635e-12,
+N_app_offcenter_z,G9_force_sum_zero,True,0.0,1.1e-11,
+N_app_offcenter_z,G10_total_moment_about_origin_O0,True,1.1926223897340549e-18,1.360428403642696e-13,M_scale=0.00360428403642696
+N_app_offcenter_z,G10_total_moment_about_origin_O1,True,8.673617379884035e-19,1.4118826898428042e-13,M_scale=0.004118826898428041
+N_app_offcenter_z,G11_mechanical_power,True,6.938893903907228e-18,1.6250000000000473e-12,"P_mech=-0.03125000000000237, loss=0.031250000000002366"
+N_app_offcenter_z,tag_approach_ref_wn_negative,True,-0.5,0.0,strict < 0
+N_app_offcenter_z,tag_approach_loss_positive,True,0.031250000000002366,1e-09,strict > lower bound
+N_app_offcenter_z,tag_approach_push_apart_on_i,True,0.06250000000000475,0.0,"dot(dF_0, -n) strict > 0"
+N_app_offcenter_z,tag_normal_only_transverse_zero,True,6.2713821375003224e-15,1e-11,
+N_app_offcenter_z,tag_normal_only_dT_zero,True,1.4268100589909238e-16,1e-12,
+N_sep_q090,G1_finite,True,0.0,0.0,count of nonfinite entries
+N_sep_q090,G2_baseline_zero_loss,True,0.0,1e-12,
+N_sep_q090,G3_full_force_ref,True,1.2434497875801753e-14,1.685871056241427e-11,ref_inf=0.685871056241427
+N_sep_q090,G4_full_moment_ref,True,1.6704744583480378e-16,1e-12,ref_inf=0.0
+N_sep_q090,G5_dissip_force_ref,True,1.2323475573339238e-14,1e-11,ref_inf=0.0
+N_sep_q090,G6_dissip_moment_ref,True,1.6704744583480378e-16,1e-12,ref_inf=0.0
+N_sep_q090,G7_loss_ref,True,7.919286321057364e-15,1e-12,
+N_sep_q090,G8_loss_nonneg,True,-7.919286321057364e-15,-1e-12,lower bound >= -1e-12
+N_sep_q090,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+N_sep_q090,G9_force_sum_zero,True,0.0,1.0000000000000247e-11,
+N_sep_q090,G10_total_moment_about_origin_O0,True,1.3610511894481161e-18,1.000000000000105e-13,M_scale=1.0504061250535664e-15
+N_sep_q090,G10_total_moment_about_origin_O1,True,1.3610511894481655e-18,1.0000000000001151e-13,M_scale=1.1511250954664362e-15
+N_sep_q090,G11_mechanical_power,True,3.2261954120251175e-17,9.999999999999996e-13,"P_mech=7.887024366937113e-15, loss=-7.919286321057364e-15"
+N_sep_q090,tag_loss_zero,True,7.919286321057364e-15,1e-12,
+N_sep_q090,tag_dissip_zero_F,True,1.2323475573339238e-14,1e-11,
+N_sep_q090,tag_dissip_zero_T,True,1.6704744583480378e-16,1e-12,
+N_sep_q090,tag_torque_zero_full_moment,True,1.6704744583480378e-16,1e-12,
+N_sep_q090,tag_torque_zero_dT,True,1.6704744583480378e-16,1e-12,
+N_sep_q090,tag_separation_conservative_still_present,True,0.6858710562414394,0.001,strict > lower bound
+N_sep_q085,G1_finite,True,0.0,0.0,count of nonfinite entries
+N_sep_q085,G2_baseline_zero_loss,True,0.0,1e-12,
+N_sep_q085,G3_full_force_ref,True,0.0,2.221249745572992e-11,ref_inf=1.2212497455729923
+N_sep_q085,G4_full_moment_ref,True,0.0,1.0000000000000028e-12,ref_inf=2.809171580474554e-16
+N_sep_q085,G5_dissip_force_ref,True,5.030239065369552e-17,1.0000000000000219e-11,ref_inf=2.2032718278231795e-14
+N_sep_q085,G6_dissip_moment_ref,True,0.0,1.0000000000000028e-12,ref_inf=2.809171580474554e-16
+N_sep_q085,G7_loss_ref,True,1.4100939698068355e-14,1e-12,
+N_sep_q085,G8_loss_nonneg,True,-1.4100939698068352e-14,-1e-12,lower bound >= -1e-12
+N_sep_q085,G12_energy_independent_of_motion,True,0.0,1.047096669550173e-12,
+N_sep_q085,G9_force_sum_zero,True,0.0,1.0000000000000439e-11,
+N_sep_q085,G10_total_moment_about_origin_O0,True,1.2827109616693158e-18,1.0000000000001798e-13,M_scale=1.7975440245508156e-15
+N_sep_q085,G10_total_moment_about_origin_O1,True,1.2827109616692665e-18,1.0000000000001983e-13,M_scale=1.982821128612662e-15
+N_sep_q085,G11_mechanical_power,True,3.2193530018368224e-17,9.999999999999996e-13,"P_mech=1.4068746168049984e-14, loss=-1.4100939698068352e-14"
+N_sep_q085,tag_loss_zero,True,1.4100939698068352e-14,1e-12,
+N_sep_q085,tag_dissip_zero_F,True,2.19824158875781e-14,1e-11,
+N_sep_q085,tag_dissip_zero_T,True,2.809171580474554e-16,1e-12,
+N_sep_q085,tag_torque_zero_full_moment,True,2.809171580474554e-16,1e-12,
+N_sep_q085,tag_torque_zero_dT,True,2.809171580474554e-16,1e-12,
+N_sep_q085,tag_separation_conservative_still_present,True,1.2212497455729923,0.001,strict > lower bound
+T_pure_t1,G1_finite,True,0.0,0.0,count of nonfinite entries
+T_pure_t1,G2_baseline_zero_loss,True,0.0,1e-12,
+T_pure_t1,G3_full_force_ref,True,0.0,1.7191416857263993e-11,ref_inf=0.7191416857263994
+T_pure_t1,G4_full_moment_ref,True,0.0,1.095990002132162e-12,ref_inf=0.00959900021321622
+T_pure_t1,G5_dissip_force_ref,True,0.0,1.3338782682857814e-11,ref_inf=0.3338782682857815
+T_pure_t1,G6_dissip_moment_ref,True,0.0,1.095990002132162e-12,ref_inf=0.00959900021321622
+T_pure_t1,G7_loss_ref,True,0.0,3.0867391767861347e-12,
+T_pure_t1,G8_loss_nonneg,True,0.20867391767861346,-1e-12,lower bound >= -1e-12
+T_pure_t1,G12_energy_independent_of_motion,True,0.0,1.0102522448015123e-12,
+T_pure_t1,G9_force_sum_zero,True,0.0,1.667756536571563e-11,
+T_pure_t1,G10_total_moment_about_origin_O0,True,0.0,5.37810296595324e-13,M_scale=0.0437810296595324
+T_pure_t1,G10_total_moment_about_origin_O1,True,1.734723475976807e-18,5.715037008035242e-13,M_scale=0.04715037008035242
+T_pure_t1,G11_mechanical_power,True,0.0,5.173478353572269e-12,"P_mech=-0.20867391767861346, loss=0.20867391767861346"
+T_pure_t1,tag_tangential_ref_wn_zero,True,5.551115123125783e-17,1e-12,
+T_pure_t1,tag_tangential_normal_force_zero,True,2.7755575615628914e-17,1.4173478353572268e-11,
+T_pure_t1,tag_tangential_cos_alignment,True,0.9999999999999999,0.999999999999,cos >= lower bound
+T_pure_t1,tag_friction_loss_positive,True,0.20867391767861346,1e-09,strict > lower bound
+T_pure_t1,tag_friction_force_norm_positive,True,0.4173478353572269,0.0001,strict > lower bound
+T_pure_oblique,G1_finite,True,0.0,0.0,count of nonfinite entries
+T_pure_oblique,G2_baseline_zero_loss,True,0.0,1e-12,
+T_pure_oblique,G3_full_force_ref,True,2.220446049250313e-16,2.1364983661860003e-11,ref_inf=1.1364983661860004
+T_pure_oblique,G4_full_moment_ref,True,8.673617379884035e-19,1.1309448502879267e-12,ref_inf=0.01309448502879268
+T_pure_oblique,G5_dissip_force_ref,True,1.1102230246251565e-16,1.4761630919560974e-11,ref_inf=0.4761630919560974
+T_pure_oblique,G6_dissip_moment_ref,True,8.673617379884035e-19,1.1309448502879267e-12,ref_inf=0.01309448502879268
+T_pure_oblique,G7_loss_ref,True,1.1102230246251565e-16,6.1584334961910555e-12,
+T_pure_oblique,G8_loss_nonneg,True,0.5158433496191055,-1e-12,lower bound >= -1e-12
+T_pure_oblique,G12_energy_independent_of_motion,True,4.336808689942018e-19,1.0274922520661158e-12,
+T_pure_oblique,G9_force_sum_zero,True,0.0,1.9523261839121943e-11,
+T_pure_oblique,G10_total_moment_about_origin_O0,True,1.734723475976807e-18,8.250420698880657e-13,M_scale=0.07250420698880658
+T_pure_oblique,G10_total_moment_about_origin_O1,True,3.469446951953614e-18,8.842303848870112e-13,M_scale=0.07842303848870114
+T_pure_oblique,G11_mechanical_power,True,0.0,1.131686699238211e-11,"P_mech=-0.5158433496191055, loss=0.5158433496191055"
+T_pure_oblique,tag_tangential_ref_wn_zero,True,5.551115123125783e-17,1e-12,
+T_pure_oblique,tag_tangential_normal_force_zero,True,1.6653345369377348e-16,1.715346018137993e-11,
+T_pure_oblique,tag_tangential_cos_alignment,True,1.0,0.999999999999,cos >= lower bound
+T_pure_oblique,tag_friction_loss_positive,True,0.5158433496191055,1e-09,strict > lower bound
+T_pure_oblique,tag_friction_force_norm_positive,True,0.7153460181379931,0.0001,strict > lower bound
+T_pure_qhigh,G1_finite,True,0.0,0.0,count of nonfinite entries
+T_pure_qhigh,G2_baseline_zero_loss,True,0.0,1e-12,
+T_pure_qhigh,G3_full_force_ref,True,0.0,1.0692910487797906e-11,ref_inf=0.06929104877979056
+T_pure_qhigh,G4_full_moment_ref,True,5.421010862427522e-20,1.007326223234016e-12,ref_inf=0.0007326223234015948
+T_pure_qhigh,G5_dissip_force_ref,True,0.0,1.0296009019556198e-11,ref_inf=0.02960090195561999
+T_pure_qhigh,G6_dissip_moment_ref,True,5.421010862427522e-20,1.007326223234016e-12,ref_inf=0.0007326223234015948
+T_pure_qhigh,G7_loss_ref,True,0.0,1.1184036078224799e-12,
+T_pure_qhigh,G8_loss_nonneg,True,0.011840360782247997,-1e-12,lower bound >= -1e-12
+T_pure_qhigh,G12_energy_independent_of_motion,True,0.0,1.0014030774920925e-12,
+T_pure_qhigh,G9_force_sum_zero,True,0.0,1.0592018039112399e-11,
+T_pure_qhigh,G10_total_moment_about_origin_O0,True,2.168404344971009e-19,1.4653962601950489e-13,M_scale=0.004653962601950489
+T_pure_qhigh,G10_total_moment_about_origin_O1,True,1.0842021724855044e-19,1.497779556738942e-13,M_scale=0.0049777955673894194
+T_pure_qhigh,G11_mechanical_power,True,0.0,1.2960090195561999e-12,"P_mech=-0.011840360782247997, loss=0.011840360782247997"
+T_pure_qhigh,tag_tangential_ref_wn_zero,True,0.0,1e-12,
+T_pure_qhigh,tag_tangential_normal_force_zero,True,1.734723475976807e-18,1.041861997004114e-11,
+T_pure_qhigh,tag_tangential_cos_alignment,True,1.0000000000000002,0.999999999999,cos >= lower bound
+T_pure_qhigh,tag_friction_loss_positive,True,0.011840360782247997,1e-09,strict > lower bound
+T_pure_qhigh,tag_friction_force_norm_positive,True,0.04186199700411406,0.0001,strict > lower bound
+Spin_pure_i,G1_finite,True,0.0,0.0,count of nonfinite entries
+Spin_pure_i,G2_baseline_zero_loss,True,0.0,1e-12,
+Spin_pure_i,G3_full_force_ref,True,2.220446049250313e-16,2.0181881485962893e-11,ref_inf=1.0181881485962894
+Spin_pure_i,G4_full_moment_ref,True,0.0,1.1246189096330735e-12,ref_inf=0.012461890963307347
+Spin_pure_i,G5_dissip_force_ref,True,5.551115123125783e-17,1.4430894564731499e-11,ref_inf=0.44308945647315
+Spin_pure_i,G6_dissip_moment_ref,True,0.0,1.1246189096330735e-12,ref_inf=0.012461890963307347
+Spin_pure_i,G7_loss_ref,True,6.938893903907228e-18,1.2492378192661468e-12,
+Spin_pure_i,G8_loss_nonneg,True,0.024923781926614694,-1e-12,lower bound >= -1e-12
+Spin_pure_i,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+Spin_pure_i,G9_force_sum_zero,True,0.0,1.8861789129463e-11,
+Spin_pure_i,G10_total_moment_about_origin_O0,True,0.0,6.711741443483699e-13,M_scale=0.05711741443483699
+Spin_pure_i,G10_total_moment_about_origin_O1,True,0.0,7.164409134420271e-13,M_scale=0.06164409134420271
+Spin_pure_i,G11_mechanical_power,True,0.0,1.4984756385322937e-12,"P_mech=-0.024923781926614694, loss=0.024923781926614694"
+Spin_pure_i,tag_spin_only_input_v_zero,True,0.0,0.0,
+Spin_pure_i,tag_friction_loss_positive,True,0.024923781926614694,1e-09,strict > lower bound
+Spin_pure_i,tag_friction_force_norm_positive,True,0.5538618205914375,0.0001,strict > lower bound
+Spin_pure_i,tag_friction_loss_positive,True,0.024923781926614694,1e-09,strict > lower bound
+Spin_pure_i,tag_friction_force_norm_positive,True,0.5538618205914375,0.0001,strict > lower bound
+Spin_both_3d,G1_finite,True,0.0,0.0,count of nonfinite entries
+Spin_both_3d,G2_baseline_zero_loss,True,0.0,1e-12,
+Spin_both_3d,G3_full_force_ref,True,1.1102230246251565e-16,1.6203558819882684e-11,ref_inf=0.6203558819882684
+Spin_both_3d,G4_full_moment_ref,True,1.0842021724855044e-19,1.0717749625045467e-12,ref_inf=0.007177496250454673
+Spin_both_3d,G5_dissip_force_ref,True,0.0,1.2469676129188703e-11,ref_inf=0.24696761291887045
+Spin_both_3d,G6_dissip_moment_ref,True,1.0842021724855044e-19,1.0717749625045467e-12,ref_inf=0.007177496250454673
+Spin_both_3d,G7_loss_ref,True,0.0,1.0293559596643595e-12,
+Spin_both_3d,G8_loss_nonneg,True,0.002935595966435961,-1e-12,lower bound >= -1e-12
+Spin_both_3d,G12_energy_independent_of_motion,True,0.0,1.0072896794427102e-12,
+Spin_both_3d,G9_force_sum_zero,True,0.0,1.493935225837741e-11,
+Spin_both_3d,G10_total_moment_about_origin_O0,True,8.673617379884035e-19,4.3025021725782063e-13,M_scale=0.03302502172578206
+Spin_both_3d,G10_total_moment_about_origin_O1,True,4.336808689942018e-19,4.552978894077412e-13,M_scale=0.03552978894077412
+Spin_both_3d,G11_mechanical_power,True,0.0,1.1099592425569657e-12,"P_mech=-0.002935595966435961, loss=0.002935595966435961"
+Spin_both_3d,tag_spin_only_input_v_zero,True,0.0,0.0,
+Spin_both_3d,tag_friction_loss_positive,True,0.002935595966435961,1e-09,strict > lower bound
+Spin_both_3d,tag_friction_force_norm_positive,True,0.3121631794131252,0.0001,strict > lower bound
+Spin_both_3d,tag_friction_loss_positive,True,0.002935595966435961,1e-09,strict > lower bound
+Spin_both_3d,tag_friction_force_norm_positive,True,0.3121631794131252,0.0001,strict > lower bound
+Spin_unequal_r,G1_finite,True,0.0,0.0,count of nonfinite entries
+Spin_unequal_r,G2_baseline_zero_loss,True,0.0,1e-12,
+Spin_unequal_r,G3_full_force_ref,True,0.0,2.1453149780066715e-11,ref_inf=1.1453149780066716
+Spin_unequal_r,G4_full_moment_ref,True,1.734723475976807e-18,1.1154868255827398e-12,ref_inf=0.01154868255827398
+Spin_unequal_r,G5_dissip_force_ref,True,1.6653345369377348e-16,1.409759063259102e-11,ref_inf=0.409759063259102
+Spin_unequal_r,G6_dissip_moment_ref,True,1.734723475976807e-18,1.1154868255827398e-12,ref_inf=0.01154868255827398
+Spin_unequal_r,G7_loss_ref,True,4.336808689942018e-19,1.0323261247703985e-12,
+Spin_unequal_r,G8_loss_nonneg,True,0.003232612477039847,-1e-12,lower bound >= -1e-12
+Spin_unequal_r,G12_energy_independent_of_motion,True,0.0,1.0343049119341412e-12,
+Spin_unequal_r,G9_force_sum_zero,True,0.0,1.8195181265182035e-11,
+Spin_unequal_r,G10_total_moment_about_origin_O0,True,5.204170427930421e-18,6.947485250708818e-13,M_scale=0.059474852507088186
+Spin_unequal_r,G10_total_moment_about_origin_O1,True,5.204170427930421e-18,7.436172787438576e-13,M_scale=0.06436172787438577
+Spin_unequal_r,G11_mechanical_power,True,4.336808689942018e-19,1.066154260248064e-12,"P_mech=-0.0032326124770398466, loss=0.003232612477039847"
+Spin_unequal_r,tag_spin_only_input_v_zero,True,0.0,0.0,
+Spin_unequal_r,tag_friction_loss_positive,True,0.003232612477039847,1e-09,strict > lower bound
+Spin_unequal_r,tag_friction_force_norm_positive,True,0.5890376130582269,0.0001,strict > lower bound
+Spin_unequal_r,tag_friction_loss_positive,True,0.003232612477039847,1e-09,strict > lower bound
+Spin_unequal_r,tag_friction_force_norm_positive,True,0.5890376130582269,0.0001,strict > lower bound
+C_mix_1,G1_finite,True,0.0,0.0,count of nonfinite entries
+C_mix_1,G2_baseline_zero_loss,True,0.0,1e-12,
+C_mix_1,G3_full_force_ref,True,2.7755575615628914e-16,2.2129501278414746e-11,ref_inf=1.212950127841475
+C_mix_1,G4_full_moment_ref,True,1.734723475976807e-18,1.1511440847431821e-12,ref_inf=0.015114408474318226
+C_mix_1,G5_dissip_force_ref,True,5.551115123125783e-17,1.5526148536115717e-11,ref_inf=0.5526148536115718
+C_mix_1,G6_dissip_moment_ref,True,1.734723475976807e-18,1.1511440847431821e-12,ref_inf=0.015114408474318226
+C_mix_1,G7_loss_ref,True,1.1102230246251565e-16,6.430430013387817e-12,
+C_mix_1,G8_loss_nonneg,True,0.5430430013387819,-1e-12,lower bound >= -1e-12
+C_mix_1,G12_energy_independent_of_motion,True,4.336808689942018e-19,1.0274922520661158e-12,
+C_mix_1,G9_force_sum_zero,True,0.0,2.1052297072231436e-11,
+C_mix_1,G10_total_moment_about_origin_O0,True,3.469446951953614e-18,8.25053782540674e-13,M_scale=0.07250537825406742
+C_mix_1,G10_total_moment_about_origin_O1,True,1.734723475976807e-18,8.842436813374462e-13,M_scale=0.07842436813374462
+C_mix_1,G11_mechanical_power,True,0.0,1.1860860026775638e-11,"P_mech=-0.5430430013387819, loss=0.5430430013387819"
+C_mix_1,unknown_tag_mixed_active,False,1.0,0.0,unrecognized tag in frozen cases.json
+C_mix_2_unequal_z_b_u,G1_finite,True,0.0,0.0,count of nonfinite entries
+C_mix_2_unequal_z_b_u,G2_baseline_zero_loss,True,0.0,1e-12,
+C_mix_2_unequal_z_b_u,G3_full_force_ref,True,1.1102230246251565e-16,1.5469025589194364e-11,ref_inf=0.5469025589194365
+C_mix_2_unequal_z_b_u,G4_full_moment_ref,True,1.734723475976807e-18,1.0679978544793747e-12,ref_inf=0.006799785447937473
+C_mix_2_unequal_z_b_u,G5_dissip_force_ref,True,5.551115123125783e-17,1.1974750277950761e-11,ref_inf=0.19747502779507614
+C_mix_2_unequal_z_b_u,G6_dissip_moment_ref,True,1.734723475976807e-18,1.0679978544793747e-12,ref_inf=0.006799785447937473
+C_mix_2_unequal_z_b_u,G7_loss_ref,True,2.7755575615628914e-17,3.2631351970665306e-12,
+C_mix_2_unequal_z_b_u,G8_loss_nonneg,True,0.2263135197066531,-1e-12,lower bound >= -1e-12
+C_mix_2_unequal_z_b_u,G12_energy_independent_of_motion,True,0.0,1.0057226007015028e-12,
+C_mix_2_unequal_z_b_u,G9_force_sum_zero,True,0.0,1.3949500555901522e-11,
+C_mix_2_unequal_z_b_u,G10_total_moment_about_origin_O0,True,1.734723475976807e-18,4.1264704872191616e-13,M_scale=0.03126470487219162
+C_mix_2_unequal_z_b_u,G10_total_moment_about_origin_O1,True,8.673617379884035e-19,4.3507464557022703e-13,M_scale=0.033507464557022706
+C_mix_2_unequal_z_b_u,G11_mechanical_power,True,5.551115123125783e-17,5.613839746806907e-12,"P_mech=-0.22631351970665314, loss=0.2263135197066531"
+C_mix_2_unequal_z_b_u,unknown_tag_mixed_active,False,1.0,0.0,unrecognized tag in frozen cases.json
+C_mix_3_lowcomp,G1_finite,True,0.0,0.0,count of nonfinite entries
+C_mix_3_lowcomp,G2_baseline_zero_loss,True,0.0,1e-12,
+C_mix_3_lowcomp,G3_full_force_ref,True,4.440892098500626e-16,3.77802745313377e-11,ref_inf=2.7780274531337703
+C_mix_3_lowcomp,G4_full_moment_ref,True,1.0408340855860843e-17,1.2449798857348876e-12,ref_inf=0.024497988573488772
+C_mix_3_lowcomp,G5_dissip_force_ref,True,5.551115123125783e-16,2.4029152893341686e-11,ref_inf=1.402915289334169
+C_mix_3_lowcomp,G6_dissip_moment_ref,True,1.0408340855860843e-17,1.2449798857348876e-12,ref_inf=0.024497988573488772
+C_mix_3_lowcomp,G7_loss_ref,True,1.1102230246251565e-16,8.838446464664893e-12,
+C_mix_3_lowcomp,G8_loss_nonneg,True,0.7838446464664894,-1e-12,lower bound >= -1e-12
+C_mix_3_lowcomp,G12_energy_independent_of_motion,True,0.0,1.1227389464168308e-12,
+C_mix_3_lowcomp,G9_force_sum_zero,True,0.0,3.805830578668339e-11,
+C_mix_3_lowcomp,G10_total_moment_about_origin_O0,True,3.469446951953614e-18,1.8446606548244052e-12,M_scale=0.17446606548244054
+C_mix_3_lowcomp,G10_total_moment_about_origin_O1,True,1.3877787807814457e-17,2.0104625956844495e-12,M_scale=0.19104625956844498
+C_mix_3_lowcomp,G11_mechanical_power,True,0.0,1.7157388058594667e-11,"P_mech=-0.7838446464664894, loss=0.7838446464664894"
+C_mix_3_lowcomp,unknown_tag_mixed_active,False,1.0,0.0,unrecognized tag in frozen cases.json
+C_mix_1_u065,G1_finite,True,0.0,0.0,count of nonfinite entries
+C_mix_1_u065,G2_baseline_zero_loss,True,0.0,1e-12,
+C_mix_1_u065,G3_full_force_ref,True,2.7755575615628914e-16,2.2129501278414746e-11,ref_inf=1.212950127841475
+C_mix_1_u065,G4_full_moment_ref,True,1.734723475976807e-18,1.1511440847431821e-12,ref_inf=0.015114408474318226
+C_mix_1_u065,G5_dissip_force_ref,True,5.551115123125783e-17,1.5526148536115717e-11,ref_inf=0.5526148536115718
+C_mix_1_u065,G6_dissip_moment_ref,True,1.734723475976807e-18,1.1511440847431821e-12,ref_inf=0.015114408474318226
+C_mix_1_u065,G7_loss_ref,True,1.1102230246251565e-16,6.430430013387817e-12,
+C_mix_1_u065,G8_loss_nonneg,True,0.5430430013387819,-1e-12,lower bound >= -1e-12
+C_mix_1_u065,G12_energy_independent_of_motion,True,4.336808689942018e-19,1.0274922520661158e-12,
+C_mix_1_u065,G9_force_sum_zero,True,0.0,2.1052297072231436e-11,
+C_mix_1_u065,G10_total_moment_about_origin_O0,True,3.469446951953614e-18,8.25053782540674e-13,M_scale=0.07250537825406742
+C_mix_1_u065,G10_total_moment_about_origin_O1,True,1.734723475976807e-18,8.842436813374462e-13,M_scale=0.07842436813374462
+C_mix_1_u065,G11_mechanical_power,True,0.0,1.1860860026775638e-11,"P_mech=-0.5430430013387819, loss=0.5430430013387819"
+C_mix_1_u065,unknown_tag_mixed_active,False,1.0,0.0,unrecognized tag in frozen cases.json
+Z_common_translation,G1_finite,True,0.0,0.0,count of nonfinite entries
+Z_common_translation,G2_baseline_zero_loss,True,0.0,1e-12,
+Z_common_translation,G3_full_force_ref,True,1.1102230246251565e-16,1.685871056241427e-11,ref_inf=0.685871056241427
+Z_common_translation,G4_full_moment_ref,True,0.0,1e-12,ref_inf=0.0
+Z_common_translation,G5_dissip_force_ref,True,0.0,1e-11,ref_inf=0.0
+Z_common_translation,G6_dissip_moment_ref,True,0.0,1e-12,ref_inf=0.0
+Z_common_translation,G7_loss_ref,True,0.0,1e-12,
+Z_common_translation,G8_loss_nonneg,True,0.0,-1e-12,lower bound >= -1e-12
+Z_common_translation,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+Z_common_translation,G9_force_sum_zero,True,0.0,1e-11,
+Z_common_translation,G10_total_moment_about_origin_O0,True,0.0,1e-13,M_scale=0.0
+Z_common_translation,G10_total_moment_about_origin_O1,True,0.0,1e-13,M_scale=0.0
+Z_common_translation,G11_mechanical_power,True,0.0,1e-12,"P_mech=0.0, loss=0.0"
+Z_common_translation,tag_motion_input_nonzero,True,0.4,0.0,strict > 0
+Z_common_translation,tag_loss_zero,True,0.0,1e-12,
+Z_common_translation,tag_dissip_zero_F,True,0.0,1e-11,
+Z_common_translation,tag_dissip_zero_T,True,0.0,1e-12,
+Z_common_translation,tag_torque_zero_full_moment,True,0.0,1e-12,
+Z_common_translation,tag_torque_zero_dT,True,0.0,1e-12,
+Z_common_translation,tag_loss_zero,True,0.0,1e-12,
+Z_rigid_body_rotation,G1_finite,True,0.0,0.0,count of nonfinite entries
+Z_rigid_body_rotation,G2_baseline_zero_loss,True,0.0,1e-12,
+Z_rigid_body_rotation,G3_full_force_ref,True,7.216449660063518e-16,1.5136845565874903e-11,ref_inf=0.5136845565874905
+Z_rigid_body_rotation,G4_full_moment_ref,True,2.1148603340897534e-17,1e-12,ref_inf=0.0
+Z_rigid_body_rotation,G5_dissip_force_ref,True,7.216449660063518e-16,1e-11,ref_inf=0.0
+Z_rigid_body_rotation,G6_dissip_moment_ref,True,2.1148603340897534e-17,1e-12,ref_inf=0.0
+Z_rigid_body_rotation,G7_loss_ref,True,1.0195446815647529e-32,1e-12,
+Z_rigid_body_rotation,G8_loss_nonneg,True,1.0195446815647529e-32,-1e-12,lower bound >= -1e-12
+Z_rigid_body_rotation,G12_energy_independent_of_motion,True,0.0,1.0102522448015123e-12,
+Z_rigid_body_rotation,G9_force_sum_zero,True,0.0,1.0000000000000014e-11,
+Z_rigid_body_rotation,G10_total_moment_about_origin_O0,True,4.1959419293415242e-19,1.0000000000000096e-13,M_scale=9.622567692795851e-17
+Z_rigid_body_rotation,G10_total_moment_about_origin_O1,True,4.1959419293415242e-19,1.0000000000000104e-13,M_scale=1.0359914836893202e-16
+Z_rigid_body_rotation,G11_mechanical_power,True,8.391883858682892e-20,1.0000000000000038e-12,"P_mech=-8.391883858683911e-20, loss=1.0195446815647529e-32"
+Z_rigid_body_rotation,tag_motion_input_nonzero,True,0.4,0.0,strict > 0
+Z_rigid_body_rotation,tag_loss_zero,True,1.0195446815647529e-32,1e-12,
+Z_rigid_body_rotation,tag_dissip_zero_F,True,7.216449660063518e-16,1e-11,
+Z_rigid_body_rotation,tag_dissip_zero_T,True,2.1148603340897534e-17,1e-12,
+Z_rigid_body_rotation,tag_torque_zero_full_moment,True,2.1148603340897534e-17,1e-12,
+Z_rigid_body_rotation,tag_torque_zero_dT,True,2.1148603340897534e-17,1e-12,
+Z_rigid_body_rotation,tag_loss_zero,True,1.0195446815647529e-32,1e-12,
+Z_spin_about_normal,G1_finite,True,0.0,0.0,count of nonfinite entries
+Z_spin_about_normal,G2_baseline_zero_loss,True,0.0,1e-12,
+Z_spin_about_normal,G3_full_force_ref,True,1.1102230246251565e-16,1.685871056241427e-11,ref_inf=0.685871056241427
+Z_spin_about_normal,G4_full_moment_ref,True,7.703719777548943e-34,1e-12,ref_inf=3.480155121558412e-18
+Z_spin_about_normal,G5_dissip_force_ref,True,4.930380657631324e-32,1.0000000000000001e-11,ref_inf=1.933419511976895e-16
+Z_spin_about_normal,G6_dissip_moment_ref,True,7.703719777548943e-34,1e-12,ref_inf=3.480155121558412e-18
+Z_spin_about_normal,G7_loss_ref,True,8.552847072295026e-50,1e-12,
+Z_spin_about_normal,G8_loss_nonneg,True,3.353948216337942e-34,-1e-12,lower bound >= -1e-12
+Z_spin_about_normal,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+Z_spin_about_normal,G9_force_sum_zero,True,0.0,1.0000000000000003e-11,
+Z_spin_about_normal,G10_total_moment_about_origin_O0,True,3.851859888774472e-34,1.000000000000002e-13,M_scale=1.9938533301331486e-17
+Z_spin_about_normal,G10_total_moment_about_origin_O1,True,7.703719777548943e-34,1.0000000000000022e-13,M_scale=2.1518704588754264e-17
+Z_spin_about_normal,G11_mechanical_power,True,4.979116724365296e-35,1e-12,"P_mech=-3.851859888774472e-34, loss=3.353948216337942e-34"
+Z_spin_about_normal,tag_motion_input_nonzero,True,0.5599999999999999,0.0,strict > 0
+Z_spin_about_normal,tag_loss_zero,True,3.353948216337942e-34,1e-12,
+Z_spin_about_normal,tag_dissip_zero_F,True,1.9334195119768954e-16,1e-11,
+Z_spin_about_normal,tag_dissip_zero_T,True,3.4801551215584124e-18,1e-12,
+Z_spin_about_normal,tag_torque_zero_full_moment,True,3.4801551215584124e-18,1e-12,
+Z_spin_about_normal,tag_torque_zero_dT,True,3.4801551215584124e-18,1e-12,
+Z_spin_about_normal,tag_loss_zero,True,3.353948216337942e-34,1e-12,
+Z_reg_0,G1_finite,True,0.0,0.0,count of nonfinite entries
+Z_reg_0,G2_baseline_zero_loss,True,0.0,1e-12,
+Z_reg_0,G3_full_force_ref,True,1.1102230246251565e-16,1.685871056241427e-11,ref_inf=0.685871056241427
+Z_reg_0,G4_full_moment_ref,True,0.0,1e-12,ref_inf=0.0
+Z_reg_0,G5_dissip_force_ref,True,0.0,1e-11,ref_inf=0.0
+Z_reg_0,G6_dissip_moment_ref,True,0.0,1e-12,ref_inf=0.0
+Z_reg_0,G7_loss_ref,True,0.0,1e-12,
+Z_reg_0,G8_loss_nonneg,True,0.0,-1e-12,lower bound >= -1e-12
+Z_reg_0,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+Z_reg_0,G9_force_sum_zero,True,0.0,1e-11,
+Z_reg_0,G10_total_moment_about_origin_O0,True,0.0,1e-13,M_scale=0.0
+Z_reg_0,G10_total_moment_about_origin_O1,True,0.0,1e-13,M_scale=0.0
+Z_reg_0,G11_mechanical_power,True,0.0,1e-12,"P_mech=0.0, loss=0.0"
+Z_reg_1,G1_finite,True,0.0,0.0,count of nonfinite entries
+Z_reg_1,G2_baseline_zero_loss,True,0.0,1e-12,
+Z_reg_1,G3_full_force_ref,True,1.1102230246251565e-16,1.6854698224759923e-11,ref_inf=0.6854698224759924
+Z_reg_1,G4_full_moment_ref,True,3.3881317890172014e-21,1.0001604935061737e-12,ref_inf=1.6049350617380258e-05
+Z_reg_1,G5_dissip_force_ref,True,4.347650711666873e-17,1.0008916305898543e-11,ref_inf=0.0008916305898544587
+Z_reg_1,G6_dissip_moment_ref,True,3.3881317890172014e-21,1.0001604935061737e-12,ref_inf=1.6049350617380258e-05
+Z_reg_1,G7_loss_ref,True,1.6543612251060553e-24,1.0000001114538238e-12,
+Z_reg_1,G8_loss_nonneg,True,1.1145382373180738e-08,-1e-12,lower bound >= -1e-12
+Z_reg_1,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+Z_reg_1,G9_force_sum_zero,True,0.0,1.0017832611797089e-11,
+Z_reg_1,G10_total_moment_about_origin_O0,True,1.926152922056279e-18,1.0114937589192178e-13,M_scale=0.0001149375891921771
+Z_reg_1,G10_total_moment_about_origin_O1,True,1.9244588561617704e-18,1.0124046638265258e-13,M_scale=0.00012404663826525743
+Z_reg_1,G11_mechanical_power,True,2.5808035111654463e-22,1.0000002229076474e-12,"P_mech=-1.1145382373180996e-08, loss=1.1145382373180738e-08"
+Z_reg_2,G1_finite,True,0.0,0.0,count of nonfinite entries
+Z_reg_2,G2_baseline_zero_loss,True,0.0,1e-12,
+Z_reg_2,G3_full_force_ref,True,1.1102230246251565e-16,1.646526769871112e-11,ref_inf=0.6465267698711122
+Z_reg_2,G4_full_moment_ref,True,2.168404344971009e-19,1.0157377145481258e-12,ref_inf=0.001573771454812589
+Z_reg_2,G5_dissip_force_ref,True,1.3877787807814457e-17,1.0874317474895882e-11,ref_inf=0.08743174748958826
+Z_reg_2,G6_dissip_moment_ref,True,2.168404344971009e-19,1.0157377145481258e-12,ref_inf=0.001573771454812589
+Z_reg_2,G7_loss_ref,True,1.3552527156068805e-20,1.00109289684362e-12,
+Z_reg_2,G8_loss_nonneg,True,0.00010928968436198534,-1e-12,lower bound >= -1e-12
+Z_reg_2,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+Z_reg_2,G9_force_sum_zero,True,0.0,1.1748634949791764e-11,
+Z_reg_2,G10_total_moment_about_origin_O0,True,2.168404344971009e-19,2.1270580428328125e-13,M_scale=0.011270580428328125
+Z_reg_2,G10_total_moment_about_origin_O1,True,4.336808689942018e-19,2.21637979642561e-13,M_scale=0.0121637979642561
+Z_reg_2,G11_mechanical_power,True,0.0,1.0021857936872397e-12,"P_mech=-0.00010928968436198534, loss=0.00010928968436198534"
+Z_reg_3,G1_finite,True,0.0,0.0,count of nonfinite entries
+Z_reg_3,G2_baseline_zero_loss,True,0.0,1e-12,
+Z_reg_3,G3_full_force_ref,True,1.1102230246251565e-16,1.7536533638477144e-11,ref_inf=0.7536533638477145
+Z_reg_3,G4_full_moment_ref,True,1.734723475976807e-18,1.0717750214999933e-12,ref_inf=0.00717750214999933
+Z_reg_3,G5_dissip_force_ref,True,8.326672684688674e-17,1.398750119444407e-11,ref_inf=0.3987501194444072
+Z_reg_3,G6_dissip_moment_ref,True,1.734723475976807e-18,1.0717750214999933e-12,ref_inf=0.00717750214999933
+Z_reg_3,G7_loss_ref,True,1.734723475976807e-18,1.049843764930551e-12,
+Z_reg_3,G8_loss_nonneg,True,0.00498437649305509,-1e-12,lower bound >= -1e-12
+Z_reg_3,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+Z_reg_3,G9_force_sum_zero,True,0.0,1.7975002388888143e-11,
+Z_reg_3,G10_total_moment_about_origin_O0,True,8.673617379884035e-19,6.140175532393219e-13,M_scale=0.051401755323932194
+Z_reg_3,G10_total_moment_about_origin_O1,True,1.734723475976807e-18,6.547545405886293e-13,M_scale=0.055475454058862936
+Z_reg_3,G11_mechanical_power,True,0.0,1.0996875298611017e-12,"P_mech=-0.00498437649305509, loss=0.00498437649305509"
+Z_reg_4,G1_finite,True,0.0,0.0,count of nonfinite entries
+Z_reg_4,G2_baseline_zero_loss,True,0.0,1e-12,
+Z_reg_4,G3_full_force_ref,True,1.1102230246251565e-16,1.7815592676010698e-11,ref_inf=0.78155926760107
+Z_reg_4,G4_full_moment_ref,True,4.336808689942018e-18,1.0801467926259998e-12,ref_inf=0.008014679262599994
+Z_reg_4,G5_dissip_force_ref,True,1.1102230246251565e-16,1.4452599590333329e-11,ref_inf=0.44525995903333293
+Z_reg_4,G6_dissip_moment_ref,True,4.336808689942018e-18,1.0801467926259998e-12,ref_inf=0.008014679262599994
+Z_reg_4,G7_loss_ref,True,2.0816681711721685e-17,1.5565749487916662e-12,
+Z_reg_4,G8_loss_nonneg,True,0.05565749487916664,-1e-12,lower bound >= -1e-12
+Z_reg_4,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+Z_reg_4,G9_force_sum_zero,True,0.0,1.890519918066666e-11,
+Z_reg_4,G10_total_moment_about_origin_O0,True,1.734723475976807e-18,6.739720780940436e-13,M_scale=0.05739720780940437
+Z_reg_4,G10_total_moment_about_origin_O1,True,1.734723475976807e-18,7.194605894042523e-13,M_scale=0.061946058940425236
+Z_reg_4,G11_mechanical_power,True,0.0,2.1131498975833325e-12,"P_mech=-0.05565749487916664, loss=0.05565749487916664"
+Z_reg_5,G1_finite,True,0.0,0.0,count of nonfinite entries
+Z_reg_5,G2_baseline_zero_loss,True,0.0,1e-12,
+Z_reg_5,G3_full_force_ref,True,1.1102230246251565e-16,1.7818896605565193e-11,ref_inf=0.7818896605565192
+Z_reg_5,G4_full_moment_ref,True,1.734723475976807e-18,1.0802459105126346e-12,ref_inf=0.008024591051263468
+Z_reg_5,G5_dissip_force_ref,True,1.1102230246251565e-16,1.4458106139590816e-11,ref_inf=0.44581061395908156
+Z_reg_5,G6_dissip_moment_ref,True,1.734723475976807e-18,1.0802459105126346e-12,ref_inf=0.008024591051263468
+Z_reg_5,G7_loss_ref,True,1.1102230246251565e-16,6.572632674488519e-12,
+Z_reg_5,G8_loss_nonneg,True,0.557263267448852,-1e-12,lower bound >= -1e-12
+Z_reg_5,G12_energy_independent_of_motion,True,0.0,1.0177276234567901e-12,
+Z_reg_5,G9_force_sum_zero,True,0.0,1.8916212279181633e-11,
+Z_reg_5,G10_total_moment_about_origin_O0,True,1.734723475976807e-18,6.746819118566187e-13,M_scale=0.05746819118566188
+Z_reg_5,G10_total_moment_about_origin_O1,True,1.734723475976807e-18,7.202266790063877e-13,M_scale=0.062022667900638775
+Z_reg_5,G11_mechanical_power,True,0.0,1.214526534897704e-11,"P_mech=-0.557263267448852, loss=0.557263267448852"
+B_below_one,G1_finite,True,0.0,0.0,count of nonfinite entries
+B_below_one,G2_baseline_zero_loss,True,0.0,1e-12,
+B_below_one,G3_full_force_ref,True,6.938893903907228e-18,1.0500025638607307e-11,ref_inf=0.05000256386073084
+B_below_one,G4_full_moment_ref,True,1.0842021724855044e-19,1.0000010150632638e-12,ref_inf=1.01506326378141e-07
+B_below_one,G5_dissip_force_ref,True,6.938893903907228e-18,1.0499975638457307e-11,ref_inf=0.049997563845730786
+B_below_one,G6_dissip_moment_ref,True,1.0842021724855044e-19,1.0000010150632638e-12,ref_inf=1.01506326378141e-07
+B_below_one,G7_loss_ref,True,0.0,1.312506090385673e-12,
+B_below_one,G8_loss_nonneg,True,0.031250609038567315,-1e-12,lower bound >= -1e-12
+B_below_one,G12_energy_independent_of_motion,True,0.0,1.0015624999984374e-12,
+B_below_one,G9_force_sum_zero,True,0.0,1.0999951276914615e-11,
+B_below_one,G10_total_moment_about_origin_O0,True,1.0842021724855044e-19,1.3879937977914637e-13,M_scale=0.003879937977914636
+B_below_one,G10_total_moment_about_origin_O1,True,0.0,1.4360500381826391e-13,M_scale=0.004360500381826391
+B_below_one,G11_mechanical_power,True,0.0,1.6250121807713464e-12,"P_mech=-0.031250609038567315, loss=0.031250609038567315"
+B_below_one,tag_boundary_below_loss_positive,True,0.031250609038567315,1e-09,strict > lower bound
+B_below_one,tag_boundary_below_force_positive,True,0.06250000013188552,0.0001,strict > lower bound
+B_exact_one,G1_finite,True,0.0,0.0,count of nonfinite entries
+B_exact_one,G2_baseline_zero_loss,True,0.0,1e-12,
+B_exact_one,G3_full_force_ref,True,0.0,1e-11,ref_inf=0.0
+B_exact_one,G4_full_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_exact_one,G5_dissip_force_ref,True,0.0,1e-11,ref_inf=0.0
+B_exact_one,G6_dissip_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_exact_one,G7_loss_ref,True,0.0,1e-12,
+B_exact_one,G8_loss_nonneg,True,0.0,-1e-12,lower bound >= -1e-12
+B_exact_one,G12_energy_independent_of_motion,True,0.0,1.0015625e-12,
+B_exact_one,G9_force_sum_zero,True,0.0,1e-11,
+B_exact_one,G10_total_moment_about_origin_O0,True,0.0,1e-13,M_scale=0.0
+B_exact_one,G10_total_moment_about_origin_O1,True,0.0,1e-13,M_scale=0.0
+B_exact_one,G11_mechanical_power,True,0.0,1e-12,"P_mech=0.0, loss=0.0"
+B_exact_one,tag_loss_zero,True,0.0,1e-12,
+B_exact_one,tag_dissip_zero_F,True,0.0,1e-11,
+B_exact_one,tag_dissip_zero_T,True,0.0,1e-12,
+B_exact_one,tag_torque_zero_full_moment,True,0.0,1e-12,
+B_exact_one,tag_torque_zero_dT,True,0.0,1e-12,
+B_exact_one,tag_q1_conservative_force_zero,True,0.0,1e-12,
+B_exact_one,tag_loss_zero,True,0.0,1e-12,
+B_above_one_cohesive,G1_finite,True,0.0,0.0,count of nonfinite entries
+B_above_one_cohesive,G2_baseline_zero_loss,True,0.0,1e-12,
+B_above_one_cohesive,G3_full_force_ref,True,0.0,1.00000025e-11,ref_inf=2.499999999731833e-07
+B_above_one_cohesive,G4_full_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_above_one_cohesive,G5_dissip_force_ref,True,0.0,1e-11,ref_inf=0.0
+B_above_one_cohesive,G6_dissip_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_above_one_cohesive,G7_loss_ref,True,0.0,1e-12,
+B_above_one_cohesive,G8_loss_nonneg,True,0.0,-1e-12,lower bound >= -1e-12
+B_above_one_cohesive,G12_energy_independent_of_motion,True,0.0,1.001562499999922e-12,
+B_above_one_cohesive,G9_force_sum_zero,True,0.0,1e-11,
+B_above_one_cohesive,G10_total_moment_about_origin_O0,True,0.0,1e-13,M_scale=0.0
+B_above_one_cohesive,G10_total_moment_about_origin_O1,True,0.0,1e-13,M_scale=0.0
+B_above_one_cohesive,G11_mechanical_power,True,0.0,1e-12,"P_mech=0.0, loss=0.0"
+B_above_one_cohesive,tag_loss_zero,True,0.0,1e-12,
+B_above_one_cohesive,tag_dissip_zero_F,True,0.0,1e-11,
+B_above_one_cohesive,tag_dissip_zero_T,True,0.0,1e-12,
+B_above_one_cohesive,tag_torque_zero_full_moment,True,0.0,1e-12,
+B_above_one_cohesive,tag_torque_zero_dT,True,0.0,1e-12,
+B_above_one_cohesive,tag_cohesive_attraction_present,True,3.1249999996647907e-07,1e-09,"dot(F[0], n) strict > 1e-9"
+B_above_one_cohesive,tag_loss_zero,True,0.0,1e-12,
+B_above_one_cohesive,tag_dissip_zero_F,True,0.0,1e-11,
+B_above_one_cohesive,tag_dissip_zero_T,True,0.0,1e-12,
+B_mid_cohesive,G1_finite,True,0.0,0.0,count of nonfinite entries
+B_mid_cohesive,G2_baseline_zero_loss,True,0.0,1e-12,
+B_mid_cohesive,G3_full_force_ref,True,0.0,1.0168e-11,ref_inf=0.016800000000000013
+B_mid_cohesive,G4_full_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_mid_cohesive,G5_dissip_force_ref,True,0.0,1e-11,ref_inf=0.0
+B_mid_cohesive,G6_dissip_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_mid_cohesive,G7_loss_ref,True,0.0,1e-12,
+B_mid_cohesive,G8_loss_nonneg,True,0.0,-1e-12,lower bound >= -1e-12
+B_mid_cohesive,G12_energy_independent_of_motion,True,0.0,1.0011025e-12,
+B_mid_cohesive,G9_force_sum_zero,True,0.0,1e-11,
+B_mid_cohesive,G10_total_moment_about_origin_O0,True,0.0,1e-13,M_scale=0.0
+B_mid_cohesive,G10_total_moment_about_origin_O1,True,0.0,1e-13,M_scale=0.0
+B_mid_cohesive,G11_mechanical_power,True,0.0,1e-12,"P_mech=0.0, loss=0.0"
+B_mid_cohesive,tag_loss_zero,True,0.0,1e-12,
+B_mid_cohesive,tag_dissip_zero_F,True,0.0,1e-11,
+B_mid_cohesive,tag_dissip_zero_T,True,0.0,1e-12,
+B_mid_cohesive,tag_torque_zero_full_moment,True,0.0,1e-12,
+B_mid_cohesive,tag_torque_zero_dT,True,0.0,1e-12,
+B_mid_cohesive,tag_cohesive_attraction_present,True,0.021000000000000015,1e-09,"dot(F[0], n) strict > 1e-9"
+B_mid_cohesive,tag_loss_zero,True,0.0,1e-12,
+B_mid_cohesive,tag_dissip_zero_F,True,0.0,1e-11,
+B_mid_cohesive,tag_dissip_zero_T,True,0.0,1e-12,
+B_q120_cutoff,G1_finite,True,0.0,0.0,count of nonfinite entries
+B_q120_cutoff,G2_baseline_zero_loss,True,0.0,1e-12,
+B_q120_cutoff,G3_full_force_ref,True,2.2204460492503126e-17,1e-11,ref_inf=0.0
+B_q120_cutoff,G4_full_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_q120_cutoff,G5_dissip_force_ref,True,0.0,1e-11,ref_inf=0.0
+B_q120_cutoff,G6_dissip_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_q120_cutoff,G7_loss_ref,True,0.0,1e-12,
+B_q120_cutoff,G8_loss_nonneg,True,0.0,-1e-12,lower bound >= -1e-12
+B_q120_cutoff,G12_energy_independent_of_motion,True,0.0,1e-12,
+B_q120_cutoff,G9_force_sum_zero,True,0.0,1e-11,
+B_q120_cutoff,G10_total_moment_about_origin_O0,True,0.0,1e-13,M_scale=0.0
+B_q120_cutoff,G10_total_moment_about_origin_O1,True,0.0,1e-13,M_scale=0.0
+B_q120_cutoff,G11_mechanical_power,True,0.0,1e-12,"P_mech=0.0, loss=0.0"
+B_q120_cutoff,tag_loss_zero,True,0.0,1e-12,
+B_q120_cutoff,tag_dissip_zero_F,True,0.0,1e-11,
+B_q120_cutoff,tag_dissip_zero_T,True,0.0,1e-12,
+B_q120_cutoff,tag_torque_zero_full_moment,True,0.0,1e-12,
+B_q120_cutoff,tag_torque_zero_dT,True,0.0,1e-12,
+B_q120_cutoff,tag_cutoff_conservative_force_zero,True,2.2204460492503126e-17,1e-11,
+B_q120_cutoff,tag_loss_zero,True,0.0,1e-12,
+B_q120_cutoff,tag_dissip_zero_F,True,0.0,1e-11,
+B_q120_cutoff,tag_dissip_zero_T,True,0.0,1e-12,
+B_far_noncontact_q125,G1_finite,True,0.0,0.0,count of nonfinite entries
+B_far_noncontact_q125,G2_baseline_zero_loss,True,0.0,1e-12,
+B_far_noncontact_q125,G3_full_force_ref,True,0.0,1e-11,ref_inf=0.0
+B_far_noncontact_q125,G4_full_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_far_noncontact_q125,G5_dissip_force_ref,True,0.0,1e-11,ref_inf=0.0
+B_far_noncontact_q125,G6_dissip_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_far_noncontact_q125,G7_loss_ref,True,0.0,1e-12,
+B_far_noncontact_q125,G8_loss_nonneg,True,0.0,-1e-12,lower bound >= -1e-12
+B_far_noncontact_q125,G12_energy_independent_of_motion,True,0.0,1e-12,
+B_far_noncontact_q125,G9_force_sum_zero,True,0.0,1e-11,
+B_far_noncontact_q125,G10_total_moment_about_origin_O0,True,0.0,1e-13,M_scale=0.0
+B_far_noncontact_q125,G10_total_moment_about_origin_O1,True,0.0,1e-13,M_scale=0.0
+B_far_noncontact_q125,G11_mechanical_power,True,0.0,1e-12,"P_mech=0.0, loss=0.0"
+B_far_noncontact_q125,tag_loss_zero,True,0.0,1e-12,
+B_far_noncontact_q125,tag_dissip_zero_F,True,0.0,1e-11,
+B_far_noncontact_q125,tag_dissip_zero_T,True,0.0,1e-12,
+B_far_noncontact_q125,tag_torque_zero_full_moment,True,0.0,1e-12,
+B_far_noncontact_q125,tag_torque_zero_dT,True,0.0,1e-12,
+B_far_noncontact_q125,tag_far_conservative_force_zero,True,0.0,1e-11,
+B_far_noncontact_q125,tag_loss_zero,True,0.0,1e-12,
+B_far_noncontact_q125,tag_dissip_zero_F,True,0.0,1e-11,
+B_far_noncontact_q125,tag_dissip_zero_T,True,0.0,1e-12,
+B_far_noncontact_q130,G1_finite,True,0.0,0.0,count of nonfinite entries
+B_far_noncontact_q130,G2_baseline_zero_loss,True,0.0,1e-12,
+B_far_noncontact_q130,G3_full_force_ref,True,0.0,1e-11,ref_inf=0.0
+B_far_noncontact_q130,G4_full_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_far_noncontact_q130,G5_dissip_force_ref,True,0.0,1e-11,ref_inf=0.0
+B_far_noncontact_q130,G6_dissip_moment_ref,True,0.0,1e-12,ref_inf=0.0
+B_far_noncontact_q130,G7_loss_ref,True,0.0,1e-12,
+B_far_noncontact_q130,G8_loss_nonneg,True,0.0,-1e-12,lower bound >= -1e-12
+B_far_noncontact_q130,G12_energy_independent_of_motion,True,0.0,1e-12,
+B_far_noncontact_q130,G9_force_sum_zero,True,0.0,1e-11,
+B_far_noncontact_q130,G10_total_moment_about_origin_O0,True,0.0,1e-13,M_scale=0.0
+B_far_noncontact_q130,G10_total_moment_about_origin_O1,True,0.0,1e-13,M_scale=0.0
+B_far_noncontact_q130,G11_mechanical_power,True,0.0,1e-12,"P_mech=0.0, loss=0.0"
+B_far_noncontact_q130,tag_loss_zero,True,0.0,1e-12,
+B_far_noncontact_q130,tag_dissip_zero_F,True,0.0,1e-11,
+B_far_noncontact_q130,tag_dissip_zero_T,True,0.0,1e-12,
+B_far_noncontact_q130,tag_torque_zero_full_moment,True,0.0,1e-12,
+B_far_noncontact_q130,tag_torque_zero_dT,True,0.0,1e-12,
+B_far_noncontact_q130,tag_far_conservative_force_zero,True,0.0,1e-11,
+B_far_noncontact_q130,tag_loss_zero,True,0.0,1e-12,
+B_far_noncontact_q130,tag_dissip_zero_F,True,0.0,1e-11,
+B_far_noncontact_q130,tag_dissip_zero_T,True,0.0,1e-12,
+B_core_fault,G_guard_core_separation,True,1.0,1.0,exception_type=ValueError; message=resolution fault: core separation
+Z_reg_1,sweep_monotone_force_after_Z_reg_0,False,0.0011145382373180994,1e-11,prev_norm=0.0
+Z_reg_1,sweep_monotone_loss_after_Z_reg_0,False,1.1145382373180738e-08,1e-12,prev_loss=0.0
+Z_reg_2,sweep_monotone_force_after_Z_reg_1,False,0.10928968436198533,0.0011145382473180994,prev_norm=0.0011145382373180994
+Z_reg_2,sweep_monotone_loss_after_Z_reg_1,False,0.00010928968436198534,1.1146382373180737e-08,prev_loss=1.1145382373180738e-08
+Z_reg_3,sweep_monotone_force_after_Z_reg_2,False,0.49843764930550905,0.10928968437198533,prev_norm=0.10928968436198533
+Z_reg_3,sweep_monotone_loss_after_Z_reg_2,False,0.00498437649305509,0.00010928968536198533,prev_loss=0.00010928968436198534
+Z_reg_4,sweep_monotone_force_after_Z_reg_3,False,0.5565749487916662,0.49843764931550905,prev_norm=0.49843764930550905
+Z_reg_4,sweep_monotone_loss_after_Z_reg_3,False,0.05565749487916664,0.004984376494055091,prev_loss=0.00498437649305509
+Z_reg_5,sweep_monotone_force_after_Z_reg_4,False,0.557263267448852,0.5565749488016662,prev_norm=0.5565749487916662
+Z_reg_5,sweep_monotone_loss_after_Z_reg_4,False,0.557263267448852,0.055657494880166636,prev_loss=0.05565749487916664
+Z_reg_0,sweep_zero_slip_force_zero,True,0.0,1e-11,
+Z_reg_0,sweep_zero_slip_loss_zero,True,0.0,1e-12,
+Z_reg_1,sweep_small_slip_linear_ratio_window,True,0.9999980000060232,1.001,"window [0.999, 1.001]"
+C_mix_1,pair_u_independence_force,True,0.0,2.2129501278414746e-11,ref_inf=1.2129501278414747
+C_mix_1,pair_u_independence_moment,True,0.0,1.1511440847431821e-12,ref_inf=0.015114408474318226
+C_mix_1,pair_u_independence_loss,True,0.0,6.430430013387819e-12,
+swap_C_mix_2_unequal_z_b_u,ref_G1_finite,True,0.0,0.0,count of nonfinite entries
+swap_C_mix_2_unequal_z_b_u,ref_G3_full_force_ref,True,1.1102230246251565e-16,1.5469025589194364e-11,ref_inf=0.5469025589194365
+swap_C_mix_2_unequal_z_b_u,ref_G4_full_moment_ref,True,1.734723475976807e-18,1.0679978544793747e-12,ref_inf=0.006799785447937473
+swap_C_mix_2_unequal_z_b_u,ref_G5_dissip_force_ref,True,5.551115123125783e-17,1.1974750277950761e-11,ref_inf=0.19747502779507614
+swap_C_mix_2_unequal_z_b_u,ref_G6_dissip_moment_ref,True,1.734723475976807e-18,1.0679978544793747e-12,ref_inf=0.006799785447937473
+swap_C_mix_2_unequal_z_b_u,ref_G7_loss_ref,True,2.7755575615628914e-17,3.2631351970665306e-12,
+swap_C_mix_2_unequal_z_b_u,ref_G8_loss_nonneg,True,0.2263135197066531,-1e-12,lower bound >= -1e-12
+swap_C_mix_2_unequal_z_b_u,ref_G12_energy_independent_of_motion,True,0.0,1.0057226007015028e-12,
+swap_C_mix_2_unequal_z_b_u,sym_transform_force,True,1.3877787807814457e-17,1.5469025589194364e-11,ref_inf=0.5469025589194366
+swap_C_mix_2_unequal_z_b_u,sym_transform_moment,True,2.168404344971009e-19,1.0679978544793747e-12,ref_inf=0.0067997854479374745
+swap_C_mix_2_unequal_z_b_u,sym_transform_loss,True,0.0,3.2631351970665306e-12,
+rot_C_mix_2_unequal_z_b_u,ref_G1_finite,True,0.0,0.0,count of nonfinite entries
+rot_C_mix_2_unequal_z_b_u,ref_G3_full_force_ref,True,5.551115123125783e-17,1.517303371801451e-11,ref_inf=0.5173033718014511
+rot_C_mix_2_unequal_z_b_u,ref_G4_full_moment_ref,True,3.469446951953614e-18,1.0580059987745238e-12,ref_inf=0.005800599877452391
+rot_C_mix_2_unequal_z_b_u,ref_G5_dissip_force_ref,True,5.551115123125783e-17,1.2418345053014881e-11,ref_inf=0.24183450530148826
+rot_C_mix_2_unequal_z_b_u,ref_G6_dissip_moment_ref,True,3.469446951953614e-18,1.0580059987745238e-12,ref_inf=0.005800599877452391
+rot_C_mix_2_unequal_z_b_u,ref_G7_loss_ref,True,1.1102230246251565e-16,3.2631351970665298e-12,
+rot_C_mix_2_unequal_z_b_u,ref_G8_loss_nonneg,True,0.22631351970665314,-1e-12,lower bound >= -1e-12
+rot_C_mix_2_unequal_z_b_u,ref_G12_energy_independent_of_motion,True,0.0,1.0057226007015028e-12,
+rot_C_mix_2_unequal_z_b_u,sym_transform_force,True,4.163336342344337e-17,1.517303371801451e-11,ref_inf=0.5173033718014511
+rot_C_mix_2_unequal_z_b_u,sym_transform_moment,True,8.673617379884035e-19,1.0580059987745238e-12,ref_inf=0.005800599877452393
+rot_C_mix_2_unequal_z_b_u,sym_transform_loss,True,5.551115123125783e-17,3.2631351970665306e-12,
+boost_C_mix_2_unequal_z_b_u,ref_G1_finite,True,0.0,0.0,count of nonfinite entries
+boost_C_mix_2_unequal_z_b_u,ref_G3_full_force_ref,True,1.1102230246251565e-16,1.5469025589194364e-11,ref_inf=0.5469025589194366
+boost_C_mix_2_unequal_z_b_u,ref_G4_full_moment_ref,True,1.734723475976807e-18,1.0679978544793747e-12,ref_inf=0.006799785447937473
+boost_C_mix_2_unequal_z_b_u,ref_G5_dissip_force_ref,True,8.326672684688674e-17,1.1974750277950761e-11,ref_inf=0.19747502779507617
+boost_C_mix_2_unequal_z_b_u,ref_G6_dissip_moment_ref,True,1.734723475976807e-18,1.0679978544793747e-12,ref_inf=0.006799785447937473
+boost_C_mix_2_unequal_z_b_u,ref_G7_loss_ref,True,2.7755575615628914e-17,3.2631351970665306e-12,
+boost_C_mix_2_unequal_z_b_u,ref_G8_loss_nonneg,True,0.2263135197066531,-1e-12,lower bound >= -1e-12
+boost_C_mix_2_unequal_z_b_u,ref_G12_energy_independent_of_motion,True,0.0,1.0057226007015028e-12,
+boost_C_mix_2_unequal_z_b_u,sym_transform_force,True,1.1102230246251565e-16,1.5469025589194364e-11,ref_inf=0.5469025589194366
+boost_C_mix_2_unequal_z_b_u,sym_transform_moment,True,2.168404344971009e-19,1.0679978544793747e-12,ref_inf=0.0067997854479374745
+boost_C_mix_2_unequal_z_b_u,sym_transform_loss,True,0.0,3.2631351970665306e-12,
+swap_Spin_both_3d,ref_G1_finite,True,0.0,0.0,count of nonfinite entries
+swap_Spin_both_3d,ref_G3_full_force_ref,True,4.163336342344337e-17,1.620355881988268e-11,ref_inf=0.6203558819882683
+swap_Spin_both_3d,ref_G4_full_moment_ref,True,1.734723475976807e-18,1.0717749625045467e-12,ref_inf=0.007177496250454672
+swap_Spin_both_3d,ref_G5_dissip_force_ref,True,4.163336342344337e-17,1.2469676129188703e-11,ref_inf=0.24696761291887043
+swap_Spin_both_3d,ref_G6_dissip_moment_ref,True,1.734723475976807e-18,1.0717749625045467e-12,ref_inf=0.007177496250454672
+swap_Spin_both_3d,ref_G7_loss_ref,True,4.336808689942018e-19,1.0293559596643595e-12,
+swap_Spin_both_3d,ref_G8_loss_nonneg,True,0.002935595966435961,-1e-12,lower bound >= -1e-12
+swap_Spin_both_3d,ref_G12_energy_independent_of_motion,True,0.0,1.0072896794427102e-12,
+swap_Spin_both_3d,sym_transform_force,True,0.0,1.620355881988268e-11,ref_inf=0.6203558819882683
+swap_Spin_both_3d,sym_transform_moment,True,0.0,1.0717749625045467e-12,ref_inf=0.007177496250454673
+swap_Spin_both_3d,sym_transform_loss,True,0.0,1.0293559596643595e-12,
+rot_Spin_both_3d,ref_G1_finite,True,0.0,0.0,count of nonfinite entries
+rot_Spin_both_3d,ref_G3_full_force_ref,True,0.0,1.6148892506066844e-11,ref_inf=0.6148892506066844
+rot_Spin_both_3d,ref_G4_full_moment_ref,True,0.0,1.055745220878531e-12,ref_inf=0.00557452208785311
+rot_Spin_both_3d,ref_G5_dissip_force_ref,True,4.163336342344337e-17,1.2104192449150712e-11,ref_inf=0.21041924491507133
+rot_Spin_both_3d,ref_G6_dissip_moment_ref,True,0.0,1.055745220878531e-12,ref_inf=0.00557452208785311
+rot_Spin_both_3d,ref_G7_loss_ref,True,1.3010426069826053e-18,1.0293559596643595e-12,
+rot_Spin_both_3d,ref_G8_loss_nonneg,True,0.0029355959664359504,-1e-12,lower bound >= -1e-12
+rot_Spin_both_3d,ref_G12_energy_independent_of_motion,True,1.0842021724855044e-19,1.00728967944271e-12,
+rot_Spin_both_3d,sym_transform_force,True,2.1094237467877974e-15,1.6148892506066863e-11,ref_inf=0.6148892506066865
+rot_Spin_both_3d,sym_transform_moment,True,1.9081958235744878e-17,1.0557452208785313e-12,ref_inf=0.0055745220878531294
+rot_Spin_both_3d,sym_transform_loss,True,1.0408340855860843e-17,1.0293559596643595e-12,
+boost_Spin_both_3d,ref_G1_finite,True,0.0,0.0,count of nonfinite entries
+boost_Spin_both_3d,ref_G3_full_force_ref,True,5.759281940243e-16,1.620355881988268e-11,ref_inf=0.6203558819882683
+boost_Spin_both_3d,ref_G4_full_moment_ref,True,1.0733601507606494e-17,1.0717749625045467e-12,ref_inf=0.00717749625045467
+boost_Spin_both_3d,ref_G5_dissip_force_ref,True,5.759281940243e-16,1.2469676129188703e-11,ref_inf=0.24696761291887034
+boost_Spin_both_3d,ref_G6_dissip_moment_ref,True,1.0733601507606494e-17,1.0717749625045467e-12,ref_inf=0.00717749625045467
+boost_Spin_both_3d,ref_G7_loss_ref,True,8.673617379884035e-18,1.0293559596643597e-12,
+boost_Spin_both_3d,ref_G8_loss_nonneg,True,0.002935595966435972,-1e-12,lower bound >= -1e-12
+boost_Spin_both_3d,ref_G12_energy_independent_of_motion,True,0.0,1.0072896794427102e-12,
+boost_Spin_both_3d,sym_transform_force,True,5.342948306008566e-16,1.620355881988268e-11,ref_inf=0.6203558819882683
+boost_Spin_both_3d,sym_transform_moment,True,9.86623976961809e-18,1.0717749625045467e-12,ref_inf=0.007177496250454673
+boost_Spin_both_3d,sym_transform_loss,True,1.1275702593849246e-17,1.0293559596643595e-12,
+swap_T_pure_oblique,ref_G1_finite,True,0.0,0.0,count of nonfinite entries
+swap_T_pure_oblique,ref_G3_full_force_ref,True,2.220446049250313e-16,2.1364983661860003e-11,ref_inf=1.1364983661860004
+swap_T_pure_oblique,ref_G4_full_moment_ref,True,8.673617379884035e-19,1.1309448502879267e-12,ref_inf=0.01309448502879268
+swap_T_pure_oblique,ref_G5_dissip_force_ref,True,1.1102230246251565e-16,1.4761630919560974e-11,ref_inf=0.4761630919560974
+swap_T_pure_oblique,ref_G6_dissip_moment_ref,True,8.673617379884035e-19,1.1309448502879267e-12,ref_inf=0.01309448502879268
+swap_T_pure_oblique,ref_G7_loss_ref,True,1.1102230246251565e-16,6.1584334961910555e-12,
+swap_T_pure_oblique,ref_G8_loss_nonneg,True,0.5158433496191055,-1e-12,lower bound >= -1e-12
+swap_T_pure_oblique,ref_G12_energy_independent_of_motion,True,4.336808689942018e-19,1.0274922520661158e-12,
+swap_T_pure_oblique,sym_transform_force,True,0.0,2.136498366186e-11,ref_inf=1.1364983661860002
+swap_T_pure_oblique,sym_transform_moment,True,0.0,1.1309448502879267e-12,ref_inf=0.01309448502879268
+swap_T_pure_oblique,sym_transform_loss,True,0.0,6.158433496191055e-12,
+rot_T_pure_oblique,ref_G1_finite,True,0.0,0.0,count of nonfinite entries
+rot_T_pure_oblique,ref_G3_full_force_ref,True,1.1102230246251565e-16,1.8672970058149347e-11,ref_inf=0.8672970058149347
+rot_T_pure_oblique,ref_G4_full_moment_ref,True,1.734723475976807e-18,1.1434874604687622e-12,ref_inf=0.014348746046876219
+rot_T_pure_oblique,ref_G5_dissip_force_ref,True,2.7755575615628914e-17,1.7010178853798074e-11,ref_inf=0.7010178853798075
+rot_T_pure_oblique,ref_G6_dissip_moment_ref,True,1.734723475976807e-18,1.1434874604687622e-12,ref_inf=0.014348746046876219
+rot_T_pure_oblique,ref_G7_loss_ref,True,1.1102230246251565e-16,6.158433496191035e-12,
+rot_T_pure_oblique,ref_G8_loss_nonneg,True,0.5158433496191035,-1e-12,lower bound >= -1e-12
+rot_T_pure_oblique,ref_G12_energy_independent_of_motion,True,0.0,1.0274922520661156e-12,
+rot_T_pure_oblique,sym_transform_force,True,3.3306690738754696e-15,1.867297005814938e-11,ref_inf=0.867297005814938
+rot_T_pure_oblique,sym_transform_moment,True,5.377642775528102e-17,1.1434874604687626e-12,ref_inf=0.014348746046876271
+rot_T_pure_oblique,sym_transform_loss,True,1.9984014443252818e-15,6.158433496191055e-12,
+boost_T_pure_oblique,ref_G1_finite,True,0.0,0.0,count of nonfinite entries
+boost_T_pure_oblique,ref_G3_full_force_ref,True,2.220446049250313e-16,2.1364983661860003e-11,ref_inf=1.1364983661860004
+boost_T_pure_oblique,ref_G4_full_moment_ref,True,8.673617379884035e-19,1.1309448502879267e-12,ref_inf=0.01309448502879268
+boost_T_pure_oblique,ref_G5_dissip_force_ref,True,1.1102230246251565e-16,1.4761630919560974e-11,ref_inf=0.4761630919560974
+boost_T_pure_oblique,ref_G6_dissip_moment_ref,True,8.673617379884035e-19,1.1309448502879267e-12,ref_inf=0.01309448502879268
+boost_T_pure_oblique,ref_G7_loss_ref,True,1.1102230246251565e-16,6.1584334961910555e-12,
+boost_T_pure_oblique,ref_G8_loss_nonneg,True,0.5158433496191055,-1e-12,lower bound >= -1e-12
+boost_T_pure_oblique,ref_G12_energy_independent_of_motion,True,4.336808689942018e-19,1.0274922520661158e-12,
+boost_T_pure_oblique,sym_transform_force,True,0.0,2.136498366186e-11,ref_inf=1.1364983661860002
+boost_T_pure_oblique,sym_transform_moment,True,0.0,1.1309448502879267e-12,ref_inf=0.01309448502879268
+boost_T_pure_oblique,sym_transform_loss,True,0.0,6.158433496191055e-12,

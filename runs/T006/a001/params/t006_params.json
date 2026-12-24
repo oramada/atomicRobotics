@@ -1,0 +1,176 @@
+{
+  "task": "T006",
+  "law": "dilation",
+  "program_label": "Two-particle time integration diagnostic program (pairwise discrete energy gradient); NOT a production solver",
+  "physics": {
+    "h": 0.025,
+    "rho": 8.0,
+    "K": 20000.0,
+    "Gamma": 0.25,
+    "delta": 0.2,
+    "lambda": 0.12,
+    "mu": 0.65,
+    "epsilon": 0.005
+  },
+  "mass_inertia_source": {
+    "volume_formula": "v_h = 4*pi*h^3/3",
+    "mass_formula": "m = rho*v_h (manuscript line 489; material.py line 11)",
+    "spin_inertia_formula": "I = 2*m*h^2/5 = 0.4*m*h^2 constant independent of shell radius (manuscript line 489)"
+  },
+  "solver": {
+    "integrator_name": "pairwise_discrete_energy_gradient_midpoint_diagnostic",
+    "n_unknowns": 14,
+    "unknown_vector": "(v_bar0(3), v_bar1(3), omega_bar0(3), omega_bar1(3), z_bar0, z_bar1)",
+    "dg_denom_min": 1e-28,
+    "dg_metric_note": "W_m = diag(1/h^2, 1, 1) on scalar arguments (d, z0, z1); physical nondimensionalization of d in units of h, z dimensionless",
+    "newton_tol": 1e-12,
+    "newton_max_iter": 25,
+    "newton_fd_rel": 1e-7,
+    "newton_fd_floor": 0.001,
+    "newton_max_linesearch": 12,
+    "newton_v_floor": 0.05,
+    "newton_w_floor": 1.0,
+    "newton_failure_policy": "record newton_nonconvergence and abort that run FAILED; never accept unconverged step and never hide failure by silent Newton-halving",
+    "event_max_depth": 10,
+    "event_subdivision_rule": "On fixed nominal control clock interval [t_n, t_n + dt_nom], bisect candidate substep into equal halves when (q<1) flags or (q>=1+delta) flags disagree among (q_pre, q_stage, q_post). At depth event_max_depth accept the converged true discrete substep as localized min bracket and log event time=midpoint of bracket, bracket_width=k, termination reason bracketed_to_min_substep_accepted. Command kinks split exactly at kink time.",
+    "z_policy": "No clipping or projection in main solver. Interior response equation with xi=0; if |z| >= 1 at bar or endpoint the run aborts FAILED (z_saturation_or_out_of_bounds). P_proj is recorded as 0 and unaccounted projection loss is identically 0.",
+    "core_fault_distance": 0.035
+  },
+  "run_order": [
+    "layer1_discrete_work_and_stage_contact",
+    "trajectory_free_dt_1",
+    "trajectory_free_dt_2",
+    "trajectory_free_dt_3",
+    "trajectory_cons_ctrl_dt_1",
+    "trajectory_cons_ctrl_dt_2",
+    "trajectory_cons_ctrl_dt_3",
+    "trajectory_norm_app_dt_1",
+    "trajectory_norm_app_dt_2",
+    "trajectory_norm_app_dt_3",
+    "trajectory_tan_spin_dt_1",
+    "trajectory_tan_spin_dt_2",
+    "trajectory_tan_spin_dt_3",
+    "trajectory_enter_dt_1",
+    "trajectory_enter_dt_2",
+    "trajectory_enter_dt_3",
+    "trajectory_exit_dt_1",
+    "trajectory_exit_dt_2",
+    "trajectory_exit_dt_3",
+    "trajectory_drive_far_dt_1",
+    "trajectory_drive_far_dt_2",
+    "trajectory_drive_far_dt_3",
+    "trajectory_drive_near_dt_1",
+    "trajectory_drive_near_dt_2",
+    "trajectory_drive_near_dt_3",
+    "convergence_and_gate_analysis",
+    "unit_tests"
+  ],
+  "stop_and_failure_rules": {
+    "layer1_gate_fail": "STOP before any trajectory run; record FAIL in ledger and preserve outputs",
+    "input_verification_fail": "STOP immediately without running layer1 or trajectories",
+    "trajectory_run_fault": "Abort only that trajectory run immediately (preserve partial CSVs), record failure, continue remaining pre-registered runs unchanged for diagnostic comparison; overall all_pass=False if any run or case gate fails",
+    "tolerance_policy": "Never relax any frozen tolerance or threshold after seeing results; code/test fixes require new attempt directory with preserved failed version"
+  },
+  "gates": {
+    "layer1": {
+      "work_inner_atol": 2e-17,
+      "work_inner_rtol": 1e-11,
+      "cartesian_work_atol": 2e-17,
+      "action_reaction_atol": 1e-22,
+      "central_direction_rel_atol": 1e-12,
+      "n_bar_identity_atol": 1e-15,
+      "limit_error_ratio_max_last_over_first": 1e-4,
+      "limit_expected_scales": [1.0, 0.1, 0.01, 0.001],
+      "limit_monotone_strict": true,
+      "substrates_u_abs": 1e-15,
+      "substrates_rel": 1e-11,
+      "author_contact_abs": 1e-12,
+      "author_contact_rel": 1e-10,
+      "stage_power_balance_abs": 1e-15
+    },
+    "trajectory": {
+      "newton_scaled_resid_max": 1e-12,
+      "norm_energy_identity_rel_max": 1e-10,
+      "manuscript_1e3_norm_energy_ref": "manuscript line 1193: 1e-3 on integrated energy residual relative to 1+ total absolute work (quoted and reported alongside stricter task gate)",
+      "manuscript_1e6_momentum_rel_ref": "manuscript line 1193: 1e-6 on free momentum drift relative to reference momentum scales",
+      "max_abs_R_disc_sub": 1e-14,
+      "max_pairing_resid_abs": 1e-16,
+      "momentum_drift_rel_max": 1e-6,
+      "angular_drift_rel_max": 1e-6,
+      "z_abs_max_main": 0.98,
+      "min_d_required": 0.04,
+      "core_fault_min_d": 0.035,
+      "k_omega_max": 0.2,
+      "k_lambda_max": 0.2,
+      "pred_rel_motion_max_m": 0.0025,
+      "actual_rel_motion_max_m": 0.0025,
+      "no_drive_energy_increase_abs": 1e-14,
+      "momentum_ref_v_floor": 0.05,
+      "angular_ref_w_floor": 1.0,
+      "author_stage_loss_abs": 1e-14,
+      "author_stage_loss_rel": 1e-11,
+      "author_node_energy_abs": 1e-15
+    },
+    "case_specific": {
+      "free": {
+        "u_pair_abs_max": 1e-15,
+        "d_contact_total_max": 0.0,
+        "w_drive_abs_max": 0.0
+      },
+      "cons_ctrl": {
+        "q_min_strict_below": 0.999,
+        "spin_change_max_abs": 1e-12,
+        "d_contact_total_exact_zero": true
+      },
+      "norm_app": {
+        "q_min_drop_at_least": 1e-4,
+        "d_contact_n_min": 1e-10,
+        "d_contact_t_max": 1e-20,
+        "spin_abs_max": 1e-8
+      },
+      "tan_spin": {
+        "d_contact_t_min": 1e-10,
+        "d_contact_n_min": 1e-12,
+        "spin_change_min_norm": 0.05
+      },
+      "enter": {
+        "q_min_strict_below": 0.999,
+        "min_cross_q1_down": 1,
+        "min_cross_cutoff_down": 1,
+        "bracket_width_rel_slack": 1.000001,
+        "q1_nominal_transitions_all_bracketed": true
+      },
+      "exit": {
+        "q_max_strict_above": 1.001,
+        "min_cross_q1_up": 1,
+        "cohesive_stage_substeps_min": 1,
+        "d_contact_t_min": 1e-10,
+        "bracket_width_rel_slack": 1.000001,
+        "q1_nominal_transitions_all_bracketed": true
+      },
+      "drive_far": {
+        "w_drive_pos_sum_min": 1e-8,
+        "w_drive_neg_sum_max": -1e-8
+      },
+      "drive_near": {
+        "w_drive_total_min": 1e-8
+      }
+    },
+    "convergence": {
+      "pos_floor": 1e-13,
+      "vel_floor": 1e-12,
+      "z_floor": 1e-12,
+      "rule": "For each case and each of position RMS diff and z RMS diff: pass if D(coarse,medium) <= floor OR D(medium,fine) < D(coarse,medium). Velocity RMS difference and estimated orders reported as supporting diagnostics with floor 1e-12. Free case additionally checks exact analytic solution error on fine grid.",
+      "free_exact_z_max_err_fine": 1e-7,
+      "free_exact_pos_max_err_fine": 1e-11,
+      "free_exact_v_max_err_fine": 1e-12,
+      "free_exact_spin_max_err_fine": 1e-12
+    }
+  },
+  "environment": {
+    "python": "3.13.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "interpreter_rel": "runs/T002/a003/.venv/Scripts/python.exe"
+  }
+}

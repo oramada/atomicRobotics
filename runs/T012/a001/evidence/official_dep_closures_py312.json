@@ -1,0 +1,1167 @@
+{
+  "jax-md": {
+    "errors": [],
+    "n_distributions": 71,
+    "origins": {
+      "absl-py": [
+        "jax-md==0.2.29 -> absl-py",
+        "ml-collections==1.1.0 -> absl-py",
+        "optax==0.2.9 -> absl-py>=0.7.1",
+        "orbax-checkpoint==0.12.13 -> absl-py"
+      ],
+      "aiofiles": [
+        "orbax-checkpoint==0.12.13 -> aiofiles"
+      ],
+      "attrs": [
+        "e3nn-jax==0.21.0 -> attrs"
+      ],
+      "bibtexparser": [
+        "pymatgen-core==2026.12.15 -> bibtexparser>=2"
+      ],
+      "certifi": [
+        "requests==2.34.2 -> certifi>=2023.5.7"
+      ],
+      "charset-normalizer": [
+        "requests==2.34.2 -> charset_normalizer<4,>=2"
+      ],
+      "cloudpickle": [
+        "joblib==1.6.0 -> cloudpickle>=3.0"
+      ],
+      "colorama": [
+        "tqdm==4.70.2 -> colorama; platform_system == \"Windows\""
+      ],
+      "contourpy": [
+        "matplotlib==3.11.2 -> contourpy>=1.0.1"
+      ],
+      "cycler": [
+        "matplotlib==3.11.2 -> cycler>=0.10"
+      ],
+      "e3nn-jax": [
+        "jax-md==0.2.29 -> e3nn-jax"
+      ],
+      "einops": [
+        "jax-md==0.2.29 -> einops"
+      ],
+      "etils": [
+        "orbax-checkpoint==0.12.13 -> etils[epath,epath-gcs,epy]>=1.15.0"
+      ],
+      "flax": [
+        "jax-md==0.2.29 -> flax"
+      ],
+      "fonttools": [
+        "matplotlib==3.11.2 -> fonttools>=4.28.2"
+      ],
+      "frozendict": [
+        "jax-md==0.2.29 -> frozendict"
+      ],
+      "humanize": [
+        "orbax-checkpoint==0.12.13 -> humanize"
+      ],
+      "idna": [
+        "requests==2.34.2 -> idna<4,>=2.5"
+      ],
+      "jax": [
+        "jax-md==0.2.29 -> jax>=0.5.0",
+        "e3nn-jax==0.21.0 -> jax",
+        "flax==0.12.12 -> jax>=0.11.1",
+        "jraph==0.0.6.dev0 -> jax (>=0.1.55)",
+        "optax==0.2.9 -> jax>=0.5.3",
+        "orbax-checkpoint==0.12.13 -> jax>=0.6.0"
+      ],
+      "jax-md": [
+        "jax-md==0.2.29"
+      ],
+      "jaxlib": [
+        "jax-md==0.2.29 -> jaxlib>=0.5.0",
+        "e3nn-jax==0.21.0 -> jaxlib",
+        "jax==0.12.2 -> jaxlib<=0.12.2,>=0.12.2",
+        "jraph==0.0.6.dev0 -> jaxlib (>=0.1.37)",
+        "optax==0.2.9 -> jaxlib>=0.5.3"
+      ],
+      "joblib": [
+        "pymatgen-core==2026.12.15 -> joblib>=1.3.2"
+      ],
+      "jraph": [
+        "jax-md==0.2.29 -> jraph"
+      ],
+      "kiwisolver": [
+        "matplotlib==3.11.2 -> kiwisolver>=1.3.1"
+      ],
+      "lxml": [
+        "pymatgen-core==2026.12.15 -> lxml>=6.1.0"
+      ],
+      "markdown-it-py": [
+        "rich==15.0.0 -> markdown-it-py>=2.2.0"
+      ],
+      "matplotlib": [
+        "pymatgen-core==2026.12.15 -> matplotlib>=3.8"
+      ],
+      "mdurl": [
+        "markdown-it-py==4.4.0 -> mdurl~=0.1"
+      ],
+      "ml-collections": [
+        "jax-md==0.2.29 -> ml-collections"
+      ],
+      "ml-dtypes": [
+        "jax==0.12.2 -> ml_dtypes>=0.7.0",
+        "jaxlib==0.12.2 -> ml_dtypes>=0.7.0",
+        "tensorstore==0.1.87 -> ml_dtypes>=0.5.0"
+      ],
+      "monty": [
+        "pymatgen-core==2026.12.15 -> monty>=2026.7.16"
+      ],
+      "mpmath": [
+        "sympy==1.14.0 -> mpmath<1.4,>=1.1.0"
+      ],
+      "msgpack": [
+        "flax==0.12.12 -> msgpack",
+        "orbax-checkpoint==0.12.13 -> msgpack"
+      ],
+      "narwhals": [
+        "plotly==7.3.0 -> narwhals>=1.15.1"
+      ],
+      "nest-asyncio": [
+        "orbax-checkpoint==0.12.13 -> nest_asyncio; platform_system == \"Windows\""
+      ],
+      "networkx": [
+        "pymatgen-core==2026.12.15 -> networkx>=2.7"
+      ],
+      "numpy": [
+        "jax-md==0.2.29 -> numpy",
+        "e3nn-jax==0.21.0 -> numpy",
+        "flax==0.12.12 -> numpy>=1.23.2",
+        "jax==0.12.2 -> numpy>=2.2",
+        "jaxlib==0.12.2 -> numpy>=2.0",
+        "jraph==0.0.6.dev0 -> numpy (>=1.18.0)",
+        "optax==0.2.9 -> numpy>=1.18.0",
+        "orbax-checkpoint==0.12.13 -> numpy",
+        "tensorstore==0.1.87 -> numpy>=1.22.0",
+        "treescope==0.1.11 -> numpy>=1.25.2",
+        "ml-dtypes==0.7.0 -> numpy>=2.0.0",
+        "pymatgen-core==2026.12.15 -> numpy<3,>=1.25.0; python_version < \"3.13\"",
+        "matplotlib==3.11.2 -> numpy>=1.25",
+        "monty==2026.10.21 -> numpy",
+        "pandas==3.1.2 -> numpy>=2.0.2; python_version < \"3.14\"",
+        "scipy==1.18.1 -> numpy<2.8,>=2.0.0",
+        "spglib==2.8.0 -> numpy<3,>=1.20",
+        "contourpy==1.4.0 -> numpy>=2.0"
+      ],
+      "opt-einsum": [
+        "jax==0.12.2 -> opt_einsum"
+      ],
+      "optax": [
+        "jax-md==0.2.29 -> optax",
+        "flax==0.12.12 -> optax"
+      ],
+      "orbax-checkpoint": [
+        "flax==0.12.12 -> orbax-checkpoint"
+      ],
+      "orjson": [
+        "pymatgen-core==2026.12.15 -> orjson<4,>=3.10"
+      ],
+      "packaging": [
+        "matplotlib==3.11.2 -> packaging>=20.0",
+        "plotly==7.3.0 -> packaging"
+      ],
+      "palettable": [
+        "pymatgen-core==2026.12.15 -> palettable>=3.3.3"
+      ],
+      "pandas": [
+        "pymatgen-core==2026.12.15 -> pandas>=2"
+      ],
+      "pillow": [
+        "matplotlib==3.11.2 -> pillow>=9"
+      ],
+      "plotly": [
+        "pymatgen-core==2026.12.15 -> plotly>=5.0"
+      ],
+      "prometheus-client": [
+        "orbax-checkpoint==0.12.13 -> prometheus-client>=0.20.0"
+      ],
+      "protobuf": [
+        "orbax-checkpoint==0.12.13 -> protobuf>=6.33.5"
+      ],
+      "psutil": [
+        "orbax-checkpoint==0.12.13 -> psutil"
+      ],
+      "pygments": [
+        "rich==15.0.0 -> pygments<3.0.0,>=2.13.0"
+      ],
+      "pylatexenc": [
+        "bibtexparser==2.1.0 -> pylatexenc~=2.10"
+      ],
+      "pymatgen": [
+        "jax-md==0.2.29 -> pymatgen>=2021.3.4"
+      ],
+      "pymatgen-core": [
+        "pymatgen==2026.10.24 -> pymatgen-core>=2026.9.23"
+      ],
+      "pyparsing": [
+        "matplotlib==3.11.2 -> pyparsing>=3"
+      ],
+      "python-dateutil": [
+        "matplotlib==3.11.2 -> python-dateutil>=2.7",
+        "pandas==3.1.2 -> python-dateutil>=2.9.0"
+      ],
+      "pyyaml": [
+        "flax==0.12.12 -> PyYAML>=5.4.1",
+        "ml-collections==1.1.0 -> PyYAML",
+        "orbax-checkpoint==0.12.13 -> pyyaml"
+      ],
+      "requests": [
+        "pymatgen-core==2026.12.15 -> requests>=2.32.5"
+      ],
+      "rich": [
+        "flax==0.12.12 -> rich>=11.1"
+      ],
+      "ruamel-yaml": [
+        "monty==2026.10.21 -> ruamel.yaml"
+      ],
+      "scipy": [
+        "pymatgen-core==2026.12.15 -> scipy>=1.13.0",
+        "pymatgen-core==2026.12.15 -> scipy>=1.14.1; platform_system == \"Windows\""
+      ],
+      "simplejson": [
+        "orbax-checkpoint==0.12.13 -> simplejson>=3.16.0"
+      ],
+      "spglib": [
+        "pymatgen-core==2026.12.15 -> spglib>=2.5; sys_platform != \"emscripten\""
+      ],
+      "sympy": [
+        "e3nn-jax==0.21.0 -> sympy",
+        "pymatgen-core==2026.12.15 -> sympy>=1.3"
+      ],
+      "tabulate": [
+        "pymatgen-core==2026.12.15 -> tabulate>=0.9.0"
+      ],
+      "tensorstore": [
+        "flax==0.12.12 -> tensorstore",
+        "orbax-checkpoint==0.12.13 -> tensorstore>=0.1.84"
+      ],
+      "tqdm": [
+        "pymatgen-core==2026.12.15 -> tqdm>=4.67.3"
+      ],
+      "treescope": [
+        "flax==0.12.12 -> treescope>=0.1.7"
+      ],
+      "typing-extensions": [
+        "flax==0.12.12 -> typing_extensions>=4.2",
+        "orbax-checkpoint==0.12.13 -> typing_extensions",
+        "spglib==2.8.0 -> typing-extensions>=4.9.0; python_version < \"3.13\""
+      ],
+      "tzdata": [
+        "pandas==3.1.2 -> tzdata; sys_platform == \"win32\"",
+        "python-dateutil==4.0.0 -> tzdata"
+      ],
+      "uncertainties": [
+        "pymatgen-core==2026.12.15 -> uncertainties>=3.1"
+      ],
+      "urllib3": [
+        "requests==2.34.2 -> urllib3<3,>=1.26"
+      ]
+    },
+    "packages": {
+      "absl-py": {
+        "download_mb": 0.138,
+        "filename": "absl_py-2.5.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.5.1"
+      },
+      "aiofiles": {
+        "download_mb": 0.015,
+        "filename": "aiofiles-25.1.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "25.1.0"
+      },
+      "attrs": {
+        "download_mb": 0.068,
+        "filename": "attrs-26.1.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "26.1.0"
+      },
+      "bibtexparser": {
+        "download_mb": 0.05,
+        "filename": "bibtexparser-2.1.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.1.0"
+      },
+      "certifi": {
+        "download_mb": 0.128,
+        "filename": "certifi-2026.11.20-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2026.11.20"
+      },
+      "charset-normalizer": {
+        "download_mb": 0.069,
+        "filename": "charset_normalizer-3.5.3-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "3.5.3"
+      },
+      "cloudpickle": {
+        "download_mb": 0.022,
+        "filename": "cloudpickle-3.1.3-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "3.1.3"
+      },
+      "colorama": {
+        "download_mb": 0.025,
+        "filename": "colorama-0.4.6-py2.py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.4.6"
+      },
+      "contourpy": {
+        "download_mb": 0.234,
+        "filename": "contourpy-1.4.0-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "1.4.0"
+      },
+      "cycler": {
+        "download_mb": 0.008,
+        "filename": "cycler-0.12.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.12.1"
+      },
+      "e3nn-jax": {
+        "download_mb": 0.173,
+        "filename": "e3nn_jax-0.21.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.21.0"
+      },
+      "einops": {
+        "download_mb": 0.066,
+        "filename": "einops-0.8.2-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.8.2"
+      },
+      "etils": {
+        "download_mb": 0.177,
+        "filename": "etils-1.15.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "1.15.0"
+      },
+      "flax": {
+        "download_mb": 0.534,
+        "filename": "flax-0.12.12-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.12.12"
+      },
+      "fonttools": {
+        "download_mb": 1.302,
+        "filename": "fonttools-4.69.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "4.69.1"
+      },
+      "frozendict": {
+        "download_mb": 0.018,
+        "filename": "frozendict-2.5.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.5.1"
+      },
+      "humanize": {
+        "download_mb": 0.134,
+        "filename": "humanize-4.17.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "4.17.0"
+      },
+      "idna": {
+        "download_mb": 0.071,
+        "filename": "idna-3.22-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "3.22"
+      },
+      "jax": {
+        "download_mb": 3.739,
+        "filename": "jax-0.12.2-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.12.2"
+      },
+      "jax-md": {
+        "download_mb": 0.372,
+        "filename": "jax_md-0.2.29-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.2.29"
+      },
+      "jaxlib": {
+        "download_mb": 69.833,
+        "filename": "jaxlib-0.12.2-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "0.12.2"
+      },
+      "joblib": {
+        "download_mb": 0.306,
+        "filename": "joblib-1.6.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "1.6.0"
+      },
+      "jraph": {
+        "download_mb": 0.091,
+        "filename": "jraph-0.0.6.dev0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.0.6.dev0"
+      },
+      "kiwisolver": {
+        "download_mb": 0.071,
+        "filename": "kiwisolver-1.5.1-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "1.5.1"
+      },
+      "lxml": {
+        "download_mb": 4.067,
+        "filename": "lxml-6.2.1-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "6.2.1"
+      },
+      "markdown-it-py": {
+        "download_mb": 0.1,
+        "filename": "markdown_it_py-4.4.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "4.4.0"
+      },
+      "matplotlib": {
+        "download_mb": 9.349,
+        "filename": "matplotlib-3.11.2-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "3.11.2"
+      },
+      "mdurl": {
+        "download_mb": 0.01,
+        "filename": "mdurl-0.1.2-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.1.2"
+      },
+      "ml-collections": {
+        "download_mb": 0.077,
+        "filename": "ml_collections-1.1.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "1.1.0"
+      },
+      "ml-dtypes": {
+        "download_mb": 0.463,
+        "filename": "ml_dtypes-0.7.0-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "0.7.0"
+      },
+      "monty": {
+        "download_mb": 0.063,
+        "filename": "monty-2026.10.21-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2026.10.21"
+      },
+      "mpmath": {
+        "download_mb": 0.536,
+        "filename": "mpmath-1.3.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "1.3.0"
+      },
+      "msgpack": {
+        "download_mb": 0.077,
+        "filename": "msgpack-1.2.4-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "1.2.4"
+      },
+      "narwhals": {
+        "download_mb": 0.511,
+        "filename": "narwhals-2.31.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.31.0"
+      },
+      "nest-asyncio": {
+        "download_mb": 0.005,
+        "filename": "nest_asyncio-1.6.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "1.6.0"
+      },
+      "networkx": {
+        "download_mb": 2.142,
+        "filename": "networkx-3.7-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "3.7"
+      },
+      "numpy": {
+        "download_mb": 12.58,
+        "filename": "numpy-2.5.5-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "2.5.5"
+      },
+      "opt-einsum": {
+        "download_mb": 0.072,
+        "filename": "opt_einsum-3.4.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "3.4.0"
+      },
+      "optax": {
+        "download_mb": 0.417,
+        "filename": "optax-0.2.9-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.2.9"
+      },
+      "orbax-checkpoint": {
+        "download_mb": 1.48,
+        "filename": "orbax_checkpoint-0.12.13-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.12.13"
+      },
+      "orjson": {
+        "download_mb": 0.122,
+        "filename": "orjson-3.13.0-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "3.13.0"
+      },
+      "packaging": {
+        "download_mb": 0.14,
+        "filename": "packaging-26.4-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "26.4"
+      },
+      "palettable": {
+        "download_mb": 0.332,
+        "filename": "palettable-3.3.3-py2.py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "3.3.3"
+      },
+      "pandas": {
+        "download_mb": 10.68,
+        "filename": "pandas-3.1.2-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "3.1.2"
+      },
+      "pillow": {
+        "download_mb": 7.272,
+        "filename": "pillow-13.0.0-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "13.0.0"
+      },
+      "plotly": {
+        "download_mb": 9.671,
+        "filename": "plotly-7.3.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "7.3.0"
+      },
+      "prometheus-client": {
+        "download_mb": 0.069,
+        "filename": "prometheus_client-0.27.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.27.0"
+      },
+      "protobuf": {
+        "download_mb": 0.181,
+        "filename": "protobuf-7.37.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "7.37.1"
+      },
+      "psutil": {
+        "download_mb": 0.138,
+        "filename": "psutil-7.2.2-cp37-abi3-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "7.2.2"
+      },
+      "pygments": {
+        "download_mb": 1.256,
+        "filename": "pygments-2.21.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.21.1"
+      },
+      "pylatexenc": {
+        "download_mb": 0.138,
+        "filename": "pylatexenc-2.11-py2.py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.11"
+      },
+      "pymatgen": {
+        "download_mb": 0.83,
+        "filename": "pymatgen-2026.10.24-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2026.10.24"
+      },
+      "pymatgen-core": {
+        "download_mb": 3.022,
+        "filename": "pymatgen_core-2026.12.15-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "2026.12.15"
+      },
+      "pyparsing": {
+        "download_mb": 0.125,
+        "filename": "pyparsing-3.3.4-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "3.3.4"
+      },
+      "python-dateutil": {
+        "download_mb": 0.093,
+        "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "4.0.0"
+      },
+      "pyyaml": {
+        "download_mb": 0.155,
+        "filename": "pyyaml-6.0.5-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "6.0.5"
+      },
+      "requests": {
+        "download_mb": 0.073,
+        "filename": "requests-2.34.2-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.34.2"
+      },
+      "rich": {
+        "download_mb": 0.311,
+        "filename": "rich-15.0.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "15.0.0"
+      },
+      "ruamel-yaml": {
+        "download_mb": 0.118,
+        "filename": "ruamel_yaml-0.19.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.19.1"
+      },
+      "scipy": {
+        "download_mb": 36.658,
+        "filename": "scipy-1.18.1-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "1.18.1"
+      },
+      "simplejson": {
+        "download_mb": 0.081,
+        "filename": "simplejson-4.3.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "4.3.0"
+      },
+      "spglib": {
+        "download_mb": 0.882,
+        "filename": "spglib-2.8.0-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "2.8.0"
+      },
+      "sympy": {
+        "download_mb": 6.299,
+        "filename": "sympy-1.14.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "1.14.0"
+      },
+      "tabulate": {
+        "download_mb": 0.04,
+        "filename": "tabulate-0.10.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.10.0"
+      },
+      "tensorstore": {
+        "download_mb": 14.42,
+        "filename": "tensorstore-0.1.87-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "0.1.87"
+      },
+      "tqdm": {
+        "download_mb": 0.08,
+        "filename": "tqdm-4.70.2-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "4.70.2"
+      },
+      "treescope": {
+        "download_mb": 0.186,
+        "filename": "treescope-0.1.11-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.1.11"
+      },
+      "typing-extensions": {
+        "download_mb": 0.046,
+        "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "4.16.0"
+      },
+      "tzdata": {
+        "download_mb": 0.348,
+        "filename": "tzdata-2026.6-py2.py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2026.6"
+      },
+      "uncertainties": {
+        "download_mb": 0.06,
+        "filename": "uncertainties-3.2.3-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "3.2.3"
+      },
+      "urllib3": {
+        "download_mb": 0.137,
+        "filename": "urllib3-2.8.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.8.1"
+      }
+    },
+    "resolved_versions": {
+      "absl-py": "2.5.1",
+      "aiofiles": "25.1.0",
+      "attrs": "26.1.0",
+      "bibtexparser": "2.1.0",
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "e3nn-jax": "0.21.0",
+      "einops": "0.8.2",
+      "etils": "1.15.0",
+      "flax": "0.12.12",
+      "fonttools": "4.69.1",
+      "frozendict": "2.5.1",
+      "humanize": "4.17.0",
+      "idna": "3.22",
+      "jax": "0.12.2",
+      "jax-md": "0.2.29",
+      "jaxlib": "0.12.2",
+      "joblib": "1.6.0",
+      "jraph": "0.0.6.dev0",
+      "kiwisolver": "1.5.1",
+      "lxml": "6.2.1",
+      "markdown-it-py": "4.4.0",
+      "matplotlib": "3.11.2",
+      "mdurl": "0.1.2",
+      "ml-collections": "1.1.0",
+      "ml-dtypes": "0.7.0",
+      "monty": "2026.10.21",
+      "mpmath": "1.3.0",
+      "msgpack": "1.2.4",
+      "narwhals": "2.31.0",
+      "nest-asyncio": "1.6.0",
+      "networkx": "3.7",
+      "numpy": "2.5.5",
+      "opt-einsum": "3.4.0",
+      "optax": "0.2.9",
+      "orbax-checkpoint": "0.12.13",
+      "orjson": "3.13.0",
+      "packaging": "26.4",
+      "palettable": "3.3.3",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "plotly": "7.3.0",
+      "prometheus-client": "0.27.0",
+      "protobuf": "7.37.1",
+      "psutil": "7.2.2",
+      "pygments": "2.21.1",
+      "pylatexenc": "2.11",
+      "pymatgen": "2026.10.24",
+      "pymatgen-core": "2026.12.15",
+      "pyparsing": "3.3.4",
+      "python-dateutil": "4.0.0",
+      "pyyaml": "6.0.5",
+      "requests": "2.34.2",
+      "rich": "15.0.0",
+      "ruamel-yaml": "0.19.1",
+      "scipy": "1.18.1",
+      "simplejson": "4.3.0",
+      "spglib": "2.8.0",
+      "sympy": "1.14.0",
+      "tabulate": "0.10.0",
+      "tensorstore": "0.1.87",
+      "tqdm": "4.70.2",
+      "treescope": "0.1.11",
+      "typing-extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "uncertainties": "3.2.3",
+      "urllib3": "2.8.1"
+    },
+    "resolver_note": "Greedy BFS over PEP 691 simple index + exact version requires_dist; standard pip install (no --no-deps); intersection of specifiers enforced on resolution order.",
+    "sdist_only_packages": [],
+    "seed": "jax-md",
+    "spec": "jax-md==0.2.29",
+    "target_env": {
+      "implementation_name": "cpython",
+      "implementation_version": "3.12.10",
+      "os_name": "nt",
+      "platform_machine": "AMD64",
+      "platform_python_implementation": "CPython",
+      "platform_release": "",
+      "platform_system": "Windows",
+      "platform_version": "",
+      "python_full_version": "3.12.10",
+      "python_version": "3.12",
+      "sys_platform": "win32"
+    },
+    "total_download_mb": 203.56
+  },
+  "lammps": {
+    "errors": [],
+    "n_distributions": 1,
+    "origins": {
+      "lammps": [
+        "lammps==2025.7.22.4.0"
+      ]
+    },
+    "packages": {
+      "lammps": {
+        "download_mb": 67.603,
+        "filename": "lammps-2025.7.22.4.0-py2.py3-none-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "2025.7.22.4.0"
+      }
+    },
+    "resolved_versions": {
+      "lammps": "2025.7.22.4.0"
+    },
+    "resolver_note": "Greedy BFS over PEP 691 simple index + exact version requires_dist; standard pip install (no --no-deps); intersection of specifiers enforced on resolution order.",
+    "sdist_only_packages": [],
+    "seed": "lammps",
+    "spec": "lammps==2025.7.22.4.0",
+    "target_env": {
+      "implementation_name": "cpython",
+      "implementation_version": "3.12.10",
+      "os_name": "nt",
+      "platform_machine": "AMD64",
+      "platform_python_implementation": "CPython",
+      "platform_release": "",
+      "platform_system": "Windows",
+      "platform_version": "",
+      "python_full_version": "3.12.10",
+      "python_version": "3.12",
+      "sys_platform": "win32"
+    },
+    "total_download_mb": 67.6
+  },
+  "mujoco-core": {
+    "errors": [],
+    "n_distributions": 2,
+    "origins": {
+      "mujoco-core": [
+        "mujoco-core==4.2.0"
+      ],
+      "numpy": [
+        "mujoco-core==4.2.0 -> numpy"
+      ]
+    },
+    "packages": {
+      "mujoco-core": {
+        "download_mb": 8.542,
+        "filename": "mujoco_core-4.2.0-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "4.2.0"
+      },
+      "numpy": {
+        "download_mb": 12.58,
+        "filename": "numpy-2.5.5-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "2.5.5"
+      }
+    },
+    "resolved_versions": {
+      "mujoco-core": "4.2.0",
+      "numpy": "2.5.5"
+    },
+    "resolver_note": "Greedy BFS over PEP 691 simple index + exact version requires_dist; standard pip install (no --no-deps); intersection of specifiers enforced on resolution order.",
+    "sdist_only_packages": [],
+    "seed": "mujoco-core",
+    "spec": "mujoco-core==4.2.0",
+    "target_env": {
+      "implementation_name": "cpython",
+      "implementation_version": "3.12.10",
+      "os_name": "nt",
+      "platform_machine": "AMD64",
+      "platform_python_implementation": "CPython",
+      "platform_release": "",
+      "platform_system": "Windows",
+      "platform_version": "",
+      "python_full_version": "3.12.10",
+      "python_version": "3.12",
+      "sys_platform": "win32"
+    },
+    "total_download_mb": 21.12
+  },
+  "quadrants": {
+    "errors": [],
+    "n_distributions": 16,
+    "origins": {
+      "annotated-types": [
+        "pydantic==2.14.4 -> annotated-types>=0.6.0"
+      ],
+      "cffi": [
+        "quadrants==1.6.0 -> cffi>=1.16.0; python_version < \"3.14\""
+      ],
+      "colorama": [
+        "quadrants==1.6.0 -> colorama"
+      ],
+      "dill": [
+        "quadrants==1.6.0 -> dill"
+      ],
+      "markdown-it-py": [
+        "rich==15.0.0 -> markdown-it-py>=2.2.0"
+      ],
+      "mdurl": [
+        "markdown-it-py==4.4.0 -> mdurl~=0.1"
+      ],
+      "numpy": [
+        "quadrants==1.6.0 -> numpy>=1.26.0; python_version < \"3.14\""
+      ],
+      "pycparser": [
+        "cffi==2.1.1 -> pycparser; implementation_name != \"PyPy\""
+      ],
+      "pydantic": [
+        "quadrants==1.6.0 -> pydantic>=2.0.0; python_version < \"3.14\""
+      ],
+      "pydantic-core": [
+        "pydantic==2.14.4 -> pydantic-core==2.50.5"
+      ],
+      "pygments": [
+        "rich==15.0.0 -> pygments<3.0.0,>=2.13.0"
+      ],
+      "quadrants": [
+        "quadrants==1.6.0"
+      ],
+      "rich": [
+        "quadrants==1.6.0 -> rich>=1.0.0"
+      ],
+      "setuptools": [
+        "quadrants==1.6.0 -> setuptools>=77.0.0"
+      ],
+      "typing-extensions": [
+        "pydantic==2.14.4 -> typing-extensions>=4.16.0",
+        "pydantic-core==2.50.5 -> typing-extensions>=4.16.0",
+        "typing-inspection==0.4.5 -> typing-extensions>=4.15.0"
+      ],
+      "typing-inspection": [
+        "pydantic==2.14.4 -> typing-inspection>=0.4.4"
+      ]
+    },
+    "packages": {
+      "annotated-types": {
+        "download_mb": 0.013,
+        "filename": "annotated_types-0.8.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.8.0"
+      },
+      "cffi": {
+        "download_mb": 0.186,
+        "filename": "cffi-2.1.1-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "2.1.1"
+      },
+      "colorama": {
+        "download_mb": 0.025,
+        "filename": "colorama-0.4.6-py2.py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.4.6"
+      },
+      "dill": {
+        "download_mb": 0.12,
+        "filename": "dill-0.4.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.4.1"
+      },
+      "markdown-it-py": {
+        "download_mb": 0.1,
+        "filename": "markdown_it_py-4.4.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "4.4.0"
+      },
+      "mdurl": {
+        "download_mb": 0.01,
+        "filename": "mdurl-0.1.2-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.1.2"
+      },
+      "numpy": {
+        "download_mb": 12.58,
+        "filename": "numpy-2.5.5-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "2.5.5"
+      },
+      "pycparser": {
+        "download_mb": 0.063,
+        "filename": "pycparser-3.12-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "3.12"
+      },
+      "pydantic": {
+        "download_mb": 0.495,
+        "filename": "pydantic-2.14.4-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.14.4"
+      },
+      "pydantic-core": {
+        "download_mb": 2.27,
+        "filename": "pydantic_core-2.50.5-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "2.50.5"
+      },
+      "pygments": {
+        "download_mb": 1.256,
+        "filename": "pygments-2.21.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.21.1"
+      },
+      "quadrants": {
+        "download_mb": 28.955,
+        "filename": "quadrants-1.6.0-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "1.6.0"
+      },
+      "rich": {
+        "download_mb": 0.311,
+        "filename": "rich-15.0.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "15.0.0"
+      },
+      "setuptools": {
+        "download_mb": 0.876,
+        "filename": "setuptools-84.2.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "84.2.1"
+      },
+      "typing-extensions": {
+        "download_mb": 0.046,
+        "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "4.16.0"
+      },
+      "typing-inspection": {
+        "download_mb": 0.015,
+        "filename": "typing_inspection-0.4.5-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.4.5"
+      }
+    },
+    "resolved_versions": {
+      "annotated-types": "0.8.0",
+      "cffi": "2.1.1",
+      "colorama": "0.4.6",
+      "dill": "0.4.1",
+      "markdown-it-py": "4.4.0",
+      "mdurl": "0.1.2",
+      "numpy": "2.5.5",
+      "pycparser": "3.12",
+      "pydantic": "2.14.4",
+      "pydantic-core": "2.50.5",
+      "pygments": "2.21.1",
+      "quadrants": "1.6.0",
+      "rich": "15.0.0",
+      "setuptools": "84.2.1",
+      "typing-extensions": "4.16.0",
+      "typing-inspection": "0.4.5"
+    },
+    "resolver_note": "Greedy BFS over PEP 691 simple index + exact version requires_dist; standard pip install (no --no-deps); intersection of specifiers enforced on resolution order.",
+    "sdist_only_packages": [],
+    "seed": "quadrants",
+    "spec": "quadrants==1.6.0",
+    "target_env": {
+      "implementation_name": "cpython",
+      "implementation_version": "3.12.10",
+      "os_name": "nt",
+      "platform_machine": "AMD64",
+      "platform_python_implementation": "CPython",
+      "platform_release": "",
+      "platform_system": "Windows",
+      "platform_version": "",
+      "python_full_version": "3.12.10",
+      "python_version": "3.12",
+      "sys_platform": "win32"
+    },
+    "total_download_mb": 47.32
+  },
+  "taichi": {
+    "errors": [],
+    "n_distributions": 8,
+    "origins": {
+      "colorama": [
+        "taichi==1.7.4 -> colorama"
+      ],
+      "dill": [
+        "taichi==1.7.4 -> dill"
+      ],
+      "markdown-it-py": [
+        "rich==15.0.0 -> markdown-it-py>=2.2.0"
+      ],
+      "mdurl": [
+        "markdown-it-py==4.4.0 -> mdurl~=0.1"
+      ],
+      "numpy": [
+        "taichi==1.7.4 -> numpy"
+      ],
+      "pygments": [
+        "rich==15.0.0 -> pygments<3.0.0,>=2.13.0"
+      ],
+      "rich": [
+        "taichi==1.7.4 -> rich"
+      ],
+      "taichi": [
+        "taichi==1.7.4"
+      ]
+    },
+    "packages": {
+      "colorama": {
+        "download_mb": 0.025,
+        "filename": "colorama-0.4.6-py2.py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.4.6"
+      },
+      "dill": {
+        "download_mb": 0.12,
+        "filename": "dill-0.4.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.4.1"
+      },
+      "markdown-it-py": {
+        "download_mb": 0.1,
+        "filename": "markdown_it_py-4.4.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "4.4.0"
+      },
+      "mdurl": {
+        "download_mb": 0.01,
+        "filename": "mdurl-0.1.2-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "0.1.2"
+      },
+      "numpy": {
+        "download_mb": 12.58,
+        "filename": "numpy-2.5.5-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "2.5.5"
+      },
+      "pygments": {
+        "download_mb": 1.256,
+        "filename": "pygments-2.21.1-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "2.21.1"
+      },
+      "rich": {
+        "download_mb": 0.311,
+        "filename": "rich-15.0.0-py3-none-any.whl",
+        "has_binary_wheel": true,
+        "version": "15.0.0"
+      },
+      "taichi": {
+        "download_mb": 83.313,
+        "filename": "taichi-1.7.4-cp312-cp312-win_amd64.whl",
+        "has_binary_wheel": true,
+        "version": "1.7.4"
+      }
+    },
+    "resolved_versions": {
+      "colorama": "0.4.6",
+      "dill": "0.4.1",
+      "markdown-it-py": "4.4.0",
+      "mdurl": "0.1.2",
+      "numpy": "2.5.5",
+      "pygments": "2.21.1",
+      "rich": "15.0.0",
+      "taichi": "1.7.4"
+    },
+    "resolver_note": "Greedy BFS over PEP 691 simple index + exact version requires_dist; standard pip install (no --no-deps); intersection of specifiers enforced on resolution order.",
+    "sdist_only_packages": [],
+    "seed": "taichi",
+    "spec": "taichi==1.7.4",
+    "target_env": {
+      "implementation_name": "cpython",
+      "implementation_version": "3.12.10",
+      "os_name": "nt",
+      "platform_machine": "AMD64",
+      "platform_python_implementation": "CPython",
+      "platform_release": "",
+      "platform_system": "Windows",
+      "platform_version": "",
+      "python_full_version": "3.12.10",
+      "python_version": "3.12",
+      "sys_platform": "win32"
+    },
+    "total_download_mb": 97.72
+  }
+}

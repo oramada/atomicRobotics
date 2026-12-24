@@ -1,0 +1,1 @@
+comp,grid,metric,n_cycles,n_phase,period_s,max_phase_time_err_s,cyc_mean_0,cyc_mean_1,cyc_mean_2,cyc_mean_drift_0_1,cyc_mean_drift_1_2,ac_rms_0,ac_rms_1,ac_rms_2,abs_rms_diff_c1_c2,abs_rms_diff_c2_c3,rel_shape_diff_c1_c2,rel_shape_diff_c2_c3,three_grid_note

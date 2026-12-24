@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+<rect x="0" y="0" width="920" height="520" fill="#ffffff"/>
+<text x="460" y="24" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" fill="#111111">Net torque vs sum of pair torque norms (g7)</text>
+<line x1="78.00" y1="54" x2="78.00" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="78.00" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0</text>
+<line x1="78" y1="462.00" x2="896" y2="462.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="466.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">8.66e-05</text>
+<line x1="241.60" y1="54" x2="241.60" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="241.60" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">4.00e-05</text>
+<line x1="78" y1="380.40" x2="896" y2="380.40" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="384.40" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">2.65e-04</text>
+<line x1="405.20" y1="54" x2="405.20" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="405.20" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">8.00e-05</text>
+<line x1="78" y1="298.80" x2="896" y2="298.80" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="302.80" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">8.13e-04</text>
+<line x1="568.80" y1="54" x2="568.80" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="568.80" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">1.20e-04</text>
+<line x1="78" y1="217.20" x2="896" y2="217.20" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="221.20" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.002491</text>
+<line x1="732.40" y1="54" x2="732.40" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="732.40" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">1.60e-04</text>
+<line x1="78" y1="135.60" x2="896" y2="135.60" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="139.60" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.007631</text>
+<line x1="896.00" y1="54" x2="896.00" y2="462" stroke="#dddddd" stroke-width="1"/>
+<text x="896.00" y="480" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">2.00e-04</text>
+<line x1="78" y1="54.00" x2="896" y2="54.00" stroke="#dddddd" stroke-width="1"/>
+<text x="70" y="58.00" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#333333">0.02338</text>
+<rect x="78" y="54" width="818" height="408" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="487" y="506" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222">time t (s)</text>
+<text x="18" y="258" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#222222" transform="rotate(-90 18 258)">torque magnitude (N m)</text>
+<polyline points="78.00,85.20 97.97,85.66 117.94,86.19 137.91,86.80 157.88,87.77 177.85,94.32 197.82,135.61 217.79,144.97 237.77,145.30 257.74,145.26 277.71,145.27 297.68,145.50 317.65,146.78 337.62,157.76 357.59,234.54 377.56,293.72 397.53,304.62 417.50,305.37 437.47,305.40 457.44,305.40 477.41,305.42 497.38,305.43 517.36,305.44 537.33,305.46 557.30,305.48 577.27,305.50 597.24,305.52 617.21,305.54 637.18,305.57 657.15,305.59 677.12,305.62 697.09,305.65 717.06,305.68 737.03,305.71 757.00,305.74 776.97,305.78 796.95,305.81 816.92,305.85 836.89,305.89 856.86,305.93 876.83,305.97" fill="none" stroke="#1f77b4" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="78.00,75.86 97.97,75.88 117.94,75.92 137.91,76.01 157.88,76.38 177.85,81.64 197.82,117.61 217.79,107.00 237.77,105.90 257.74,105.82 277.71,105.93 297.68,106.28 317.65,107.54 337.62,116.68 357.59,186.64 377.56,258.69 397.53,281.69 417.50,283.30 437.47,283.39 457.44,283.47 477.41,283.55 497.38,283.63 517.36,283.72 537.33,283.81 557.30,283.90 577.27,283.99 597.24,284.08 617.21,284.17 637.18,284.27 657.15,284.36 677.12,284.46 697.09,284.56 717.06,284.66 737.03,284.77 757.00,284.87 776.97,284.98 796.95,285.08 816.92,285.19 836.89,285.30 856.86,285.42 876.83,285.53" fill="none" stroke="#d62728" stroke-width="1.60" stroke-linejoin="round" stroke-dasharray="5,4"/>
+<polyline points="78.00,93.78 97.97,94.27 117.94,94.89 137.91,95.81 157.88,97.44 177.85,101.49 197.82,131.80 217.79,145.63 237.77,145.03 257.74,145.09 277.71,145.32 297.68,145.86 317.65,147.57 337.62,159.43 357.59,239.17 377.56,340.56 397.53,419.17 417.50,433.81 437.47,434.59 457.44,434.84 477.41,435.07 497.38,435.31 517.36,435.54 537.33,435.78 557.30,436.02 577.27,436.27 597.24,436.51 617.21,436.76 637.18,437.01 657.15,437.26 677.12,437.51 697.09,437.76 717.06,438.02 737.03,438.28 757.00,438.54 776.97,438.80 796.95,439.07 816.92,439.33 836.89,439.60 856.86,439.87 876.83,440.14" fill="none" stroke="#2ca02c" stroke-width="1.60" stroke-linejoin="round"/>
+<polyline points="78.00,85.20 97.97,85.22 117.94,85.25 137.91,85.32 157.88,85.51 177.85,86.27 197.82,102.15 217.79,107.00 237.77,105.69 257.74,105.51 277.71,105.51 297.68,105.74 317.65,106.81 337.62,115.41 357.59,180.21 377.56,238.05 397.53,247.95 417.50,248.29 437.47,248.30 457.44,248.34 477.41,248.37 497.38,248.41 517.36,248.45 537.33,248.50 557.30,248.54 577.27,248.58 597.24,248.63 617.21,248.68 637.18,248.73 657.15,248.78 677.12,248.83 697.09,248.89 717.06,248.94 737.03,249.00 757.00,249.06 776.97,249.12 796.95,249.18 816.92,249.25 836.89,249.31 856.86,249.38 876.83,249.45" fill="none" stroke="#ff7f0e" stroke-width="1.60" stroke-linejoin="round" stroke-dasharray="5,4"/>
+<line x1="88" y1="62" x2="114" y2="62" stroke="#1f77b4" stroke-width="2"/>
+<text x="120" y="66" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">p0 net |tau|</text>
+<line x1="88" y1="77" x2="114" y2="77" stroke="#d62728" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="120" y="81" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">p0 sum pair |tau|</text>
+<line x1="88" y1="92" x2="114" y2="92" stroke="#2ca02c" stroke-width="2"/>
+<text x="120" y="96" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">p2 net |tau|</text>
+<line x1="88" y1="107" x2="114" y2="107" stroke="#ff7f0e" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="120" y="111" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#111111">p2 sum pair |tau|</text>
+</svg>

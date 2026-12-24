@@ -1,0 +1,3 @@
+case,fresh_rows,sealed_rows,max_time_diff,max_state_diff,passed
+Q2,129,129,0.0,0.0,True
+Q5,129,129,0.0,0.0,True
